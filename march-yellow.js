@@ -30,7 +30,7 @@ EVO_BODY_H.marchyellow=104;
     const duration=u.marchHurtDuration||HITBACK_DURATION;
     const index=Math.min(hurt.length-1,Math.max(0,Math.floor((1-u.hurtTime/duration)*hurt.length)));
     a.hurt=[hurt[index]];
-   }else if(u.attackTime<=0&&stationary){a.walk=a.idle;a.walkStep=1/30;}
+   }else if(u.attackTime<=0&&stationary){a.walk=a.idle;a.walkStep=a.idleStep??1/30;}
    before(u);
   }finally{a.walk=walk;a.walkStep=step;a.hurt=hurt;}
   const elapsed=(u.stats?.attackDuration||.8)-u.attackTime;

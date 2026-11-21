@@ -941,7 +941,7 @@ data.units.indigo={hp:560,atk:247,interval:3.2,speed:5,range:20,cost:350,cooldow
 data.units.lilac={hp:550,atk:180,interval:2.8,speed:5,range:14,cost:390,cooldown:11,knockbacks:3,area:true,slowChance:.4,slowDuration:2,statusVs:['floating'],attackDuration:.6,windup:.2};
 data.units.hotpink={hp:493,atk:219,interval:3.4,speed:5,range:20,cost:300,cooldown:11,knockbacks:3,atkDownPct:.5,atkDownChance:.5,atkDownDuration:3,statusVs:['red'],attackDuration:.6,windup:.2};
 data.units.ruby={hp:600,atk:260,interval:3,speed:5,range:12,cost:425,cooldown:12,knockbacks:3,area:true,freezeChance:.25,freezeDuration:1.5,statusVs:['red'],attackDuration:.6,windup:.2};
-// EX 가넷: 레전드 스토리 1장 올클리어 30% 드롭 · 살아남는다 + 검은 적 엄강 · Lv.20 체력 10만 / 공격력 16,000 (3장 빠옹 한 방)
+// EX 가넷: 레전드 고대 연구소 첫 클리어 확정 보상 · 살아남는다 + 검은 적 엄강 · Lv.20 체력 10만 / 공격력 16,000 (3장 빠옹 한 방)
 data.units.garnet={hp:3825,atk:1974,interval:3.2,speed:5,range:5,cost:900,cooldown:30,knockbacks:4,strongVs:['black'],survive:.3,attackDuration:1,windup:.45};
 // 울슈레 프리즘: 원거리 범위 · 선딜 길고 맞은 적을 날려버린다 · 인식 범위 28, 타격 구간 10~40 (처음 설계 400 / 250~550 ÷ 20 = 20 / 12.5~27.5에서 확대)
 data.units.prism={hp:1000,atk:3600,interval:5.4,speed:5,range:25,zoneMin:10,zoneMax:30,cost:4000,flatCost:true,cooldown:25,knockbacks:3,area:true,push:7,attackDuration:1,windup:.6};
@@ -965,7 +965,7 @@ data.units.cornflower={hp:500,atk:700,interval:3.2,speed:5,range:22,cost:550,coo
 data.units.bittersweet={hp:700,atk:600,interval:2.4,speed:5,range:7,cost:450,cooldown:15,knockbacks:3,critChance:.4,critMult:2,attackDuration:.8,windup:.35};
 data.units.claret={hp:450,atk:480,interval:3.4,speed:5,range:22,cost:590,cooldown:17,knockbacks:3,multiHit:3,killGold:.3,attackClass:'개체',attackDuration:.8,windup:.35};
 data.units.verdigris={hp:1000,atk:520,interval:2.2,speed:5,range:6,cost:550,cooldown:15,knockbacks:3,blowChance:.3,blowDistance:14,attackDuration:.8,windup:.35};
-// EX 라피스·셀레나이트·토파즈: 라피스=화요일 광속 전사 초상급, 셀레나이트=3장 달, 토파즈=레전드 ★2 올클리어 (각 첫 클리어 보상)
+// EX 라피스·셀레나이트·토파즈: 획득 맵은 legend-ex-rewards-88.js에서 등록한다.
 data.units.lapis={hp:2088,atk:812,interval:2,speed:9,range:5,cost:800,cooldown:28,knockbacks:3,multiHit:3,critChance:.25,critMult:2,attackDuration:.9,windup:.3};
 data.units.selenite={hp:1043,atk:1043,interval:3.6,speed:5,range:20,cost:850,cooldown:28,knockbacks:3,area:true,wave:{chance:.35,reach:28,mult:1},attackDuration:1,windup:.5};
 // EX 리본 오렌지 (오렌지 아종, 리본 오렌지 강림 드롭): 중거리 범위 · 리본으로 묶어 움직임을 멈춘다 30% / 2초.
@@ -1027,7 +1027,7 @@ data.units.alienbunbun={"traits":["alien","floating"],"hp":750000,"atk":8888,"in
 data.units.mrmole={"hp":420000,"atk":4500,"interval":4,"speed":2,"range":22.5,"zoneMin":17.5,"zoneMax":45,"reward":900,"knockbacks":8,"area":true,"blowChance":1,"blowDistance":14,"attackDuration":3.533333333333333,"windup":2.033333333333333};
 const EX_TYPES=['garnet','prism','rainbow','orchid','iron','grey','carmine','lapis','selenite','topaz','ribbonorange','obsidian','ribbonchart'];
 const SR_TYPES=['plum','forest','canary','cherry','mauve','khaki','tangerine','burgundy','mustard','sky','denim','charcoal','cornflower','bittersweet','claret','verdigris','teal'];
-const ACQUIRE_TEXT={iron:'아이언즈 · 뽑기로 획득',grey:'뽑기로 획득',carmine:'복싱즈 · 뽑기로 획득',ribbonchart:'리본 샤트 강림으로 획득',obsidian:'레전드 대탈주 첫 클리어로 획득',ribbonorange:'리본 오렌지 강림으로 획득',garnet:'레전드 스토리로 획득',topaz:'레전드 ★2 클리어로 획득',lapis:'광속 전사 초상급으로 획득',selenite:'3장 달 클리어로 획득'};
+const ACQUIRE_TEXT={iron:'아이언즈 · 뽑기로 획득',grey:'뽑기로 획득',carmine:'복싱즈 · 뽑기로 획득',ribbonchart:'리본 샤트 강림으로 획득',obsidian:'레전드 대탈주 첫 클리어로 획득',ribbonorange:'리본 오렌지 강림으로 획득',garnet:'레전드 태고의 힘 첫 클리어로 획득',topaz:'레전드 갓 배운 사랑 첫 클리어로 획득',lapis:'레전드 유니버산 스튜디오 첫 클리어로 획득',selenite:'레전드 적여우의 성자 첫 클리어로 획득'};
 const RARE_TYPES=['black','white','maroon','brown','tan','beige','cream','olive','clover','indigo','lilac','hotpink','ruby','hacienda','maple','brick','korn','violet','cobalt','flame','scarlet','moss','coral','aqua','cooper','navy','dandelion','babyblue','mintcyan','peach','lightcream','midnight','darklilac','fusioncream','silver','lava','babypink','magenta'];
 const ALLIES=['red','orange','yellow','green','cyan','blue','purple','pink','crimson','gold','ivory','chartreuse','mint','azure','crystal','lavender','salmon','raspberry','onyx',...RARE_TYPES,...EX_TYPES,...SR_TYPES];
 const NEW_ALLY_TYPES=['crimson','gold','ivory','chartreuse','mint','azure','crystal','lavender','salmon','raspberry','onyx',...RARE_TYPES,...EX_TYPES,...SR_TYPES];

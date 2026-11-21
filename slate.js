@@ -28,7 +28,7 @@ if(typeof GACHA_RARE!=='undefined'&&!GACHA_RARE.some(u=>u.id==='slate'))GACHA_RA
  if(u.type!=='slate')return before(u);
  const a=u.stats?.evolved?NEW_ATLASES.slate.evolved:NEW_ATLASES.slate;
  const frames=a.walk,step=a.walkStep,still=u.slateLastX===u.x;u.slateLastX=u.x;
- try{if(u.hurtTime<=0&&u.attackTime<=0&&still){a.walk=a.idle;a.walkStep=1/30;}return before(u);}
+ try{if(u.hurtTime<=0&&u.attackTime<=0&&still){a.walk=a.idle;a.walkStep=a.idleStep??1/30;}return before(u);}
  finally{a.walk=frames;a.walkStep=step;}
 };}
 renderNewButtons();renderDeckButtons();renderTraining();

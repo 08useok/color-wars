@@ -12,3 +12,8 @@ reference-sheets/enemies-80/frames/
 
 # GitHub Pages runtime bundle
 /_site/
+
+# 8.8 생성 원본 PNG(게임은 같은 크기의 webp를 쓴다. 좌표 스크립트가 원본을 읽으므로 지우지 않고 커밋만 하지 않는다)
+assets/third-form-88-motion/*.png
+assets/ex88-motion/*.png
+assets/ex88-concepts/
