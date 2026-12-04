@@ -1,0 +1,14 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-11-28",
+  "selected": "peach-v1.png",
+  "prompt": "Use case: stylized-concept. A production TRANSPARENT PNG sprite sheet for a 2D side-view cartoon game. Three input images have DIFFERENT roles: image 1 is PEACH second-form IDENTITY reference (peach-colored round female face, eyelashed oval eyes, sunburst electric guitar, black clothes and boots); images 2 and 3 are THIRD-FORM STYLE/proportion references ONLY (Hot Pink and Sea), NOT characters to copy. Create Peach THIRD FORM, named Encore Rockstar Peach: same soft peach/orange skin and electric guitar identity, TWO dark oval eyes with small lashes and a small visible mouth, short side-swept peach bob hair, small black-and-gold headphones, a short black stage jacket with cream shoulder panels, peach shirt, black shorts with simple gold belt, small sturdy black boots. Upgraded sunburst orange-and-cream electric guitar with a black outline and tiny peach gem at neck joint. Cute compact 2-head-tall proportions, head large, BODY SMALL, arms and legs clearly connected, not realistic anatomy. Simpler than the diver reference, no bulky torso or huge accessories. Thick clean black outlines, crisp cel shading, readable game sprite. Every pose faces LEFT and keeps exact same costume, proportions, guitar and scale.\nEXACT sheet: 5 columns by 4 rows, 20 poses row-major, every full sprite within its own equal cell. Generous fully transparent margins and gutters at least 30px, sprite occupies at most 65% cell width. Genuinely transparent alpha=0 empty background: NO background color, gradient, fog, shadow puddles, scenery, checkerboard, labels, numbers or grid lines.\nPoses 1-6: WALK six distinct alternating strides, guitar held diagonally across body with strap connected to shoulders, hands on neck/body.\nPoses 7-10: IDLE four subtle breathing poses with guitar held ready.\nPoses 11-18: ATTACK eight fast guitar-strum poses: prepare pick, raise picking hand, down-strum contact, follow-through, up-strum, small recoil, lower hand, return. Use ONLY a tiny peach glint directly attached to guitar strings, NO detached projectiles, no broad sound rings or glow. Keep neck hand and picking hand in plausible separate positions, each firmly connected to its own arm.\nPoses 19-20: HURT, leaning backward toward RIGHT with squeezed shut eyes and open mouth while guitar stays strapped on, then landing crouch with both boots visible. Do not detach hair/head/hands or change facial features. Full figures never clipped, all effects remain within cell, wide sheet.",
+  "referenceRoles": {
+    "identity": "assets/s2_peach_2.webp",
+    "style": [
+      "assets/profile_hotpink_3.webp",
+      "assets/third-form-88-motion/sea-profile.png"
+    ]
+  },
+  "layout": "6 walk / 4 idle / 5 attack / 3 attack + 2 hurt; source alpha preserved"
+}

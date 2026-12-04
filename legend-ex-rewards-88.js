@@ -2,7 +2,6 @@
 // Keep ownership and levels; award missing units once from any cleared crown.
 const LEGEND_EX88_REWARDS=[
  {id:'obsidian',k:133,original:'Ururun Wolf'},
- {id:'selenite',k:165,original:"Li'l Nyandam"},
  {id:'topaz',k:201,original:'Red Riding Mina'},
  {id:'lapis',k:254,original:'Miyamoku Musashi'},
  {id:'garnet',k:323,original:'Mecha-Bun'},
