@@ -1,0 +1,18 @@
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs');
+const before=JSON.parse(fs.readFileSync('scripts/fixtures/attack-wait/before.json')),after=JSON.parse(fs.readFileSync('scripts/fixtures/attack-wait/after.json'));
+assert.equal(before.rows.length,353);assert.equal(after.rows.length,353);
+for(let i=0;i<after.rows.length;i++){
+ const old=before.rows[i],row=after.rows[i];assert.equal(row.id,old.id);assert.equal(row.form,old.form);
+ assert.deepEqual(row.solo.stats,old.solo.stats,row.id+' stats');assert.deepEqual(row.mixed.stats,old.mixed.stats,row.id+' mixed stats');
+ assert.deepEqual(row.solo.starts,row.mixed.starts,row.id+' independent attack starts');
+ const interval=Math.ceil((row.solo.stats.interval-1e-9)*30)/30;assert(row.solo.maxGap<=interval+1e-8,row.id+' own cooldown');
+}
+const quick=after.rows.find(r=>r.id==='fusioncream'&&r.form===3);assert(quick.solo.maxGap<=.1+1e-8);assert(quick.solo.hits.length>=quick.solo.starts.length-1,'short windup is not overwritten');
+const e=make({extraSetup:`let guardStarts=[],guardHits=[],guardFocus;const ga=attack;attack=function(u){if(u===guardFocus)guardStarts.push(game.elapsed);return ga.apply(this,arguments)};const gd=damage;damage=function(v,n,from){if(from===guardFocus){guardHits.push(game.elapsed);return;}return gd.apply(this,arguments)};globalThis.__attackGuard={config(){selectedStage=703;legendCrown=1;deck=[];guardStarts=[];guardHits=[];},focus(u){guardFocus=u},kb:startHitback,report:()=>({starts:guardStarts,hits:guardHits})};`}),h=globalThis.__attackGuard;
+e.setProfile({level:30,trueFormsAll:true,readvents:true});
+function prepare(id){h.config();e.reset();const g=e.getGame();Object.assign(g,{running:true,paused:false,assetsLoading:false,tutorial:6,money:1e9,spawnRules:[]});e.addUnit('hippo',false,1);const t=g.units.find(u=>!u.ally);Object.assign(t,{x:60,emerging:false,hp:1e15,max:1e15,atkCd:1e9});t.stats={...t.stats,atk:0,speed:0,range:0,interval:1e9};e.addUnit(id);const u=g.units.find(u=>u.ally);u.x=65;u.emerging=false;h.focus(u);return u;}
+let u=prepare('fusioncream');u.freezeUntil=1;for(let k=0;k<25;k++)e.update(1/30);assert.equal(h.report().starts.length,0,'frozen allies do not attack');for(let k=0;k<20;k++)e.update(1/30);assert(h.report().hits.length>0,'attacks resume after freeze');assert(h.report().starts[0]>=1);
+u=prepare('peach');u.pendingAttack={remaining:.1};h.kb(u,0);assert.equal(u.pendingAttack,null,'knockback cancels pending hit');for(let k=0;k<10;k++)e.update(1/30);assert.equal(h.report().starts.length,0,'knocked-back allies do not attack');for(let k=0;k<40;k++)e.update(1/30);assert(h.report().hits.length>0,'attacks resume after knockback');
+const rows=after.rows.map((r,i)=>({id:r.id,name:r.name,form:r.form,affectedBefore:before.rows[i].affected,configuredInterval:r.solo.stats.interval,beforeSoloGap:before.rows[i].solo.maxGap,beforeMixedGap:before.rows[i].mixed.maxGap,afterSoloGap:r.solo.maxGap,afterMixedGap:r.mixed.maxGap,startsMatch:true,statsUnchanged:true}));
+fs.writeFileSync('docs/simulations/ally-attack-wait-fix-2026-12-06.json',JSON.stringify({date:'2026-12-06',units:140,forms:rows.length,affectedFormsBefore:rows.filter(r=>r.affectedBefore).length,affectedFormsAfter:0,fixture:before.fixture,checks:['all own cooldowns match 30fps','same attack starts alone and alongside helper','all stats unchanged','0.1s attacks hit instead of resetting pending strike','freeze and knockback block attacks and resume','castle targeting covered by check-peach-attack-speed.cjs','staged hit effects covered by test-strike-hits.cjs'],rows},null,2));
+console.log('PASS: 353 forms, no mixed-target interference, no stat changes, 0.1s actual hits, freeze/knockback cancellation and recovery');

@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-06",
+  "afterAttackWaitFix": true,
+  "deck": [
+    "mintcyan",
+    "slate",
+    "magenta",
+    "obsidian",
+    "topaz",
+    "white",
+    "peach",
+    "indigo",
+    "garnet",
+    "darklilac"
+  ],
+  "rows": [
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 2,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 2,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 2,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 3,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 1,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 32.47,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 974,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 32.466666666667386,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 2,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 1,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 32.47,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 974,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 32.466666666667386,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 1,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 43.93,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1318,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 43.9333333333334,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 3,
+      "policy": "garnet",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1,
+        "garnet": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 1,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 3,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 1,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 43.93,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1318,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 43.9333333333334,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    },
+    {
+      "crown": 4,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "seed": 3,
+      "policy": "magenta",
+      "win": true,
+      "timeout": false,
+      "seconds": 31.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 943,
+      "deployments": {
+        "magenta": 1
+      },
+      "firstCastleHit": {
+        "time": 31.433333333334055,
+        "before": 77777,
+        "after": 0
+      },
+      "brollowPeak": 0
+    }
+  ]
+}

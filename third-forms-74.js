@@ -4,7 +4,7 @@ for(const id of Object.keys(THIRD74_NAMES)){TRUE_FORM_HP_MULT[id]=1.5;TRUE_FORM_
 TRUE_FORM_BONUS.lilac={wave:{chance:1,level:1,reach:15.895,mult:1}};
 TRUE_FORM_BONUS.babypink={interval:3,windup:0,attackDuration:0,statusVs:['angel','alien']};
 TRUE_FORM_BONUS.magenta={};
-TRUE_FORM_BONUS.fusioncream={barrierBreak:.1};
+TRUE_FORM_BONUS.fusioncream={barrierBreak:.1,interval:.1};
 {const before=unitStats;
  unitStats=function(type,...args){const s=before(type,...args);if(!s.trueForm||!THIRD74_NAMES[type])return s;
   if(type==='lilac'){s.zoneMax=(s.zoneMax??s.range)*1.3;s.area=true;}
@@ -31,11 +31,5 @@ renderNewButtons();renderDeckButtons();renderTraining();
 // The shared attack routine treats a zero duration as its default duration.
 // Clear only this form's recovery after its immediate hit; keep interval intact.
 {const before=attack;attack=function(u,t){
- if(u.type==='babypink'&&u.stats?.trueForm){
-  // update() uses duration || interval when reserving a target. Zero recovery
-  // must not reserve that target for a whole 4.53-second attack cycle.
-  const target=t||(u.ally?data.bases.enemy:data.bases.ally),lock=target?.attackLock;
-  if(lock&&Math.abs(lock.until-game.elapsed-u.stats.interval)<1e-8)lock.until=game.elapsed;
- }
  const r=before.apply(this,arguments);if(u.type==='babypink'&&u.stats?.trueForm)u.attackTime=0;return r;
 };}

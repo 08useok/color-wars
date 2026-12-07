@@ -1,0 +1,22 @@
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),key='red-battle-talents81-v2';
+function load(saved={}){const e=make({savedStorage:{[key]:JSON.stringify(saved)},extraSetup:`globalThis.__gold810={spec:TALENT81_SPEC,t:talent81,buy:buyTalent81,open:talent810Unlocked,choice:setForm,read:()=>localStorage.getItem(TALENT81_KEY),el:()=>document.createElement('div'),rand:v=>Math.random=()=>v,shock:triggerBossShockwave,bases:data.bases};`});return{e,h:globalThis.__gold810};}
+let{e,h}=load({beige:{miniWave:1,health:7},aqua:{attack:2},slate:{critical:1},legacyHealth:1,gold:{weakenImmune:99,freezeImmune:-1,slowImmune:'1',knockbackImmune:1,warpImmune:.5}});
+assert.equal(h.t.beige.health,7);assert.equal(h.t.beige.miniWave,1);assert.equal(h.t.gold.weakenImmune,1);assert.equal(h.t.gold.freezeImmune,0);assert.equal(h.t.gold.slowImmune,0);assert.equal(h.t.gold.knockbackImmune,1);assert.equal(h.t.gold.warpImmune,0);
+for(const k of Object.keys(h.spec.gold))h.t.gold[k]=0;
+const old=[e.unitStats('gold',30,1),e.unitStats('gold',30,2)];e.training.xp=1e8;assert(!h.buy('gold','freezeImmune'),'ownership gate');e.setProfile({trueForms:['gold']});const base=e.unitStats('gold',30,2);
+e.training.xp=99999;assert(!h.buy('gold','freezeImmune'));e.training.xp=500000;assert(!h.buy('gold','__proto__'));assert(!h.buy('gold','attack'));
+assert(h.choice('gold',1));for(const [k,[max]]of Object.entries(h.spec.gold)){assert.equal(max,1);assert(h.buy('gold',k));assert(!h.buy('gold',k),'one purchase only');}assert.equal(e.training.xp,0);assert(h.choice('gold',3));
+const s=e.unitStats('gold',30,2);for(const field of ['weaken','freeze','slow','warp'])assert(s.immune[field]);assert(s.knockbackImmune);
+for(const field of ['hp','atk','interval','range','zoneMin','zoneMax','cooldown','cost','speed','multiHit','killGold','knockbacks'])assert.deepEqual(s[field],base[field],field+' unchanged');
+for(const form of [1,2]){assert(h.choice('gold',form));assert.deepEqual(e.unitStats('gold',30,form),old[form-1]);}assert(h.choice('gold',3));
+const game=e.getGame();game.elapsed=10;game.ended=false;game.defeated=[];h.rand(0);
+function unit(type,ally,stats,x=50){return{type,ally,stats:{...stats},x,hp:1e8,max:1e8,kb:0,kbTime:0,hurtTime:0,attackTime:.5,el:h.el()};}
+const enemy=unit('dog',false,{...e.units.dog,freezeChance:1,freezeDuration:10,slowChance:1,slowDuration:10,atkDownChance:1,atkDownPct:.5,atkDownDuration:10,blowChance:1,blowDistance:10,warpChance:1,warpDistance:17,warpDuration:3},49);
+let v=unit('gold',true,base);game.units=[v,enemy];game.warped=[];e.damage(v,1,enemy);assert(v.freezeUntil>10);assert(v.slowUntil>10);assert(v.atkDownUntil>10);assert(v.kbTime>0);assert(v.warpLeft>0,'positive control receives warp');
+v=unit('gold',true,s);game.units=[v,enemy];game.warped=[];e.damage(v,1,enemy);assert(v.hp<1e8,'ordinary damage is retained');assert(!v.freezeUntil||v.freezeUntil<=10);assert(!v.slowUntil||v.slowUntil<=10);assert(!v.atkDownUntil||v.atkDownUntil<=10);assert.equal(v.atkDownMult,1);assert.equal(v.kbTime,0);assert.equal(v.x,50);assert(!v.warpLeft);assert.equal(game.warped.length,0);
+// Health-threshold hitback remains despite hostile-push immunity.
+const direct=unit('dog',false,{...e.units.dog},49);v=unit('gold',true,s);game.units=[v,direct];e.damage(v,4e7,direct);assert(v.kbTime>0);assert(v.kb>0);
+// Boss entrance shockwave also remains.
+v=unit('gold',true,s);game.units=[v];h.bases.ally.x=90;h.shock();assert(v.bossKbTime>0);assert(v.bossKbEnd>v.x);
+const saved=JSON.parse(h.read());({e,h}=load(saved));for(const k of Object.keys(h.spec.gold))assert.equal(h.t.gold[k],1);assert.equal(h.t.beige.health,7);assert.equal(h.t.beige.miniWave,1);assert.equal(h.t.aqua.attack,2);assert.equal(h.t.slate.critical,1);assert.equal(h.t.legacyHealth,1);
+const report={date:'2026-12-06',id:'gold',purchases:5,totalXP:500000,immunities:['weaken','freeze','slow','knockback','warp'],checks:['clamped load/legacy and Beige preservation','ownership/XP/key/cap','purchase while using first form','first/second unchanged','third-form-only','all original attack/HP/economy stats retained','actual five effects positive/negative control','ordinary damage retained','health hitback retained','boss shockwave retained','reload']};fs.mkdirSync('work/content810',{recursive:true});fs.writeFileSync('work/content810/gold-talents-check.json',JSON.stringify(report,null,2));console.log('PASS',JSON.stringify(report));

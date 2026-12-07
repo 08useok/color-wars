@@ -1,0 +1,2931 @@
+{
+  "date": "2026-12-06",
+  "profile": {
+    "level": 30,
+    "fullTalents": true,
+    "trueFormsAll": true,
+    "maxIncome": true,
+    "treasures": "complete",
+    "cannonLevel": 10,
+    "policy": "smart2",
+    "limit": 600,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "summary": [
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "winners": [
+        "prior"
+      ],
+      "verified": true
+    },
+    {
+      "key": "705:1",
+      "i": 705,
+      "crown": 1,
+      "name": "스님의 수상한 수묵화",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "crown": 4,
+      "name": "스님의 수상한 수묵화",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "winners": [
+        "prior",
+        "researchControl"
+      ],
+      "verified": true
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "crown": 2,
+      "name": "스님의 수상한 수묵화",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "crown": 3,
+      "name": "스님의 수상한 수묵화",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "crown": 2,
+      "name": "인민과 당근",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "crown": 3,
+      "name": "인민과 당근",
+      "winners": [
+        "cap"
+      ],
+      "verified": true
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "winners": [
+        "prior",
+        "researchControl"
+      ],
+      "verified": true
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "winners": [
+        "researchControl",
+        "healthWall"
+      ],
+      "verified": true
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "winners": [
+        "healthWall",
+        "prior"
+      ],
+      "verified": true
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "winners": [
+        "researchControl",
+        "healthWall"
+      ],
+      "verified": true
+    }
+  ],
+  "rows": [
+    {
+      "key": "705:1",
+      "i": 705,
+      "crown": 1,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 106.63,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3199,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.93333333333011,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:1",
+      "i": 705,
+      "crown": 1,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3226,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.99999999999677,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "crown": 4,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.27,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3218,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.96666666666344,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "crown": 4,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3226,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.99999999999677,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "wisteria",
+        "lightrainbow",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 21.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 633,
+      "deployments": {
+        "lightrainbow": 1,
+        "wisteria": 1,
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 2,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 6.599999999999986,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "apricot",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 29.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 886,
+      "deployments": {
+        "apricot": 1,
+        "obsidian": 1,
+        "topaz": 1,
+        "magenta": 1,
+        "indigo": 2,
+        "slate": 5,
+        "darklilac": 1,
+        "peach": 4,
+        "mintcyan": 8,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 7.233333333333317,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "wisteria",
+        "lightrainbow",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 21.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 633,
+      "deployments": {
+        "lightrainbow": 1,
+        "wisteria": 1,
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 2,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 6.599999999999986,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "crown": 4,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 106.63,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3199,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.93333333333011,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:1",
+      "i": 705,
+      "crown": 1,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.27,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3218,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 101.96666666666344,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "apricot",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 34.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1036,
+      "deployments": {
+        "apricot": 1,
+        "obsidian": 1,
+        "topaz": 1,
+        "magenta": 1,
+        "indigo": 2,
+        "slate": 5,
+        "darklilac": 2,
+        "peach": 5,
+        "mintcyan": 10,
+        "white": 15
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 7.233333333333317,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "wisteria",
+        "lightrainbow",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 21.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 633,
+      "deployments": {
+        "lightrainbow": 1,
+        "wisteria": 1,
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 2,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 6.599999999999986,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "apricot",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 52.03,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1561,
+      "deployments": {
+        "apricot": 2,
+        "obsidian": 2,
+        "topaz": 2,
+        "magenta": 1,
+        "indigo": 3,
+        "slate": 8,
+        "darklilac": 2,
+        "peach": 8,
+        "mintcyan": 16,
+        "white": 23
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 7.233333333333317,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "crown": 2,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.07,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3212,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.39999999999675,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 32.13,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 964,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "violet": 1,
+        "midnight": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "cooper": 1,
+        "peach": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.1333333333333,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "crown": 2,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.37,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3221,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.26666666666343,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "crown": 2,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.93,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3238,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.29999999999676,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 32.33,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 970,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "brick": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "brown": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.333333333333293,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 39.07,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1172,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "violet": 1,
+        "midnight": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "cooper": 1,
+        "peach": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.1333333333333,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "crown": 3,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.37,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3221,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.33333333333009,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "crown": 3,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3213,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.33333333333009,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "crown": 3,
+      "name": "스님의 수상한 수묵화",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 107.67,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3230,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 102.43333333333008,
+          "enemies": 10,
+          "signs": 10
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 41.33,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1240,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "violet": 1,
+        "midnight": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "cooper": 1,
+        "peach": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 5,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.333333333333293,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 33.93,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1018,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "brick": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "brown": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.1333333333333,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "crown": 1,
+      "name": "블랙홀",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": false,
+      "timeout": false,
+      "seconds": 31.9,
+      "allyHp": 0,
+      "enemyHp": 390988,
+      "frames": 957,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 1,
+        "brick": 1,
+        "slate": 1,
+        "darklilac": 1,
+        "brown": 1,
+        "peach": 1,
+        "mintcyan": 1,
+        "white": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.1333333333333,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "crown": 2,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 81.9,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2457,
+      "deployments": {
+        "ash": 30,
+        "fusioncream": 2,
+        "slate": 15,
+        "mintcyan": 27,
+        "white": 26
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 49.93333333333306,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "crown": 2,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 79.27,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2378,
+      "deployments": {
+        "ash": 30,
+        "fusioncream": 2,
+        "slate": 14,
+        "mintcyan": 28,
+        "white": 25
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 49.93333333333306,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "crown": 2,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 117.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3531,
+      "deployments": {
+        "ash": 44,
+        "fusioncream": 3,
+        "slate": 24,
+        "mintcyan": 47,
+        "white": 45
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 49.93333333333306,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "crown": 3,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 1,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 123.87,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3716,
+      "deployments": {
+        "ash": 51,
+        "fusioncream": 3,
+        "slate": 25,
+        "mintcyan": 50,
+        "white": 49
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 46.23333333333327,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "crown": 3,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 2,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 164.37,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4931,
+      "deployments": {
+        "ash": 62,
+        "fusioncream": 4,
+        "slate": 33,
+        "mintcyan": 68,
+        "white": 64
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 46.43333333333326,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "crown": 3,
+      "name": "인민과 당근",
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "seed": 3,
+      "policy": "cap",
+      "cannon": "none",
+      "win": true,
+      "timeout": false,
+      "seconds": 206.83,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 6205,
+      "deployments": {
+        "ash": 84,
+        "fusioncream": 5,
+        "slate": 44,
+        "mintcyan": 89,
+        "white": 87
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 46.43333333333326,
+          "enemies": 7,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 120.47,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3614,
+      "deployments": {
+        "obsidian": 3,
+        "magenta": 3,
+        "indigo": 7,
+        "brick": 6,
+        "slate": 18,
+        "darklilac": 4,
+        "brown": 8,
+        "peach": 13,
+        "mintcyan": 29,
+        "white": 42
+      },
+      "metrics": {
+        "maxEnemyCount": 5,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 114.63,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3439,
+      "deployments": {
+        "obsidian": 3,
+        "magenta": 3,
+        "indigo": 7,
+        "brick": 6,
+        "slate": 18,
+        "darklilac": 4,
+        "brown": 8,
+        "peach": 14,
+        "mintcyan": 26,
+        "white": 36
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 86.5,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2595,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 7,
+        "violet": 6,
+        "midnight": 5,
+        "slate": 35,
+        "darklilac": 4,
+        "cooper": 9,
+        "peach": 32,
+        "white": 32
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 124.33,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3730,
+      "deployments": {
+        "obsidian": 3,
+        "magenta": 3,
+        "indigo": 8,
+        "brick": 6,
+        "slate": 18,
+        "darklilac": 5,
+        "brown": 9,
+        "peach": 16,
+        "mintcyan": 31,
+        "white": 44
+      },
+      "metrics": {
+        "maxEnemyCount": 5,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 92.97,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2789,
+      "deployments": {
+        "obsidian": 3,
+        "magenta": 3,
+        "indigo": 7,
+        "violet": 6,
+        "midnight": 5,
+        "slate": 32,
+        "darklilac": 4,
+        "cooper": 8,
+        "peach": 29,
+        "white": 31
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 79.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2391,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 7,
+        "violet": 5,
+        "midnight": 5,
+        "slate": 32,
+        "darklilac": 4,
+        "cooper": 8,
+        "peach": 30,
+        "white": 31
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 16.266666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "crown": 3,
+      "name": "호텔 화조풍월",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 130.03,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3901,
+      "deployments": {
+        "obsidian": 3,
+        "magenta": 3,
+        "indigo": 10,
+        "violet": 8,
+        "midnight": 7,
+        "slate": 49,
+        "darklilac": 5,
+        "cooper": 12,
+        "peach": 45,
+        "white": 44
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 12.066666666666634,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 59.87,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1796,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 4,
+        "brick": 3,
+        "slate": 9,
+        "darklilac": 2,
+        "brown": 4,
+        "peach": 8,
+        "mintcyan": 15,
+        "white": 23
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 15.33333333333329,
+          "enemies": 2,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 94.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2823,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 8,
+        "violet": 6,
+        "midnight": 5,
+        "slate": 36,
+        "darklilac": 4,
+        "cooper": 9,
+        "peach": 32,
+        "white": 31
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 17.133333333333344,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 52.57,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1577,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 4,
+        "violet": 3,
+        "midnight": 3,
+        "slate": 18,
+        "darklilac": 2,
+        "cooper": 4,
+        "peach": 16,
+        "white": 16
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 18.533333333333413,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 79.43,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2383,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 5,
+        "brick": 4,
+        "slate": 13,
+        "darklilac": 3,
+        "brown": 6,
+        "peach": 11,
+        "mintcyan": 23,
+        "white": 34
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 18.03333333333339,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "crown": 3,
+      "name": "결벽증 파수꾼",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 68.07,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2042,
+      "deployments": {
+        "obsidian": 2,
+        "magenta": 2,
+        "indigo": 5,
+        "brick": 3,
+        "slate": 10,
+        "darklilac": 3,
+        "brown": 5,
+        "peach": 9,
+        "mintcyan": 17,
+        "white": 22
+      },
+      "metrics": {
+        "maxEnemyCount": 9,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 18.2333333333334,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 44,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1320,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "violet": 2,
+        "midnight": 2,
+        "slate": 12,
+        "darklilac": 2,
+        "cooper": 3,
+        "peach": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 46.17,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1385,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "violet": 3,
+        "midnight": 2,
+        "slate": 12,
+        "darklilac": 2,
+        "cooper": 3,
+        "peach": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 43.2,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1296,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "violet": 2,
+        "midnight": 2,
+        "slate": 12,
+        "darklilac": 2,
+        "cooper": 3,
+        "peach": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 3,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 43.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1306,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "brick": 2,
+        "slate": 6,
+        "darklilac": 2,
+        "brown": 3,
+        "peach": 5,
+        "mintcyan": 11,
+        "white": 16
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 38.57,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1157,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "brick": 2,
+        "slate": 6,
+        "darklilac": 2,
+        "brown": 3,
+        "peach": 5,
+        "mintcyan": 11,
+        "white": 17
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "crown": 3,
+      "name": "돌 위에서 3분",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": true,
+      "timeout": false,
+      "seconds": 39.57,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 1187,
+      "deployments": {
+        "obsidian": 1,
+        "magenta": 1,
+        "indigo": 3,
+        "brick": 2,
+        "slate": 6,
+        "darklilac": 2,
+        "brown": 3,
+        "peach": 5,
+        "mintcyan": 11,
+        "white": 16
+      },
+      "metrics": {
+        "maxEnemyCount": 4,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.29999999999997,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 183.5,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 5505,
+      "deployments": {
+        "obsidian": 4,
+        "magenta": 4,
+        "indigo": 12,
+        "brick": 9,
+        "slate": 32,
+        "darklilac": 7,
+        "brown": 14,
+        "peach": 28,
+        "mintcyan": 60,
+        "white": 91
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.766666666666625,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 181.9,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 5457,
+      "deployments": {
+        "obsidian": 4,
+        "magenta": 4,
+        "indigo": 12,
+        "brick": 9,
+        "slate": 31,
+        "darklilac": 7,
+        "brown": 14,
+        "peach": 28,
+        "mintcyan": 59,
+        "white": 90
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.766666666666625,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 225.4,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 6762,
+      "deployments": {
+        "obsidian": 5,
+        "magenta": 5,
+        "indigo": 14,
+        "brick": 11,
+        "slate": 39,
+        "darklilac": 9,
+        "brown": 18,
+        "peach": 35,
+        "mintcyan": 74,
+        "white": 111
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.566666666666626,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "prior",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 249,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 7470,
+      "deployments": {
+        "obsidian": 6,
+        "magenta": 6,
+        "indigo": 21,
+        "violet": 17,
+        "midnight": 15,
+        "slate": 122,
+        "darklilac": 11,
+        "cooper": 29,
+        "peach": 116,
+        "white": 121
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.566666666666626,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "prior",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 254.6,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 7638,
+      "deployments": {
+        "obsidian": 6,
+        "magenta": 6,
+        "indigo": 22,
+        "violet": 18,
+        "midnight": 16,
+        "slate": 126,
+        "darklilac": 12,
+        "cooper": 29,
+        "peach": 120,
+        "white": 126
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.766666666666625,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "crown": 3,
+      "name": "종 마크를 모으는 자",
+      "layout": "prior",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "breaker",
+      "win": true,
+      "timeout": false,
+      "seconds": 255.87,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 7676,
+      "deployments": {
+        "obsidian": 6,
+        "magenta": 6,
+        "indigo": 22,
+        "violet": 18,
+        "midnight": 16,
+        "slate": 126,
+        "darklilac": 12,
+        "cooper": 29,
+        "peach": 119,
+        "white": 125
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 14.766666666666625,
+          "enemies": 0,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 6,
+        "magenta": 6,
+        "indigo": 12,
+        "brick": 9,
+        "slate": 20,
+        "darklilac": 6,
+        "brown": 10,
+        "peach": 15,
+        "mintcyan": 30,
+        "white": 41
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 5,
+        "magenta": 5,
+        "indigo": 11,
+        "brick": 8,
+        "slate": 22,
+        "darklilac": 7,
+        "brown": 10,
+        "peach": 14,
+        "mintcyan": 30,
+        "white": 46
+      },
+      "metrics": {
+        "maxEnemyCount": 8,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 5,
+        "magenta": 4,
+        "indigo": 11,
+        "brick": 8,
+        "slate": 24,
+        "darklilac": 6,
+        "brown": 11,
+        "peach": 18,
+        "mintcyan": 34,
+        "white": 47
+      },
+      "metrics": {
+        "maxEnemyCount": 8,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 3,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 4,
+        "magenta": 4,
+        "indigo": 7,
+        "violet": 5,
+        "midnight": 5,
+        "slate": 22,
+        "darklilac": 3,
+        "cooper": 5,
+        "peach": 15,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 8,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 2,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 5,
+        "magenta": 4,
+        "indigo": 9,
+        "violet": 8,
+        "midnight": 7,
+        "slate": 21,
+        "darklilac": 3,
+        "cooper": 6,
+        "peach": 16,
+        "white": 16
+      },
+      "metrics": {
+        "maxEnemyCount": 8,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    },
+    {
+      "key": "696:1",
+      "i": 696,
+      "crown": 1,
+      "name": "윤회의 소용돌이",
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "seed": 1,
+      "policy": "smart2",
+      "cannon": "basic",
+      "win": false,
+      "timeout": true,
+      "seconds": 600,
+      "allyHp": 60000,
+      "enemyHp": 1,
+      "frames": 18000,
+      "deployments": {
+        "obsidian": 4,
+        "magenta": 4,
+        "indigo": 8,
+        "violet": 5,
+        "midnight": 4,
+        "slate": 19,
+        "darklilac": 3,
+        "cooper": 6,
+        "peach": 16,
+        "white": 15
+      },
+      "metrics": {
+        "maxEnemyCount": 8,
+        "signPeak": 0,
+        "bossSpawns": 1,
+        "firstCastleHit": {
+          "time": 11.699999999999969,
+          "enemies": 1,
+          "signs": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1987 @@
+{
+  "date": "2026-12-06",
+  "postAttackWaitFix": true,
+  "scope": "Only the 47 previously failed conditions; original fixed deck; current cumulative treasures and stage restrictions",
+  "profile": {
+    "level": 30,
+    "fullTalents": true,
+    "trueFormsAll": true,
+    "maxIncome": true,
+    "treasures": "complete",
+    "cannonLevel": 10,
+    "policy": "smart2",
+    "limit": 600,
+    "seeds": [
+      1,
+      2,
+      3
+    ]
+  },
+  "totalBattles": 213,
+  "originalFixedDeckReliable": 33,
+  "automaticWithStageSpecificDeck": 39,
+  "manual": 8,
+  "verified": [
+    {
+      "key": "696:1",
+      "i": 696,
+      "name": "윤회의 소용돌이",
+      "crown": 1,
+      "manual": false,
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "apricot",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "애프리",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        29.53,
+        34.53,
+        52.03
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "858:4",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        32.23,
+        36.17,
+        51.43
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "981:1",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        75.93,
+        82.5,
+        91.5
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "981:4",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        75.93,
+        91.5,
+        82.5
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "983:1",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        37.6,
+        38.9,
+        50.4
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "983:4",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        37.6,
+        50.4,
+        38.9
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "1009:1",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        19.9,
+        19.9,
+        20.13
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "1009:4",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        19.9,
+        19.9,
+        20.13
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "703:1",
+      "i": 703,
+      "name": "고수의 큐비즘",
+      "crown": 1,
+      "manual": true,
+      "layout": "garnet",
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "names": [
+        "민트시안",
+        "슬레이트",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "화이트",
+        "피치",
+        "인디고",
+        "가넷",
+        "다크 라일락"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        31.43,
+        32.47,
+        31.43
+      ],
+      "source": "cubism-after-attack-fix-2026-12-06.json"
+    },
+    {
+      "key": "703:4",
+      "i": 703,
+      "name": "고수의 큐비즘",
+      "crown": 4,
+      "manual": true,
+      "layout": "garnet",
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "names": [
+        "민트시안",
+        "슬레이트",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "화이트",
+        "피치",
+        "인디고",
+        "가넷",
+        "다크 라일락"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        31.43,
+        32.47,
+        31.43
+      ],
+      "source": "cubism-after-attack-fix-2026-12-06.json"
+    },
+    {
+      "key": "705:1",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 1,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        106.63,
+        107.53,
+        107.27
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 4,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        107.27,
+        107.53,
+        106.63
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "804:1",
+      "i": 804,
+      "name": "안드로메다",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        121.77,
+        124.47,
+        122.13
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "name": "블랙홀",
+      "crown": 1,
+      "manual": false,
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "wisteria",
+        "lightrainbow",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "위스테리아",
+        "라이트 레인보우",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        21.1,
+        21.1,
+        21.1
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "858:1",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        32.23,
+        51.43,
+        36.17
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "885:1",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        46.4,
+        55.97,
+        47.37
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "885:4",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        46.4,
+        47.37,
+        55.97
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "933:1",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 1,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        84.5,
+        81.17,
+        77.53
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "933:4",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 4,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        84.5,
+        81.17,
+        77.53
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 2,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        107.07,
+        107.37,
+        107.93
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 3,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        107.37,
+        107.1,
+        107.67
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "811:3",
+      "i": 811,
+      "name": "아히요 고원",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        33.93,
+        36.8,
+        40.8
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 2,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        81.9,
+        79.27,
+        117.7
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 3,
+      "manual": true,
+      "layout": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        123.87,
+        164.37,
+        206.83
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "880:2",
+      "i": 880,
+      "name": "속죄 바캉스",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        50.53,
+        52.57,
+        52.53
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "880:3",
+      "i": 880,
+      "name": "속죄 바캉스",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        58.03,
+        56.57,
+        63.27
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "885:2",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        83.37,
+        84.77,
+        80.47
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 3,
+      "manual": false,
+      "layout": "prior",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "브라운",
+        "브릭",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        120.47,
+        114.63,
+        124.33
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "name": "결벽증 파수꾼",
+      "crown": 3,
+      "manual": false,
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "names": [
+        "쿠퍼",
+        "미드나잇",
+        "인디고",
+        "바이올",
+        "다크 라일락",
+        "화이트",
+        "피치",
+        "마젠타",
+        "옵시디언",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        79.7,
+        94.1,
+        52.57
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "910:2",
+      "i": 910,
+      "name": "끈적끈적 샤워",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        59.03,
+        52.67,
+        74.07
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "910:3",
+      "i": 910,
+      "name": "끈적끈적 샤워",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        62.3,
+        63.77,
+        75.6
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "925:2",
+      "i": 925,
+      "name": "블러디 부두",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        92.07,
+        114.13,
+        113.77
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "925:3",
+      "i": 925,
+      "name": "블러디 부두",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        166.83,
+        170.77,
+        169.07
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "932:2",
+      "i": 932,
+      "name": "교장 선생님의 반역",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        55.87,
+        62.1,
+        63.17
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "932:3",
+      "i": 932,
+      "name": "교장 선생님의 반역",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        61.9,
+        60.7,
+        60.27
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "933:2",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        116.33,
+        125.13,
+        121.37
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 3,
+      "manual": false,
+      "layout": "healthWall",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "브라운",
+        "브릭",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        183.5,
+        181.9,
+        225.4
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "936:2",
+      "i": 936,
+      "name": "즐거운 강제 노동",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        38.13,
+        37.33,
+        45.93
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "name": "돌 위에서 3분",
+      "crown": 3,
+      "manual": false,
+      "layout": "researchControl",
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "names": [
+        "쿠퍼",
+        "미드나잇",
+        "인디고",
+        "바이올",
+        "다크 라일락",
+        "화이트",
+        "피치",
+        "마젠타",
+        "옵시디언",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        44,
+        46.17,
+        43.2
+      ],
+      "source": "attack-wait-solutions-2026-12-06.json"
+    },
+    {
+      "key": "955:2",
+      "i": 955,
+      "name": "백성의 손에 횃불",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        83.93,
+        107.1,
+        164.2
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "955:3",
+      "i": 955,
+      "name": "백성의 손에 횃불",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        123.53,
+        125.13,
+        271.67
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "981:2",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        100.1,
+        110.3,
+        114.53
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "981:3",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        187.4,
+        217.87,
+        182.3
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "983:2",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        53.2,
+        72,
+        72.27
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "983:3",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        38.13,
+        82.63,
+        91
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "1009:2",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 2,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        19.93,
+        21.73,
+        22.53
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    },
+    {
+      "key": "1009:3",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 3,
+      "manual": false,
+      "layout": "original",
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        24.33,
+        23.97,
+        20.1
+      ],
+      "source": "attack-wait-real-battles-2026-12-06.json"
+    }
+  ]
+}

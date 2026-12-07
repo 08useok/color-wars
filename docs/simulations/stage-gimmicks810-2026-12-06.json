@@ -1,0 +1,3710 @@
+{
+  "date": "2026-12-06",
+  "profile": {
+    "level": 30,
+    "treasures": "complete",
+    "fullTalents": true,
+    "maxIncome": true,
+    "limit": 600,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "cannon": "not fired"
+  },
+  "summary": [
+    {
+      "stage": "monk",
+      "policy": "smart2",
+      "wins": 0,
+      "total": 12,
+      "maxEnemies": 10,
+      "bosses": 0
+    },
+    {
+      "stage": "monk",
+      "policy": "cap",
+      "wins": 12,
+      "total": 12,
+      "maxEnemies": 10,
+      "bosses": 0
+    },
+    {
+      "stage": "carrots",
+      "policy": "smart2",
+      "wins": 12,
+      "total": 12,
+      "maxEnemies": 7,
+      "bosses": 0
+    },
+    {
+      "stage": "carrots",
+      "policy": "cap",
+      "wins": 12,
+      "total": 12,
+      "maxEnemies": 7,
+      "bosses": 0
+    }
+  ],
+  "rows": [
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 21.5,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 645,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 9,
+        "mintcyan": 11,
+        "white": 11
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "gonzales",
+          "hp": 10180,
+          "x": 83.18500000000003
+        },
+        {
+          "type": "sunfish",
+          "hp": 14400000,
+          "x": 34.16433333333374
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 48.805333333333685
+        },
+        {
+          "type": "gonzales",
+          "hp": 1097517,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1136408,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1125800,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 1173600,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 41.83733333333348
+        },
+        {
+          "type": "gonzales",
+          "hp": 1173400,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1157400,
+          "x": 82.3150000000001
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 23.57,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 707,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 31.481000000000464
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 55.148000000000536
+        },
+        {
+          "type": "gonzales",
+          "hp": 877766,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 887419,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 943685,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.30666666666709
+        },
+        {
+          "type": "gonzales",
+          "hp": 976800,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977000,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 954154,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 32.72533333333322
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 122.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3676,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 107.3333333333298,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 9.864239999999992
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 9.220199999999993
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.933959999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 22539,
+          "x": 1.14496
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 7.431199999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37458,
+          "x": 0.8587199999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37533,
+          "x": 7.442239999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 67521,
+          "x": 7.15599999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 75018,
+          "x": 8.075239999999996
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 22.8,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 684,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 11,
+        "white": 11
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 14400000,
+          "x": 29.763666666667078
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 52.289333333333786
+        },
+        {
+          "type": "gonzales",
+          "hp": 1070089,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1128711,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 1172200,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 48.44800000000034
+        },
+        {
+          "type": "gonzales",
+          "hp": 1173000,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1146477,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1158000,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 16.020000000000035
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 123.2,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3696,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.46666666666324,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 6.135000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 6.960000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 8.16
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 11.020239999999982
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 7.431199999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17533,
+          "x": 11.939479999999987
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17533,
+          "x": 10.150479999999991
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 8.862399999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 62440,
+          "x": 11.95051999999998
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 122.3,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3669,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 107.39999999999647,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 9.363319999999993
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37458,
+          "x": 8.862399999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.504599999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.146799999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 22539,
+          "x": 0.0600000000000005
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37533,
+          "x": 11.152319999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37533,
+          "x": 8.157839999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 44955,
+          "x": 6.858719999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 67521,
+          "x": 6.07156
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 82440,
+          "x": 7.860559999999996
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 22.27,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 668,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 11,
+        "white": 11
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 35.88166666666701
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.664000000000435
+        },
+        {
+          "type": "gonzales",
+          "hp": 879217,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 921639,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 913485,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977200,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 44.78533333333357
+        },
+        {
+          "type": "gonzales",
+          "hp": 973777,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977200,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 979000,
+          "x": 82.88666666666677
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 121.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3633,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.19999999999659,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 9.506439999999992
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 8.790839999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 8.801879999999986
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 8.504599999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 6.540000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 0.7155999999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 24955,
+          "x": 7.288079999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 32452,
+          "x": 11.295439999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 55018,
+          "x": 11.939479999999987
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 0.42936
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 119.93,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3598,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 107.19999999999648,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 54955,
+          "x": 10.57983999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 10.447759999999983
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 9.577999999999992
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 54955,
+          "x": 9.291759999999993
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 9.005519999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 7.216519999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 55030,
+          "x": 11.366999999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 62452,
+          "x": 8.003679999999996
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 77521,
+          "x": 0.7350000000000003
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 92515,
+          "x": 8.719279999999994
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 121.73,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3652,
+      "deployments": {
+        "ash": 12,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 106.03333333332988,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.647719999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.146799999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 8.157839999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 30036,
+          "x": 7.860559999999996
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37458,
+          "x": 6.0600000000000005
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37533,
+          "x": 9.577999999999992
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 37533,
+          "x": 6.858719999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 45030,
+          "x": 11.152319999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 67521,
+          "x": 6.735
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 75018,
+          "x": 6.572479999999999
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 27.6,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 828,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 44.46833333333337
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 65.95733333333403
+        },
+        {
+          "type": "gonzales",
+          "hp": 831918,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 916270,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 965700,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 60.686666666667364
+        },
+        {
+          "type": "gonzales",
+          "hp": 973800,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 889700,
+          "x": 81.17166666666675
+        },
+        {
+          "type": "gonzales",
+          "hp": 958654,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.75333333333377
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 2,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 23.67,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 710,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 14400000,
+          "x": 37.652666666666946
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 54.61200000000052
+        },
+        {
+          "type": "gonzales",
+          "hp": 1083171,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1142454,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1156600,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 49.3413333333337
+        },
+        {
+          "type": "gonzales",
+          "hp": 1173000,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1134500,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 1157600,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4356000,
+          "x": 14.858666666666693
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 22.6,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 678,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 11,
+        "white": 11
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 15600000,
+          "x": 35.93533333333367
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 51.75333333333377
+        },
+        {
+          "type": "gonzales",
+          "hp": 1178263,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1256054,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1262100,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 46.48266666666695
+        },
+        {
+          "type": "gonzales",
+          "hp": 1270800,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1213731,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 1271000,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 25.66799999999993
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 1,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 124.37,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3731,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.46666666666324,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 8.289919999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 8.014719999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 7.1449599999999975
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 6.735
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 9.363319999999993
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 6.858719999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 11.00919999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 6.572479999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 100000,
+          "x": 11.359639999999997
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 20.97,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 629,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 5,
+        "ash": 9,
+        "mintcyan": 10,
+        "white": 10
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "gonzales",
+          "hp": 24057,
+          "x": 80.61000000000003
+        },
+        {
+          "type": "sunfish",
+          "hp": 15600000,
+          "x": 26.81200000000032
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 47.37600000000031
+        },
+        {
+          "type": "gonzales",
+          "hp": 1157820,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1218811,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1271400,
+          "x": 80.60000000000008
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 43.44533333333353
+        },
+        {
+          "type": "gonzales",
+          "hp": 1271600,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1255600,
+          "x": 80.0283333333334
+        },
+        {
+          "type": "gonzales",
+          "hp": 1264500,
+          "x": 82.88666666666677
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 20.6,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 618,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 5,
+        "ash": 9,
+        "mintcyan": 10,
+        "white": 10
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.4666666666666535,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "gonzales",
+          "hp": 16757,
+          "x": 82.04166666666677
+        },
+        {
+          "type": "sunfish",
+          "hp": 15600000,
+          "x": 32.71533333333379
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 46.393333333333615
+        },
+        {
+          "type": "gonzales",
+          "hp": 1207840,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1209854,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 1229931,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1271600,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "sleipnir",
+          "hp": 4719000,
+          "x": 39.42533333333341
+        },
+        {
+          "type": "gonzales",
+          "hp": 1262900,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 1271800,
+          "x": 82.88666666666677
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 123.2,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3696,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.46666666666324,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 6.135000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 6.960000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 8.16
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 11.020239999999982
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 7.431199999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17533,
+          "x": 11.939479999999987
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17533,
+          "x": 10.150479999999991
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 8.862399999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 62440,
+          "x": 11.95051999999998
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 122.57,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3677,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 107.69999999999645,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 7.788999999999996
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 32539,
+          "x": 0
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 32539,
+          "x": 0.2400000000000002
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47458,
+          "x": 7.08443999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 6.858719999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 11.438559999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 54955,
+          "x": 8.933959999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 2.1600000000000006
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 84943,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 92440,
+          "x": 6.286239999999999
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 3,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 122.63,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3679,
+      "deployments": {
+        "ash": 13,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 107.56666666666312,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 8.433039999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 32539,
+          "x": 0.3578
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 7.574319999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 39961,
+          "x": 0.0600000000000005
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 40036,
+          "x": 6.930279999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 11.080759999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 6.94131999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47533,
+          "x": 6.540000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 84943,
+          "x": 7.8149999999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 85018,
+          "x": 6.644039999999999
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 27.6,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 828,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 44.46833333333337
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 65.95733333333403
+        },
+        {
+          "type": "gonzales",
+          "hp": 831918,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 916270,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 965700,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 60.686666666667364
+        },
+        {
+          "type": "gonzales",
+          "hp": 973800,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 889700,
+          "x": 81.17166666666675
+        },
+        {
+          "type": "gonzales",
+          "hp": 958654,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.75333333333377
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 23.57,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 707,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 12,
+        "white": 12
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 31.481000000000464
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 55.148000000000536
+        },
+        {
+          "type": "gonzales",
+          "hp": 877766,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 887419,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 943685,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.30666666666709
+        },
+        {
+          "type": "gonzales",
+          "hp": 976800,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977000,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 954154,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 32.72533333333322
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 121.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3633,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.19999999999659,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 9.506439999999992
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 8.790839999999994
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 8.801879999999986
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 8.504599999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 6.540000000000001
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 0.7155999999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 24955,
+          "x": 7.288079999999997
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 32452,
+          "x": 11.295439999999989
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 55018,
+          "x": 11.939479999999987
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 0.42936
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 27.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 831,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 15709,
+          "x": 13.42666666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 16106,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23406,
+          "x": 14.639333333333338
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 358200,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 445,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": false,
+      "timeout": false,
+      "seconds": 22.27,
+      "allyHp": 0,
+      "enemyHp": 242503,
+      "frames": 668,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 6,
+        "ash": 10,
+        "mintcyan": 11,
+        "white": 11
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 6.1666666666666545,
+          "enemies": 1,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "sunfish",
+          "hp": 12000000,
+          "x": 35.88166666666701
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 51.664000000000435
+        },
+        {
+          "type": "gonzales",
+          "hp": 879217,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 921639,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "gonzales",
+          "hp": 913485,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977200,
+          "x": 82.88666666666677
+        },
+        {
+          "type": "sleipnir",
+          "hp": 3630000,
+          "x": 44.78533333333357
+        },
+        {
+          "type": "gonzales",
+          "hp": 973777,
+          "x": 82.3150000000001
+        },
+        {
+          "type": "gonzales",
+          "hp": 977200,
+          "x": 81.74333333333342
+        },
+        {
+          "type": "gonzales",
+          "hp": 979000,
+          "x": 82.88666666666677
+        }
+      ]
+    },
+    {
+      "stage": "monk",
+      "crown": 4,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 124.37,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3731,
+      "deployments": {
+        "ash": 11,
+        "fusioncream": 1
+      },
+      "metrics": {
+        "maxEnemyCount": 10,
+        "signPeak": 10,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 105.46666666666324,
+          "enemies": 10,
+          "signs": 10
+        }
+      },
+      "foes": [
+        {
+          "type": "signboardgirl",
+          "hp": 9961,
+          "x": 8.289919999999995
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 8.014719999999988
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 7.1449599999999975
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 2539,
+          "x": 6.735
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 9.363319999999993
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 17458,
+          "x": 6.858719999999998
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 10036,
+          "x": 9.84
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 11.00919999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 47521,
+          "x": 6.572479999999999
+        },
+        {
+          "type": "signboardgirl",
+          "hp": 100000,
+          "x": 11.359639999999997
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 27.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 831,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 15509,
+          "x": 13.42666666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 16106,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23806,
+          "x": 14.639333333333338
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 358200,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 645,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 31.13,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 934,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 8,
+        "ash": 14,
+        "mintcyan": 16,
+        "white": 15
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 8134,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 327259,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 9913,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39600,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 85.4,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2562,
+      "deployments": {
+        "ash": 29,
+        "fusioncream": 2,
+        "slate": 14,
+        "mintcyan": 27,
+        "white": 27
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 46.53333333333325,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 4486,
+          "x": 14.345999999999908
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 116.03,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3481,
+      "deployments": {
+        "ash": 41,
+        "fusioncream": 3,
+        "slate": 23,
+        "mintcyan": 44,
+        "white": 41
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 56.49999999999935,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 259607,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 12781,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 34475,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 9137,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39200,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39800,
+          "x": 15.915333333333221
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 27.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 831,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 15709,
+          "x": 13.42666666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 16106,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23406,
+          "x": 14.639333333333338
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 358200,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 445,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 154.8,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4644,
+      "deployments": {
+        "ash": 58,
+        "fusioncream": 3,
+        "slate": 31,
+        "mintcyan": 60,
+        "white": 59
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 50.33333333333304,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 10747,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 49400,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 51000,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 32833,
+          "x": 13.24999999999958
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 59000,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 59400,
+          "x": 14.631333333333234
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 1,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 161.23,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4837,
+      "deployments": {
+        "ash": 54,
+        "fusioncream": 4,
+        "slate": 32,
+        "mintcyan": 61,
+        "white": 57
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 72.53333333333178,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 239312,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 25650,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 34450,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 37000,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 17987,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 31554,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.27333333333322
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 27.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 831,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 7,
+        "ash": 12,
+        "mintcyan": 14,
+        "white": 14
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 15509,
+          "x": 13.42666666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 16106,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23806,
+          "x": 14.639333333333338
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 358200,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 645,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 31.13,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 934,
+      "deployments": {
+        "fusioncream": 1,
+        "slate": 8,
+        "ash": 14,
+        "mintcyan": 16,
+        "white": 15
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 21.133333333333542,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 8134,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "cadaverbear",
+          "hp": 327259,
+          "x": 14.25454545454556
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 9913,
+          "x": 15.138666666666673
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39600,
+          "x": 15.138666666666673
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 85.4,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 2562,
+      "deployments": {
+        "ash": 29,
+        "fusioncream": 2,
+        "slate": 14,
+        "mintcyan": 27,
+        "white": 27
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 46.53333333333325,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 4486,
+          "x": 14.345999999999908
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 156.53,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4696,
+      "deployments": {
+        "fusioncream": 4,
+        "slate": 38,
+        "ash": 66,
+        "mintcyan": 76,
+        "white": 74
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 29.26666666666728,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 250072,
+          "x": 15.147878787878884
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 49125,
+          "x": 12.974666666666371
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 51800,
+          "x": 12.966666666666258
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 9290,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 56200,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 52103,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 47556,
+          "x": 15.407999999999825
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 145.03,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4351,
+      "deployments": {
+        "fusioncream": 4,
+        "slate": 34,
+        "ash": 58,
+        "mintcyan": 64,
+        "white": 63
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 29.26666666666728,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "coffinzoge",
+          "hp": 27111,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 28928,
+          "x": 13.965333333332927
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 59600,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 60000,
+          "x": 13.926000000000004
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 116.03,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 3481,
+      "deployments": {
+        "ash": 41,
+        "fusioncream": 3,
+        "slate": 23,
+        "mintcyan": 44,
+        "white": 41
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 56.49999999999935,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 259607,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 12781,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 34475,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 9137,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39200,
+          "x": 13.64066666666667
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 39800,
+          "x": 15.915333333333221
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 2,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 220.33,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 6610,
+      "deployments": {
+        "ash": 69,
+        "fusioncream": 5,
+        "slate": 44,
+        "mintcyan": 83,
+        "white": 75
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 45.76666666666663,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 528260,
+          "x": 12.566545454545398
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 29711,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 65600,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 64953,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 77200,
+          "x": 12.856000000000002
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 79000,
+          "x": 12.998666666666669
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 215.9,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 6477,
+      "deployments": {
+        "ash": 82,
+        "fusioncream": 5,
+        "slate": 46,
+        "mintcyan": 92,
+        "white": 88
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 45.76666666666663,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 525882,
+          "x": 12.209212121212062
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 71775,
+          "x": 15.112666666666271
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 73925,
+          "x": 15.112666666666271
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 73000,
+          "x": 15.112666666666271
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 69228,
+          "x": 15.255333333332935
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 79400,
+          "x": 15.255333333332935
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 192.27,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 5768,
+      "deployments": {
+        "fusioncream": 5,
+        "slate": 47,
+        "ash": 83,
+        "mintcyan": 96,
+        "white": 95
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 27.6666666666672,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 156676,
+          "x": 15.147878787878884
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 6442,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 50400,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 45678,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 57200,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 54400,
+          "x": 15.12266666666651
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 2,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 195.5,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 5865,
+      "deployments": {
+        "fusioncream": 5,
+        "slate": 48,
+        "ash": 85,
+        "mintcyan": 98,
+        "white": 98
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 20.933333333333533,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 622621,
+          "x": 14.96921212121222
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 53653,
+          "x": 13.909999999999783
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 46706,
+          "x": 13.917999999999964
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 11073,
+          "x": 15.114666666666313
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 30483,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 1910,
+          "x": 15.629999999999901
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 1,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 302.13,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 9064,
+      "deployments": {
+        "ash": 125,
+        "fusioncream": 7,
+        "slate": 68,
+        "mintcyan": 137,
+        "white": 134
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 50.33333333333304,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 274989,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23706,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 23512,
+          "x": 14.773999999999898
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 27711,
+          "x": 15.70133333333321
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 58000,
+          "x": 14.631333333333234
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 11446,
+          "x": 15.74666666666619
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 59400,
+          "x": 15.70133333333321
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 287.1,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 8613,
+      "deployments": {
+        "ash": 103,
+        "fusioncream": 6,
+        "slate": 62,
+        "mintcyan": 120,
+        "white": 111
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 54.96666666666611,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 522807,
+          "x": 12.209212121212062
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 64000,
+          "x": 14.034666666666158
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 63800,
+          "x": 14.034666666666158
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 63800,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 60850,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 43493,
+          "x": 15.683333333332925
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 76000,
+          "x": 14.034666666666158
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 4,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 161.23,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 4837,
+      "deployments": {
+        "ash": 54,
+        "fusioncream": 4,
+        "slate": 32,
+        "mintcyan": 61,
+        "white": 57
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 72.53333333333178,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 239312,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 25650,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 34450,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 37000,
+          "x": 12.998666666666669
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 17987,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 31554,
+          "x": 15.27333333333322
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 40000,
+          "x": 15.27333333333322
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 2,
+      "seed": 3,
+      "policy": "cap",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 347.7,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 10431,
+      "deployments": {
+        "ash": 132,
+        "fusioncream": 8,
+        "slate": 78,
+        "mintcyan": 155,
+        "white": 148
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 50.33333333333304,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 208220,
+          "x": 15.246545454545423
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 29359,
+          "x": 13.997333333333337
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 34131,
+          "x": 15.986666666666537
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 58600,
+          "x": 15.986666666666537
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 51903,
+          "x": 15.986666666666537
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 59600,
+          "x": 15.986666666666537
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 3,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 323.83,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 9715,
+      "deployments": {
+        "fusioncream": 8,
+        "slate": 79,
+        "ash": 140,
+        "mintcyan": 162,
+        "white": 162
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 20.933333333333533,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 516368,
+          "x": 14.96921212121222
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 57000,
+          "x": 13.917999999999964
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 52025,
+          "x": 13.926000000000004
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 24133,
+          "x": 15.114666666666313
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 12230,
+          "x": 15.629999999999901
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 79600,
+          "x": 13.926000000000004
+        }
+      ]
+    },
+    {
+      "stage": "carrots",
+      "crown": 3,
+      "seed": 1,
+      "policy": "smart2",
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "win": true,
+      "timeout": false,
+      "seconds": 367.57,
+      "allyHp": 60000,
+      "enemyHp": 0,
+      "frames": 11027,
+      "deployments": {
+        "fusioncream": 9,
+        "slate": 90,
+        "ash": 160,
+        "mintcyan": 183,
+        "white": 183
+      },
+      "metrics": {
+        "maxEnemyCount": 7,
+        "signPeak": 0,
+        "bossSpawns": 0,
+        "firstCastleHit": {
+          "time": 20.933333333333533,
+          "enemies": 7,
+          "signs": 0
+        }
+      },
+      "foes": [
+        {
+          "type": "cadaverbear",
+          "hp": 535876,
+          "x": 14.96921212121222
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 55200,
+          "x": 14.702666666666632
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 18890,
+          "x": 14.710666666666672
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 65600,
+          "x": 14.710666666666672
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 13515,
+          "x": 14.765999999999785
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 61477,
+          "x": 15.114666666666313
+        },
+        {
+          "type": "coffinzoge",
+          "hp": 49340,
+          "x": 15.629999999999901
+        }
+      ]
+    }
+  ]
+}

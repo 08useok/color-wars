@@ -1053,10 +1053,8 @@ function yellowUnlocked(){return cleared.some(i=>i>=5)}
 function greenUnlocked(){return cleared.some(i=>i>=6)}
 function cooldownKey(type){return type==='red'?'spawnCd':type+'Cd'}
 function unitCooldown(type){return game[cooldownKey(type)]||0}
-function reset(){syncBasePositions();last=0;game={money:0,level:0,units:[],defeated:[],spawnCd:0,orangeCd:0,yellowCd:0,greenCd:0,cyanCd:0,blueCd:0,purpleCd:0,pinkCd:0,boomerangs:[],projectiles:[],shots:[],effects:[],running:false,ended:false,tutorial:0,paused:false,elapsed:0,speedMultiplier:1,speedUnlocked:false,auto:false,autoUnlocked:false};game.allyCombos=activeAllyCombos();game.spawnRules=(STAGE_SPAWNS[selectedStage]||[]).map(r=>({...r,triggered:false,clock:0,spawned:0}));data.bases.ally.hp=data.bases.ally.max=baseHpFor();data.bases.ally.attackLock=null;data.bases.enemy.hp=data.bases.enemy.max=stageBaseHp(selectedStage);data.bases.enemy.attackLock=null;game.tutorial=selectedStage===0?0:6;$('#field').style.background=`linear-gradient(${STAGES[selectedStage].sky} 0 32%,${STAGES[selectedStage].land} 32% 100%)`;$('#field').setAttribute('aria-label',STAGES[selectedStage].name+' 전장');$('#stageMenu').classList.add('hidden');unitsEl.innerHTML='';$('#result').classList.add('hidden');tutorial();render()}
-const ENGAGE_SYNC_WINDOW=.12;// how close (sec) two attackers' swing-starts must be to count as "the same motion" and land together; only allies take turns on a shared target (anti-spam), enemies keep their own original attack rhythm
-function canEngage(target){const lock=target.attackLock;return!lock||game.elapsed>=lock.until||game.elapsed<lock.joinBy}
-function lockEngage(target,duration){if(!target.attackLock||game.elapsed>=target.attackLock.until)target.attackLock={until:game.elapsed+duration,joinBy:game.elapsed+ENGAGE_SYNC_WINDOW}}
+function reset(){syncBasePositions();last=0;game={money:0,level:0,units:[],defeated:[],spawnCd:0,orangeCd:0,yellowCd:0,greenCd:0,cyanCd:0,blueCd:0,purpleCd:0,pinkCd:0,boomerangs:[],projectiles:[],shots:[],effects:[],running:false,ended:false,tutorial:0,paused:false,elapsed:0,speedMultiplier:1,speedUnlocked:false,auto:false,autoUnlocked:false};game.allyCombos=activeAllyCombos();game.spawnRules=(STAGE_SPAWNS[selectedStage]||[]).map(r=>({...r,triggered:false,clock:0,spawned:0}));data.bases.ally.hp=data.bases.ally.max=baseHpFor();data.bases.enemy.hp=data.bases.enemy.max=stageBaseHp(selectedStage);game.tutorial=selectedStage===0?0:6;$('#field').style.background=`linear-gradient(${STAGES[selectedStage].sky} 0 32%,${STAGES[selectedStage].land} 32% 100%)`;$('#field').setAttribute('aria-label',STAGES[selectedStage].name+' 전장');$('#stageMenu').classList.add('hidden');unitsEl.innerHTML='';$('#result').classList.add('hidden');tutorial();render()}
+// Each unit attacks on its own cooldown; allies never reserve a shared target.
 const ALLY_DEPLOY_LIMIT=50;// Battle Cats' default Cat Deploy Limit (special restriction stages there lower or raise it); caps how many allies can be on the field at once so cheap units can't stack infinitely.
 function allyDeployCount(){return game.units.filter(u=>u.ally&&u.hp>0).length}
 function allyDeployFull(){return allyDeployCount()>=ALLY_DEPLOY_LIMIT}
@@ -1468,17 +1466,17 @@ game.spawnCd=Math.max(0,game.spawnCd-dt);game.orangeCd=Math.max(0,game.orangeCd-
   if(u.bossKbTime>0){tickBossKnockback(u,dt);continue}
   if(u.kbTime>0){tickHitback(u,dt);continue}
   if(u.freezeUntil>game.elapsed){animateUnit(u);continue}
-  if(u.pendingAttack){u.pendingAttack.remaining-=dt;if(u.pendingAttack.remaining<=0){const p=u.pendingAttack,hits=(u.stats||data.units[u.type]).hits,h=hits?.[p.hit];u.pendingAttack=null;u.currentHit=h||null;fire(u,undefined,h?h.share:1);u.currentHit=null;if(game.ended)break;if(h&&hits[p.hit+1])u.pendingAttack={remaining:hits[p.hit+1].at-h.at+p.remaining,hit:p.hit+1}}}
-  u.atkCd-=dt;u.animTime+=dt;u.attackTime=Math.max(0,u.attackTime-dt);u.hurtTime=Math.max(0,u.hurtTime-dt);
+  if(u.pendingAttack){u.pendingAttack.remaining-=dt;if(u.pendingAttack.remaining<=(u.ally?1e-9:0)){const p=u.pendingAttack,hits=(u.stats||data.units[u.type]).hits,h=hits?.[p.hit];u.pendingAttack=null;u.currentHit=h||null;fire(u,undefined,h?h.share:1);u.currentHit=null;if(game.ended)break;if(h&&hits[p.hit+1])u.pendingAttack={remaining:hits[p.hit+1].at-h.at+p.remaining,hit:p.hit+1}}}
+  u.atkCd-=dt;if(u.ally&&Math.abs(u.atkCd)<1e-9)u.atkCd=0;u.animTime+=dt;u.attackTime=Math.max(0,u.attackTime-dt);u.hurtTime=Math.max(0,u.hurtTime-dt);
   let d=u.stats||data.units[u.type];
   const spd=u.slowUntil>game.elapsed?Math.min(d.speed,SLOW_SPEED):d.speed;
   if(!u.ally&&(u.emerging||u.x<data.bases.enemy.frontX)){u.emerging=true;u.x=Math.min(data.bases.enemy.frontX,u.x+spd*dt);if(u.x>=data.bases.enemy.frontX)u.emerging=false;u.el.style.left=`calc(${u.x}% - 21px)`;animateDog(u);continue}
   if(u.ally&&(u.emerging||u.x>data.bases.ally.frontX)){u.emerging=true;u.x=Math.max(data.bases.ally.frontX,u.x-spd*dt);if(u.x<=data.bases.ally.frontX)u.emerging=false;u.el.style.left=`calc(${u.x}% - 21px)`;animateUnit(u);continue}
   let t=target(u),dist=t?Math.abs(t.x-u.x):Infinity;
-  if(t&&dist<=(d.engageRange??d.range)){const tv=!u.ally&&d.zoneMin>0&&!d.engageRange?t:deadZone(u)&&dist<deadZone(u)?targetValid(u):t;/* 원작 원방 공격(타격 구간이 있는 적): 맨 앞 목표가 사거리 안이면 휘두르고, 피해는 구간 안에만 들어간다. 예전엔 사각지대 밖 목표가 사거리 안이어야 시작해서, 사거리가 구간 시작보다 짧은 6종(탓짱·멍뭉두건 미냐·히카루·돌고래 아가씨·케로롱·불만두)은 아예 못 쳤고 캡틴 모구·두더더지·게콕·허리케인 사이클론도 맨 앞이 사각지대면 구간 뒤쪽을 못 쳤다 */if(tv&&Math.abs(tv.x-u.x)<=(d.engageRange??d.range)&&u.atkCd<=0&&(!u.ally||canEngage(tv))){if(u.ally)lockEngage(tv,d.attackDuration||d.interval||.56);attack(u,tv)}}
+  if(t&&dist<=(d.engageRange??d.range)){const tv=!u.ally&&d.zoneMin>0&&!d.engageRange?t:deadZone(u)&&dist<deadZone(u)?targetValid(u):t;/* 원작 원방 공격(타격 구간이 있는 적): 맨 앞 목표가 사거리 안이면 휘두르고, 피해는 구간 안에만 들어간다. 예전엔 사각지대 밖 목표가 사거리 안이어야 시작해서, 사거리가 구간 시작보다 짧은 6종(탓짱·멍뭉두건 미냐·히카루·돌고래 아가씨·케로롱·불만두)은 아예 못 쳤고 캡틴 모구·두더더지·게콕·허리케인 사이클론도 맨 앞이 사각지대면 구간 뒤쪽을 못 쳤다 */if(tv&&Math.abs(tv.x-u.x)<=(d.engageRange??d.range)&&u.atkCd<=0){attack(u,tv)}}
   else{
    let baseDist=u.ally?u.x-data.bases.enemy.frontX:data.bases.ally.frontX-u.x,base=u.ally?data.bases.enemy:data.bases.ally;
-   if(!t&&baseDist<=(d.engageRange??d.range)){if(u.atkCd<=0&&(!u.ally||canEngage(base))){if(u.ally)lockEngage(base,d.attackDuration||d.interval||.56);attack(u)}}
+   if(!t&&baseDist<=(d.engageRange??d.range)){if(u.atkCd<=0){attack(u)}}
    else if(u.ally||(!u.attackTime&&!u.hurtTime))u.x+=(u.ally?-1:1)*spd*dt
   }
   u.x=Math.max(0,Math.min(100,u.x));u.el.style.left=`calc(${u.x}% - 21px)`;

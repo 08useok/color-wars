@@ -383,3 +383,9 @@ body { overflow:auto; }
 @keyframes waveBlockShield{0%{opacity:0;transform:scale(.35)}18%{opacity:1;transform:scale(1.08)}60%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
 @keyframes waveBlockRing{0%{opacity:1;transform:scale(.4)}100%{opacity:0;transform:scale(2.6)}}
 .unit.wave-blocked{filter:drop-shadow(0 0 4px #d8f8ff) drop-shadow(0 0 10px #39c6ff)}
+/* Saved formations in the deck editor. */
+.saved-deck-slots{margin:12px 0;padding:12px;border:1px solid #64748b;border-radius:10px}
+.saved-deck-slots h2{margin:0 0 8px;font-size:1rem}
+.saved-deck-tabs,.saved-deck-actions{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.saved-deck-tabs button[aria-pressed="true"]{outline:2px solid #38bdf8;outline-offset:1px}
+.saved-deck-slots p{margin:4px 0;font-size:.85rem}

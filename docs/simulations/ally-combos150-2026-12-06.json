@@ -1,0 +1,1603 @@
+{
+  "total": 150,
+  "original": 11,
+  "added": 139,
+  "coveredAllies": 140,
+  "fourStar": 38,
+  "combos": [
+    {
+      "id": "great-match",
+      "name": "멋진 한 판",
+      "members": [
+        "red",
+        "crimson",
+        "maroon"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "violet-night",
+      "name": "보랏빛 한밤",
+      "members": [
+        "midnight",
+        "mauve"
+      ],
+      "cooldownCut": 2.63,
+      "effect": "재사용 대기시간 감소 대 (-2.6초)"
+    },
+    {
+      "id": "ice-cream-shop",
+      "name": "아이스크림 가게",
+      "members": [
+        "ivory",
+        "mint",
+        "cream"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "slow-stroll",
+      "name": "느긋한 산책",
+      "members": [
+        "ivory",
+        "lilac",
+        "violet"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "construction-site",
+      "name": "공사 현장",
+      "members": [
+        "maple",
+        "brick"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "distant-partners",
+      "name": "먼 거리의 동료",
+      "members": [
+        "raspberry",
+        "salmon"
+      ],
+      "trueFormsOnly": true,
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "bee-sting",
+      "name": "벌침 한 방",
+      "members": [
+        "marigold"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%)"
+    },
+    {
+      "id": "steady-relief-810",
+      "name": "끊임없는 교대",
+      "members": [
+        "mintcyan",
+        "slate"
+      ],
+      "trueFormsOnly": true,
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "covering-fire-810",
+      "name": "포화 속의 동료",
+      "members": [
+        "magenta",
+        "obsidian",
+        "topaz"
+      ],
+      "trueFormsOnly": true,
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "hold-the-line-810",
+      "name": "버티는 힘",
+      "members": [
+        "white",
+        "brown",
+        "peach"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "deep-sea-breath-810",
+      "name": "깊은 바다의 호흡",
+      "members": [
+        "indigo",
+        "aqua"
+      ],
+      "trueFormsOnly": true,
+      "freezeDurationBonus": 0.1,
+      "slowDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%) · 느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-001",
+      "name": "빛의 삼원색",
+      "members": [
+        "red",
+        "yellow",
+        "blue"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-002",
+      "name": "들판의 친구들",
+      "members": [
+        "green",
+        "orange"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-003",
+      "name": "시원한 물결",
+      "members": [
+        "cyan",
+        "blue"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-004",
+      "name": "향기로운 방송국",
+      "members": [
+        "purple",
+        "pink",
+        "lavender"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-005",
+      "name": "노을빛 농장",
+      "members": [
+        "orange",
+        "salmon"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-006",
+      "name": "붉은 경보",
+      "members": [
+        "red",
+        "crimson"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-007",
+      "name": "황금 전구",
+      "members": [
+        "yellow",
+        "gold"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-008",
+      "name": "서늘한 한 스푼",
+      "members": [
+        "ivory",
+        "mint"
+      ],
+      "freezeDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-009",
+      "name": "새콤한 연두빛",
+      "members": [
+        "orange",
+        "chartreuse"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-010",
+      "name": "푸른 질주",
+      "members": [
+        "blue",
+        "azure"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-011",
+      "name": "반짝이는 감정서",
+      "members": [
+        "gold",
+        "crystal"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-012",
+      "name": "분홍빛 베리 축제",
+      "members": [
+        "raspberry",
+        "salmon",
+        "pink"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-013",
+      "name": "흑백 대비",
+      "members": [
+        "black",
+        "white"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-014",
+      "name": "먹빛 원석",
+      "members": [
+        "black",
+        "onyx"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-015",
+      "name": "대지의 세 가지 색",
+      "members": [
+        "brown",
+        "tan",
+        "beige"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-016",
+      "name": "진홍빛 무대",
+      "members": [
+        "maroon",
+        "scarlet"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-017",
+      "name": "보랏빛 그라데이션",
+      "members": [
+        "indigo",
+        "lilac",
+        "violet"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-018",
+      "name": "분홍 삼중주",
+      "members": [
+        "pink",
+        "hotpink",
+        "babypink"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-019",
+      "name": "크림빛 팔레트",
+      "members": [
+        "cream",
+        "lightcream",
+        "fusioncream"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-020",
+      "name": "은빛 광택",
+      "members": [
+        "silver",
+        "platinum"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-021",
+      "name": "한밤의 그림자",
+      "members": [
+        "midnight",
+        "night"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-022",
+      "name": "푸른 수평선",
+      "members": [
+        "aqua",
+        "azure",
+        "cobalt"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-023",
+      "name": "노란빛 합창",
+      "members": [
+        "yellow",
+        "canary",
+        "banana"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-024",
+      "name": "초록 향기",
+      "members": [
+        "mint",
+        "herbmint",
+        "moss"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-025",
+      "name": "링 위의 맞수",
+      "members": [
+        "red",
+        "crisp"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-026",
+      "name": "링 위의 끈기",
+      "members": [
+        "red",
+        "crisp",
+        "peach"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-027",
+      "name": "초록 작업장",
+      "members": [
+        "orange",
+        "green",
+        "fern"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-028",
+      "name": "작은 약초밭",
+      "members": [
+        "herbmint",
+        "moss"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-029",
+      "name": "향수 가게의 하루",
+      "members": [
+        "purple",
+        "lavender"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-030",
+      "name": "반응 실험실",
+      "members": [
+        "cyan",
+        "magenta",
+        "alchemypurple"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-031",
+      "name": "정비반의 손길",
+      "members": [
+        "yellow",
+        "cooper",
+        "verdigris"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-032",
+      "name": "목재와 타일",
+      "members": [
+        "maple",
+        "slate"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-033",
+      "name": "구조 신호",
+      "members": [
+        "jade",
+        "sea"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-034",
+      "name": "따뜻한 처방",
+      "members": [
+        "turquoise",
+        "herbmint"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-035",
+      "name": "꽃밭의 벌 친구",
+      "members": [
+        "sunflower",
+        "marigold"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-036",
+      "name": "물드는 문양",
+      "members": [
+        "heliotrope",
+        "henna"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-037",
+      "name": "유리병 속 숲",
+      "members": [
+        "fern",
+        "moss"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-038",
+      "name": "봄 정원 산책",
+      "members": [
+        "spring",
+        "wisteria",
+        "blossom"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-039",
+      "name": "만개한 꽃다발",
+      "members": [
+        "orchid",
+        "rose",
+        "lilac"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-040",
+      "name": "햇살 아래 홀씨",
+      "members": [
+        "sunflower",
+        "dandelion"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-041",
+      "name": "과수원의 선물",
+      "members": [
+        "apricot",
+        "almondblossom"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-042",
+      "name": "꽃잎 물감",
+      "members": [
+        "heliotrope",
+        "violet"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-043",
+      "name": "화사한 초대장",
+      "members": [
+        "fuchsia",
+        "pink",
+        "blossom"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-044",
+      "name": "행운의 덩굴",
+      "members": [
+        "clover",
+        "wisteria"
+      ],
+      "freezeDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-045",
+      "name": "오래된 숲길",
+      "members": [
+        "forest",
+        "moss",
+        "fern"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-046",
+      "name": "나무를 돌보는 손",
+      "members": [
+        "green",
+        "maple"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-047",
+      "name": "풀밭의 개척자",
+      "members": [
+        "mintcyan",
+        "clover"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-048",
+      "name": "홀씨 응원단",
+      "members": [
+        "cheerdandelion",
+        "dandelion"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-049",
+      "name": "갓 구운 아침",
+      "members": [
+        "beige",
+        "butter",
+        "olive"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-050",
+      "name": "달콤한 한 입",
+      "members": [
+        "cream",
+        "vanilla"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-051",
+      "name": "노란 디저트 접시",
+      "members": [
+        "banana",
+        "butter",
+        "vanilla"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-052",
+      "name": "과수원 잼 공방",
+      "members": [
+        "orange",
+        "apricot"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-053",
+      "name": "산뜻한 찻잔",
+      "members": [
+        "herbmint",
+        "mint",
+        "lime"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-054",
+      "name": "매콤한 한 수",
+      "members": [
+        "saffron",
+        "mustard"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-055",
+      "name": "풍성한 수확",
+      "members": [
+        "orange",
+        "korn"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-056",
+      "name": "붉은 과일 바구니",
+      "members": [
+        "raspberry",
+        "cherry",
+        "plum"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-057",
+      "name": "새콤쌉쌀한 오후",
+      "members": [
+        "tangerine",
+        "bittersweet"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-058",
+      "name": "달콤한 만찬",
+      "members": [
+        "beige",
+        "butter",
+        "cream",
+        "vanilla"
+      ],
+      "hpBonus": 0.3,
+      "effect": "체력 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-059",
+      "name": "붉은빛 건배",
+      "members": [
+        "burgundy",
+        "claret"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-060",
+      "name": "소풍 도시락",
+      "members": [
+        "almondblossom",
+        "apricot",
+        "banana"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-061",
+      "name": "금속 세공소",
+      "members": [
+        "gold",
+        "platinum",
+        "bronze"
+      ],
+      "critBonus": 0.02,
+      "effect": "크리티컬 업 중 (+2%p)"
+    },
+    {
+      "id": "catalog810-062",
+      "name": "단단한 합금",
+      "members": [
+        "iron",
+        "cooper",
+        "silver"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-063",
+      "name": "보석 감정회",
+      "members": [
+        "crystal",
+        "ruby",
+        "sapphire"
+      ],
+      "critBonus": 0.02,
+      "effect": "크리티컬 업 중 (+2%p)"
+    },
+    {
+      "id": "catalog810-064",
+      "name": "원석 수호대",
+      "members": [
+        "garnet",
+        "lapis",
+        "topaz",
+        "amber"
+      ],
+      "hpBonus": 0.3,
+      "effect": "체력 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-065",
+      "name": "달빛 결정",
+      "members": [
+        "selenite",
+        "crystal"
+      ],
+      "freezeDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-066",
+      "name": "검은 보석함",
+      "members": [
+        "obsidian",
+        "onyx"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-067",
+      "name": "초록 바다의 보석",
+      "members": [
+        "emerald",
+        "aquamarine"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-068",
+      "name": "세월의 녹빛",
+      "members": [
+        "bronze",
+        "verdigris"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-069",
+      "name": "튼튼한 시공",
+      "members": [
+        "slate",
+        "brick"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-070",
+      "name": "다섯 손의 공장",
+      "members": [
+        "iron",
+        "platinum",
+        "cooper",
+        "verdigris",
+        "yellow"
+      ],
+      "cooldownCut": 4.4,
+      "effect": "연구력 극대 (생산 대기시간 -4.4초)"
+    },
+    {
+      "id": "catalog810-071",
+      "name": "회색 반사광",
+      "members": [
+        "grey",
+        "silver"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-072",
+      "name": "금속 반응 실험",
+      "members": [
+        "cooper",
+        "alchemypurple"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-073",
+      "name": "바다가 부른다",
+      "members": [
+        "ocean",
+        "sea"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-074",
+      "name": "해양 구조대",
+      "members": [
+        "ocean",
+        "sea",
+        "jade"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-075",
+      "name": "닻을 내릴 시간",
+      "members": [
+        "navy",
+        "anchorgrey"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-076",
+      "name": "푸른 보석의 파도",
+      "members": [
+        "aqua",
+        "aquamarine",
+        "sapphire"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-077",
+      "name": "청록빛 물방울",
+      "members": [
+        "turquoise",
+        "aqua"
+      ],
+      "slowDurationBonus": 0.1,
+      "effect": "느려지는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-078",
+      "name": "바다 탐사 기록",
+      "members": [
+        "explorermintcyan",
+        "ocean"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-079",
+      "name": "비 오는 날의 배달",
+      "members": [
+        "blue",
+        "royalblue",
+        "babyblue"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-080",
+      "name": "산호초 산책",
+      "members": [
+        "coral",
+        "sea"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-081",
+      "name": "야간 관측",
+      "members": [
+        "midnight",
+        "ocean"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-082",
+      "name": "창공의 푸른빛",
+      "members": [
+        "azure",
+        "royalblue"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-083",
+      "name": "푸른 원정대",
+      "members": [
+        "cornflower",
+        "aqua",
+        "sea"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-084",
+      "name": "청록의 숨결",
+      "members": [
+        "jade",
+        "teal",
+        "aqua"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-085",
+      "name": "불꽃의 앙코르",
+      "members": [
+        "flame",
+        "lava"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-086",
+      "name": "발맞춘 행진",
+      "members": [
+        "drumscarlet",
+        "marchyellow"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-087",
+      "name": "승리의 군악대",
+      "members": [
+        "drumscarlet",
+        "marchyellow",
+        "canary"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-088",
+      "name": "춤추는 박자",
+      "members": [
+        "rhythmpink",
+        "hulasilver"
+      ],
+      "freezeDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-089",
+      "name": "빙글빙글 축제",
+      "members": [
+        "rhythmpink",
+        "hulasilver",
+        "spintoprainbow"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-090",
+      "name": "방송 준비 완료",
+      "members": [
+        "pink",
+        "earphonered"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-091",
+      "name": "황혼의 무대",
+      "members": [
+        "scarlet",
+        "darklilac"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-092",
+      "name": "오늘의 공연",
+      "members": [
+        "indigo",
+        "scarlet",
+        "orchid"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-093",
+      "name": "전선의 응원가",
+      "members": [
+        "cheerdandelion",
+        "drumscarlet"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-094",
+      "name": "일곱 빛 회전",
+      "members": [
+        "rainbow",
+        "spintoprainbow"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-095",
+      "name": "리본과 훌라",
+      "members": [
+        "ribbonorange",
+        "ribbonchart",
+        "hulasilver"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-096",
+      "name": "불꽃 교향곡",
+      "members": [
+        "flame",
+        "canary",
+        "earphonered",
+        "drumscarlet"
+      ],
+      "attackBonus": 0.3,
+      "effect": "공격력 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-097",
+      "name": "검끝의 인사",
+      "members": [
+        "kendonavy",
+        "navy"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-098",
+      "name": "그림자 수련",
+      "members": [
+        "clover",
+        "charcoal"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-099",
+      "name": "숲을 지키는 기사",
+      "members": [
+        "garnet",
+        "forest"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-100",
+      "name": "조준선 너머",
+      "members": [
+        "khaki",
+        "topaz",
+        "shotguntan"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-101",
+      "name": "밤의 수사 일지",
+      "members": [
+        "denim",
+        "night"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-102",
+      "name": "화재 대응반",
+      "members": [
+        "tangerine",
+        "smoke",
+        "ash"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-103",
+      "name": "잔해 정리반",
+      "members": [
+        "slate",
+        "ash"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-104",
+      "name": "진홍의 결의",
+      "members": [
+        "carmine",
+        "crimson"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-105",
+      "name": "붉게 물든 결전",
+      "members": [
+        "vermilion",
+        "carmine",
+        "cherry"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-106",
+      "name": "튼튼한 방패벽",
+      "members": [
+        "brown",
+        "brick"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-107",
+      "name": "한밤의 감시탑",
+      "members": [
+        "midnight",
+        "sky"
+      ],
+      "freezeDurationBonus": 0.1,
+      "effect": "멈추는 시간 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-108",
+      "name": "결투 신청서",
+      "members": [
+        "claret",
+        "burgundy",
+        "kendonavy"
+      ],
+      "critBonus": 0.02,
+      "effect": "크리티컬 업 중 (+2%p)"
+    },
+    {
+      "id": "catalog810-109",
+      "name": "빛을 가르는 빛",
+      "members": [
+        "prism",
+        "rainbow"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-110",
+      "name": "세 가지 빛깔",
+      "members": [
+        "prism",
+        "lightrainbow",
+        "monochromerainbow"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-111",
+      "name": "노을빛 물결",
+      "members": [
+        "sunset",
+        "salmon",
+        "coral"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-112",
+      "name": "선명한 시야",
+      "members": [
+        "lightrainbow",
+        "crystal"
+      ],
+      "critBonus": 0.01,
+      "effect": "크리티컬 업 소 (+1%p)"
+    },
+    {
+      "id": "catalog810-113",
+      "name": "하얀색 모음집",
+      "members": [
+        "white",
+        "mixedwhite",
+        "ivory"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-114",
+      "name": "무지개의 양면",
+      "members": [
+        "monochromerainbow",
+        "rainbow"
+      ],
+      "attackBonus": 0.1,
+      "effect": "공격력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-115",
+      "name": "해가 지는 시간",
+      "members": [
+        "sunset",
+        "night"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-116",
+      "name": "붉은색의 깊이",
+      "members": [
+        "red",
+        "maroon",
+        "vermilion"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-117",
+      "name": "보라색의 향연",
+      "members": [
+        "purple",
+        "heliotrope",
+        "fuchsia"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-118",
+      "name": "다섯 빛의 굴절",
+      "members": [
+        "rainbow",
+        "prism",
+        "lightrainbow",
+        "monochromerainbow",
+        "spintoprainbow"
+      ],
+      "cooldownCut": 4.4,
+      "effect": "연구력 극대 (생산 대기시간 -4.4초)"
+    },
+    {
+      "id": "catalog810-119",
+      "name": "포근한 크림빛",
+      "members": [
+        "vanilla",
+        "lightcream",
+        "ivory"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-120",
+      "name": "어둠 속 발걸음",
+      "members": [
+        "black",
+        "charcoal",
+        "night"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-121",
+      "name": "전선의 새 얼굴",
+      "members": [
+        "white",
+        "mintcyan"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-122",
+      "name": "네 겹의 방어선",
+      "members": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown"
+      ],
+      "hpBonus": 0.3,
+      "effect": "체력 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-123",
+      "name": "멈춰 선 전선",
+      "members": [
+        "indigo",
+        "ruby",
+        "midnight"
+      ],
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-124",
+      "name": "정지 명령",
+      "members": [
+        "indigo",
+        "ruby",
+        "midnight",
+        "cooper"
+      ],
+      "freezeDurationBonus": 0.3,
+      "effect": "멈추는 시간 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-125",
+      "name": "천천히 다가와",
+      "members": [
+        "lilac",
+        "tan",
+        "babypink"
+      ],
+      "slowDurationBonus": 0.2,
+      "effect": "느려지는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-126",
+      "name": "좀비 방재반",
+      "members": [
+        "slate",
+        "smoke",
+        "ash"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-127",
+      "name": "파도를 버티는 법",
+      "members": [
+        "salmon",
+        "peach"
+      ],
+      "hpBonus": 0.1,
+      "effect": "체력 업 소 (+10%)"
+    },
+    {
+      "id": "catalog810-128",
+      "name": "보랏빛 연구회",
+      "members": [
+        "magenta",
+        "violet",
+        "alchemypurple"
+      ],
+      "trueFormsOnly": true,
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-129",
+      "name": "메탈 탐색대",
+      "members": [
+        "kendonavy",
+        "darklilac",
+        "lightcream"
+      ],
+      "trueFormsOnly": true,
+      "critBonus": 0.02,
+      "effect": "크리티컬 업 중 (+2%p)"
+    },
+    {
+      "id": "catalog810-130",
+      "name": "빈틈없는 박자",
+      "members": [
+        "rhythmpink",
+        "cooper",
+        "aqua"
+      ],
+      "trueFormsOnly": true,
+      "freezeDurationBonus": 0.2,
+      "effect": "멈추는 시간 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-131",
+      "name": "전선 뒤의 화력",
+      "members": [
+        "raspberry",
+        "topaz",
+        "lapis",
+        "obsidian"
+      ],
+      "trueFormsOnly": true,
+      "attackBonus": 0.3,
+      "effect": "공격력 업 대 (+30%)"
+    },
+    {
+      "id": "catalog810-132",
+      "name": "다섯 명의 관제실",
+      "members": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac"
+      ],
+      "trueFormsOnly": true,
+      "cooldownCut": 4.4,
+      "effect": "연구력 극대 (생산 대기시간 -4.4초)"
+    },
+    {
+      "id": "catalog810-133",
+      "name": "빠른 배송",
+      "members": [
+        "blue",
+        "expressblue"
+      ],
+      "cooldownCut": 0.87,
+      "effect": "연구력 소 (생산 대기시간 -0.87초)"
+    },
+    {
+      "id": "catalog810-134",
+      "name": "눈부신 북쪽 하늘",
+      "members": [
+        "white",
+        "royalblue",
+        "azure"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-135",
+      "name": "탐사대 출발",
+      "members": [
+        "explorermintcyan",
+        "fern",
+        "jade"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-136",
+      "name": "리본 원정 준비",
+      "members": [
+        "ribbonorange",
+        "ribbonchart",
+        "mixedwhite",
+        "earphonered"
+      ],
+      "cooldownCut": 2.63,
+      "effect": "연구력 대 (생산 대기시간 -2.63초)"
+    },
+    {
+      "id": "catalog810-137",
+      "name": "대지의 결전",
+      "members": [
+        "hacienda",
+        "tan",
+        "brown"
+      ],
+      "attackBonus": 0.2,
+      "effect": "공격력 업 중 (+20%)"
+    },
+    {
+      "id": "catalog810-138",
+      "name": "황금빛 수확",
+      "members": [
+        "topaz",
+        "gold",
+        "apricot"
+      ],
+      "cooldownCut": 1.73,
+      "effect": "연구력 중 (생산 대기시간 -1.73초)"
+    },
+    {
+      "id": "catalog810-139",
+      "name": "산뜻한 경고색",
+      "members": [
+        "acid",
+        "lime",
+        "spring"
+      ],
+      "hpBonus": 0.2,
+      "effect": "체력 업 중 (+20%)"
+    }
+  ]
+}

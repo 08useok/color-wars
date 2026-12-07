@@ -1,0 +1,1951 @@
+{
+  "date": "2026-12-06",
+  "scope": "The 47 previously failed conditions only; stage-specific decks, automatic and manual policies; not a universal deck or full remeasurement.",
+  "maps": 20,
+  "conditions": 47,
+  "verified": [
+    {
+      "key": "696:1",
+      "i": 696,
+      "name": "윤회의 소용돌이",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "apricot",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "애프리",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        34.97,
+        34.97,
+        30.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "858:4",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        27.7,
+        27.7,
+        31.13
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "981:1",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        54.83,
+        77.67,
+        86.1
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "981:4",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        54.83,
+        77.67,
+        86.1
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "983:1",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        36.77,
+        48.7,
+        40.03
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "983:4",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        36.77,
+        48.7,
+        40.03
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "1009:1",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        24.17,
+        22.47,
+        23.43
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "1009:4",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        24.17,
+        22.47,
+        23.43
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "703:1",
+      "i": 703,
+      "name": "고수의 큐비즘",
+      "crown": 1,
+      "policy": "garnet",
+      "manual": true,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "names": [
+        "민트시안",
+        "슬레이트",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "화이트",
+        "피치",
+        "인디고",
+        "가넷",
+        "다크 라일락"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        32.47,
+        31.43,
+        31.43
+      ],
+      "source": "cubism-oneshot-2026-12-06.json"
+    },
+    {
+      "key": "703:4",
+      "i": 703,
+      "name": "고수의 큐비즘",
+      "crown": 4,
+      "policy": "magenta",
+      "manual": true,
+      "deck": [
+        "mintcyan",
+        "slate",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "white",
+        "peach",
+        "indigo",
+        "garnet",
+        "darklilac"
+      ],
+      "names": [
+        "민트시안",
+        "슬레이트",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "화이트",
+        "피치",
+        "인디고",
+        "가넷",
+        "다크 라일락"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        43.93,
+        31.43,
+        31.43
+      ],
+      "source": "cubism-oneshot-2026-12-06.json"
+    },
+    {
+      "key": "705:1",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 1,
+      "policy": "cap",
+      "manual": true,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        123.2,
+        124.37,
+        121.1
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "705:4",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 4,
+      "policy": "cap",
+      "manual": true,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        123.2,
+        124.37,
+        121.1
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "804:1",
+      "i": 804,
+      "name": "안드로메다",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        127.67,
+        110.03,
+        130.8
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "805:1",
+      "i": 805,
+      "name": "블랙홀",
+      "crown": 1,
+      "policy": "auto",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "wisteria",
+        "lightrainbow",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "위스테리아",
+        "라이트 레인보우",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        23.1,
+        21.6,
+        21.6
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "858:1",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        27.7,
+        27.7,
+        31.13
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "885:1",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        71.33,
+        82.53,
+        74.33
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "885:4",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        71.33,
+        82.53,
+        74.33
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "933:1",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 1,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        76.7,
+        75.8,
+        88.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "933:4",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 4,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        76.7,
+        75.8,
+        88.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "705:2",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 2,
+      "policy": "cap",
+      "manual": true,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        122.53,
+        122.3,
+        121.73
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "705:3",
+      "i": 705,
+      "name": "스님의 수상한 수묵화",
+      "crown": 3,
+      "policy": "cap",
+      "manual": true,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        119.93,
+        122.57,
+        122.63
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "811:3",
+      "i": 811,
+      "name": "아히요 고원",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "names": [
+        "쿠퍼",
+        "미드나잇",
+        "인디고",
+        "바이올",
+        "다크 라일락",
+        "화이트",
+        "피치",
+        "마젠타",
+        "옵시디언",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        37.67,
+        40.2,
+        37.7
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "858:2",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        156.53,
+        192.27,
+        145.03
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "858:3",
+      "i": 858,
+      "name": "인민과 당근",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "ash",
+        "slate",
+        "fusioncream",
+        "white",
+        "mintcyan"
+      ],
+      "names": [
+        "애쉬",
+        "슬레이트",
+        "퓨전 크림",
+        "화이트",
+        "민트시안"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        367.57,
+        195.5,
+        323.83
+      ],
+      "source": "stage-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "880:2",
+      "i": 880,
+      "name": "속죄 바캉스",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        47.4,
+        54.1,
+        56.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "880:3",
+      "i": 880,
+      "name": "속죄 바캉스",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        88.33,
+        67.6,
+        67.37
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "885:2",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        84.87,
+        96.73,
+        83.7
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "885:3",
+      "i": 885,
+      "name": "호텔 화조풍월",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "brown",
+        "brick",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "브라운",
+        "브릭",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        120.87,
+        129.23,
+        121.23
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "890:3",
+      "i": 890,
+      "name": "결벽증 파수꾼",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        71.43,
+        66.77,
+        79.7
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "910:2",
+      "i": 910,
+      "name": "끈적끈적 샤워",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        76.7,
+        82.07,
+        68.1
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "910:3",
+      "i": 910,
+      "name": "끈적끈적 샤워",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        70.97,
+        64.57,
+        83.23
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "925:2",
+      "i": 925,
+      "name": "블러디 부두",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        116.67,
+        120.33,
+        83.87
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "925:3",
+      "i": 925,
+      "name": "블러디 부두",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        168.47,
+        173.93,
+        168.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "932:2",
+      "i": 932,
+      "name": "교장 선생님의 반역",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        58.93,
+        56.3,
+        63.4
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "932:3",
+      "i": 932,
+      "name": "교장 선생님의 반역",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        68.37,
+        70,
+        64.67
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "933:2",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "names": [
+        "쿠퍼",
+        "미드나잇",
+        "인디고",
+        "바이올",
+        "다크 라일락",
+        "화이트",
+        "피치",
+        "마젠타",
+        "옵시디언",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        180.27,
+        156.7,
+        207.93
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "933:3",
+      "i": 933,
+      "name": "종 마크를 모으는 자",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "cooper",
+        "midnight",
+        "indigo",
+        "violet",
+        "darklilac",
+        "white",
+        "peach",
+        "magenta",
+        "obsidian",
+        "slate"
+      ],
+      "names": [
+        "쿠퍼",
+        "미드나잇",
+        "인디고",
+        "바이올",
+        "다크 라일락",
+        "화이트",
+        "피치",
+        "마젠타",
+        "옵시디언",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        255.27,
+        297.1,
+        255.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "936:2",
+      "i": 936,
+      "name": "즐거운 강제 노동",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        41.4,
+        39.3,
+        42.73
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "950:3",
+      "i": 950,
+      "name": "돌 위에서 3분",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        39.1,
+        38,
+        37.33
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "955:2",
+      "i": 955,
+      "name": "백성의 손에 횃불",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        116.2,
+        115.9,
+        112.63
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "955:3",
+      "i": 955,
+      "name": "백성의 손에 횃불",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        120.93,
+        123.6,
+        142.57
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "981:2",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        162.97,
+        145.03,
+        121.67
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "981:3",
+      "i": 981,
+      "name": "플라스크 봉우리",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        148.8,
+        141.83,
+        182.07
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "983:2",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        41.73,
+        42.4,
+        40.43
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "983:3",
+      "i": 983,
+      "name": "포르말린 마리나",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        43.47,
+        49.33,
+        75.1
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "1009:2",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 2,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        23.93,
+        25.03,
+        25.03
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    },
+    {
+      "key": "1009:3",
+      "i": 1009,
+      "name": "전송형 예배당",
+      "crown": 3,
+      "policy": "smart2",
+      "manual": false,
+      "deck": [
+        "white",
+        "mintcyan",
+        "peach",
+        "indigo",
+        "magenta",
+        "obsidian",
+        "topaz",
+        "lapis",
+        "darklilac",
+        "slate"
+      ],
+      "names": [
+        "화이트",
+        "민트시안",
+        "피치",
+        "인디고",
+        "마젠타",
+        "옵시디언",
+        "토파즈",
+        "라피스",
+        "다크 라일락",
+        "슬레이트"
+      ],
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "seconds": [
+        25.03,
+        26.3,
+        23.27
+      ],
+      "source": "remaining-gimmicks810-2026-12-06.json"
+    }
+  ],
+  "automaticConditions": 41,
+  "manualConditions": 6
+}

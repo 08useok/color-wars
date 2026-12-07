@@ -1,0 +1,13 @@
+const assert=require('assert/strict'),make=require('./full-harness.cjs');
+const KEY='red-battle-deck-slots-v1',LEGACY='red-battle-deck-v1';
+const setup=`globalThis.__deckBattle={get:()=>[...deck],state:()=>JSON.parse(JSON.stringify(savedDeckSlots)),edit(list){deck=[...list];saveDeck()},add:addSavedDeck,select:selectSavedDeck,remove:deleteSavedDeck,read:key=>localStorage.getItem(key),stage(i){selectedStage=i;openStages()},confirm(value){confirm=()=>value}};`;
+let e=make({extraSetup:setup}),h=globalThis.__deckBattle;
+h.edit(['garnet','white']);assert(h.add());h.edit(['magenta','slate']);assert(h.select(0));
+const before=h.state();const result=e.simulate(0,1,h.get(),1,60,'smart2');assert(result.win,'real battle completed');
+assert.deepEqual(h.get(),before.decks[0]);assert.deepEqual(h.state(),before,'battle result save preserves both decks');
+h.stage(703);assert.deepEqual(h.state(),before,'stage change preserves banks');assert(h.select(1));assert.deepEqual(h.get(),before.decks[1]);
+h.confirm(false);const cancel=h.state();assert.equal(h.remove(),false);assert.deepEqual(h.state(),cancel,'cancelled deletion preserves all decks');
+const savedStorage={[KEY]:h.read(KEY),[LEGACY]:h.read(LEGACY)};
+e=make({savedStorage,extraSetup:setup});h=globalThis.__deckBattle;assert.equal(h.state().active,1);assert.deepEqual(h.get(),['magenta','slate']);assert(h.select(0));assert.deepEqual(h.get(),['garnet','white']);
+const unchanged=h.state();e.getGame().running=false;h.get().push('red');assert.deepEqual(h.state(),unchanged,'deck copies cannot mutate another slot');
+console.log('PASS: real victory save, map change, delete cancellation, storage restore and deck isolation');
