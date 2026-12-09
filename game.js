@@ -3138,7 +3138,7 @@ function attackLabel(t){const a=attackType(t);return ALLIES.includes(t)&&a==='�
 // training card: abilities go on their own last line, under the profile text
 function trainingAbilityLine(t){const a=[t==='purple'&&'빨간 적에게 강함',(t==='cyan'||t==='crystal')&&'떠있는 적에게 강함',...(RARE_TYPES.includes(t)||EX_TYPES.includes(t)||SR_TYPES.includes(t)?codexTraitBadges(data.units[t]).slice(1):[])].filter(Boolean);return a.length?'<br>'+a.join(' · '):''}
 function codexTraitBadges(d){const b=[attackTypeOf(d)+' 공격'];for(const t of traitsOf(d))if(TRAIT_NAMES[t])b.push(TRAIT_NAMES[t]);
- for(const k in TRAIT_NOTE){const ts=d[k]||[];if(Object.keys(TRAIT_TARGET).every(t=>ts.includes(t))){b.push(`모든 속성에게 ${TRAIT_NOTE[k]}`);continue}for(const t of ts)b.push(`${TRAIT_TARGET[t]}에게 ${TRAIT_NOTE[k]}`)}
+ for(const k in TRAIT_NOTE){const ts=d[k]||[],named=Object.keys(TRAIT_TARGET).filter(t=>t!=='traitless');if(named.every(t=>ts.includes(t))){b.push(`${!TRAIT_TARGET.traitless||ts.includes('traitless')?'모든 속성':'무속성 제외 모든 속성'}에게 ${TRAIT_NOTE[k]}`);continue}/* 9.0부터 TRAIT_TARGET에 무속성이 있어 '속성 있는 적 전부'는 따로 표기 */for(const t of ts)b.push(`${TRAIT_TARGET[t]}에게 ${TRAIT_NOTE[k]}`)}
  if(d.hiddenAbility&&!futureOpen()&&!codexWiki){b.length=0;b.push(attackTypeOf(d)+' 공격','???');return b}// 미래편 전용: 미래편이 열리기 전까지 능력을 가림
  if(d.survive)b.push(`${d.surviveOnce?'한 번 ':''}살아남는다(${freqWord(d.survive)})`);
  if(d.strengthen)b.push(`공격력 업(체력 ${Math.round(d.strengthen.at*100)}% 이하에서 ×${d.strengthen.mult})`);
@@ -3157,7 +3157,7 @@ function codexTraitBadges(d){const b=[attackTypeOf(d)+' 공격'];for(const t of 
  if(d.killGold)b.push(`격파시 머니 UP +${Math.round(d.killGold*100)}%`);
  if(d.multiHit)b.push(`${d.multiHit}회 연속 공격`);
  if(d.zombieKiller)b.push('좀비 킬러');
- if(d.statusVs){const tg=d.statusVs.length>=5&&!d.statusVs.includes('metal')?'메탈을 뺀 모든 적':d.statusVs.map(t=>TRAIT_TARGET[t]).join('·'),m=[d.slowChance&&`움직임을 느리게 한다(${freqWord(d.slowChance)})`,d.freezeChance&&`움직임을 멈춘다(${freqWord(d.freezeChance)})`,d.atkDownPct&&`공격력 다운(${freqWord(d.atkDownChance??1)})`,d.intervalUpChance&&`공격 주기 증가(${freqWord(d.intervalUpChance)})`].filter(Boolean).join('·');if(m)b.push(`${tg}에게 ${m}`)}return b}
+ if(d.statusVs){const named=Object.keys(TRAIT_TARGET).filter(t=>t!=='traitless'),tg=named.every(t=>d.statusVs.includes(t))?(!TRAIT_TARGET.traitless||d.statusVs.includes('traitless')?'모든 속성':'무속성 제외 모든 속성'):d.statusVs.length>=5&&!d.statusVs.includes('metal')?'메탈을 뺀 모든 적':d.statusVs.map(t=>TRAIT_TARGET[t]).join('·'),m=[d.slowChance&&`움직임을 느리게 한다(${freqWord(d.slowChance)})`,d.freezeChance&&`움직임을 멈춘다(${freqWord(d.freezeChance)})`,d.atkDownPct&&`공격력 다운(${freqWord(d.atkDownChance??1)})`,d.intervalUpChance&&`공격 주기 증가(${freqWord(d.intervalUpChance)})`].filter(Boolean).join('·');if(m)b.push(`${tg}에게 ${m}`)}return b}
 let codexTab='ally',codexType='red',codexEvolved=false,codexUnit=null,codexRAF=0,codexLast=0,codexAutoPaused=false;
 var codexWiki=false,codexGrade='all';// 위키 모드: 얻지 못한 아군·만나지 않은 적·스테이지까지 전부 보여주는 참고서. 로비 도감은 내 진행 기준
 function enemySeen(t){return stagesOfEnemy(t).some(isStageCleared)}

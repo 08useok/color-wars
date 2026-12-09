@@ -17,3 +17,6 @@ reference-sheets/enemies-80/frames/
 assets/third-form-88-motion/*.png
 assets/ex88-motion/*.png
 assets/ex88-concepts/
+
+# 9.0 강림 보스 프레임(굽기 중간 산출물, 시트는 assets/advents90-enemies/*.webp)
+reference-sheets/advents90/frames/

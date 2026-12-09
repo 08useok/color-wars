@@ -1,0 +1,5 @@
+const fs=require('fs'),make=require('./full-harness.cjs'),e=make({extraSetup:'globalThis.__smoke90={advents:ADVENT90_EVENTS,fruit:CATFRUIT90_DATA};'}),h=globalThis.__smoke90;
+e.setProfile({level:30,trueFormsAll:true,maxIncome:true});const deck=['red','yellow','iron','carmine','pistachio','sage','celadon','pearl','opal','raspberry'];
+const indices=[...h.advents.map(x=>x.index),...h.fruit.map(x=>x.index),e.stageList.findIndex(x=>x.name.includes('황제의 야옹이'))].filter(x=>x>=0),results=[];
+for(const i of indices)for(const policy of ['auto','smart2']){const result=e.simulate(i,1,deck,7901,300,policy);results.push({i,name:e.stageList[i].name,policy,...result});console.log(e.stageList[i].name,policy,result.win?'WIN':result.timeout?'TIMEOUT':'LOSE',result.seconds);}
+fs.mkdirSync('work/release90',{recursive:true});fs.writeFileSync('work/release90/battle-smoke.json',JSON.stringify({date:'2026-12-08',profile:'Lv.30, available true forms, treasures, max income start',deck,results},null,2));console.log('Finished',results.length,'battles');process.exit(0);
