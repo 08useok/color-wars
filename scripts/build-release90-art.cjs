@@ -1,7 +1,10 @@
 // Register source-alpha rectangles. Generated pixels are never changed.
 const fs=require('fs'),assert=require('assert/strict'),{decode}=require('./third87-png.cjs');
-const ids=['pistachio','sage','celadon','pearl','opal','iron','carmine'],out={},audit=[];
-for(const id of ids){const sheet='assets/release90-motion/'+id+(id==='carmine'?'-v4.png':id==='iron'?'-v2.png':'-v1.png'),{w,h,out:p}=decode(sheet),cols=['iron','carmine'].includes(id)?4:8,forms=cols/4;
+const third91=process.argv.includes('--third91');
+const folder=third91?'assets/third91-motion':'assets/release90-motion';
+const ids=third91?['maroon','silver','plum','charcoal']:['pistachio','sage','celadon','pearl','opal','iron','carmine'],out={},audit=[];
+const third91Selections=third91?JSON.parse(fs.readFileSync(folder+'/selected-art.json','utf8')):null;
+for(const id of ids){const sheet=third91?third91Selections.find(entry=>entry.id===id).file:folder+'/'+id+(id==='carmine'?'-v4.png':id==='iron'?'-v2.png':'-v1.png'),{w,h,out:p}=decode(sheet),cols=third91||['iron','carmine'].includes(id)?4:8,forms=cols/4;
  assert(p.some((v,i)=>i%4===3&&v===0),'true alpha '+id);
  const rows=[0],cuts=[];
  // Find transparent horizontal gutters near the expected row centers.
@@ -15,4 +18,4 @@ for(const id of ids){const sheet='assets/release90-motion/'+id+(id==='carmine'?'
  if(id==='iron')out.iron_3.attackKeys=[[0,0],[18,1],[48,2],[58,3]];
  audit.push({id,w,h,frames:forms*14,cuts});
 }
-fs.writeFileSync('assets/release90-motion/atlas.js','const RELEASE90_ART='+JSON.stringify(out)+';\n');fs.writeFileSync('assets/release90-motion/bounds-audit.json',JSON.stringify(audit,null,2));console.log('Registered',Object.keys(out).length,'forms',audit.reduce((n,s)=>n+s.frames,0),'poses');
+fs.writeFileSync(folder+'/atlas.js','const '+(third91?'THIRD91_ART':'RELEASE90_ART')+'='+JSON.stringify(out)+';\n');fs.writeFileSync(folder+'/bounds-audit.json',JSON.stringify(audit,null,2));console.log('Registered',Object.keys(out).length,'forms',audit.reduce((n,s)=>n+s.frames,0),'poses');

@@ -1,6 +1,10 @@
 // 9.0 local content. Original DB stages s01119-01/s01128-01; allies 288/325, enemies 273/319.
 // Add only; preserve existing stage indexes, original allies and all progression records.
 const ADVENT90_ALLIES={
+ strollerlime:{name:'유모차 라임',evolved:'음료 카트 라임',grade:'rare',color:'#bfff00',hp:[39128,45000],atk:[7389,8500],range:240,cost:810,wait:39.53,speed:15,kb:1,interval:3,
+  role:'무속성 맷집 · 범위 밀치기와 정지',extra:{area:true,attackClass:'범위',resistVs:['traitless'],statusVs:['traitless'],blowVs:['traitless'],blowChance:1,freezeChance:1,freezeDuration:1,knockbackImmune:true,immune:{freeze:true,slow:true,weaken:true,warp:true},windup:23/30,attackDuration:1.35},
+  profile:'여성. 라임의 아종. 공원에서 유모차를 밀며 산책한다. 무속성 적에게 맷집이 좋고 범위 안의 무속성 적을 밀쳐 1초간 멈춘다. 밀치기·정지·느리게·공격력 다운·워프 무효.',
+  evo:'공원에서 라임 주스를 파는 이동식 음료 카트의 주인. 무속성 적을 밀쳐 아군이 전열을 정비할 시간을 번다.'},
  batamber:{name:'야구 앰버',evolved:'리그 타자 앰버',grade:'sr',color:'#FFBF00',hp:[11730,15130],atk:[4930,6630],range:275,cost:1200,wait:406/30,speed:10,kb:2,
   role:'에이리언 맷집 · 원거리 범위',extra:{area:true,attackClass:'원거리 범위',zoneMin:425*.034,zoneMax:550*.034,resistVs:['alien'],resistMult:.25,windup:1,attackDuration:1.7},interval:3.5,
   profile:'여성. 앰버의 독립 아종인 야구 선수. 호박빛 공을 쳐 인식 거리보다 먼 뒤쪽 적을 공격한다. 에이리언 공격에 강하지만 앞에 붙은 적은 때릴 수 없다.',evo:'배팅 장비를 갖춘 리그 타자. 2진에서는 35% 확률로 베리어를 파괴한다.'},

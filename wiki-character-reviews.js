@@ -129,7 +129,7 @@ function wikiReviewTalents(type,s){
 }
 function wikiCharacterReview(type,evolved){
  const s=codexReviewStats(type,evolved),e=wikiReviewEscape,n=wikiReviewNumber,reveal=!s.hiddenAbility||codexWiki||futureOpen();
- const intro=reveal?WIKI_REVIEW_NOTES[type]:'현재 공개된 공격 방식과 사거리로 전선을 보조하는 캐릭터다. 미래편 진입 후 특수 능력 설명이 공개된다.';
+ const intro=reveal?((s.trueForm&&WIKI_THIRD_NOTES91[type])||WIKI_REVIEW_NOTES[type]):'현재 공개된 공격 방식과 사거리로 전선을 보조하는 캐릭터다. 미래편 진입 후 특수 능력 설명이 공개된다.';
  const metrics=codexDirectMetrics(s),numbers=[['체력',wikiReviewValue(s.hp,'hp')],['표시 공격력',wikiReviewValue(s.atk)],['사거리',wikiReviewRange(s.range)],['공격 주기',n(s.interval)+'초'],['선딜',n(s.windup||0)+'초'],['생산 대기',n(s.cooldown)+'초'],['가격',n(s.cost)+'원']];
  if(reveal)numbers.push(['무속성 직접 기대 DPS',wikiReviewValue(metrics.expectedDps,'dps')]);
  const spatial={...s,massiveVs:s.massiveVs?.filter(t=>t!=='metal'),extremeVs:s.extremeVs?.filter(t=>t!=='metal'),push:s.push?catRange(s.push):s.push,pullDistance:s.pull?catRange(s.pullDistance||3):s.pullDistance,blowDistance:s.blowChance?catRange(s.blowDistance||14):s.blowDistance,...(s.wave?{wave:{...s.wave,reach:catRange(s.wave.reach)}}:{})};
