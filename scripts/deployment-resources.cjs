@@ -13,6 +13,12 @@ function publishedResources(version){
   ...['maroon','silver','plum','charcoal'].map(id=>'assets/third91-motion/'+id+'-v1.png'),
   'assets/lime91/atlas.js','assets/lime91/strollerlime_1.png','assets/lime91/strollerlime_2.png',
   'assets/dream91/poster-round.png',...['idle','walk','attack','knockback'].map(id=>'assets/dream91/'+id+'-round.webm'));
+ if(major>9||major===9&&minor>=2)files.push(
+  'iridescent-92.js','dandelion-92.js','forest-92.js','canary-92.js','grey-92.js','talents-92.js',
+  'tier-traitless-92.js','dream-readvent-92.js','true-legend92.js',
+  'assets/iridescent92/form1.svg','assets/iridescent92/form2.svg',
+  ...['dandelion','forest','canary','grey'].map(id=>'assets/'+id+'92/third.svg')
+ );
  return files;
 }
 module.exports={publishedResources};

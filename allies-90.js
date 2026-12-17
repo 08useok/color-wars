@@ -3,6 +3,9 @@
 const ALLIES90_TRAITS=['red','black','floating','metal','angel','alien','zombie','ancient'];
 TRAIT_NAMES.traitless='무속성';TRAIT_TARGET.traitless='무속성 적';
 const ALLIES90={
+ iridescent:{ko:'이리드',ev:'오로라 래퍼 이리드',color:'#77e2e0',series:'글라스 군단',hp:100000,atk:32200,range:410,cost:3900,wait:75,speed:13,kb:3,interval:3.2,windup:.5,duration:1,
+  extra:{area:true,attackClass:'범위',statusVs:['black','traitless'],atkDownChance:1,atkDownPct:.5,atkDownDuration:3.5},
+  role:'무속성·검은 적 확정 범위 공격력 다운',profile:'100번, 남성. 자동차 래핑 디자이너. 글라스 군단 소속. 햇빛에 따라 빛깔이 달라지는 필름을 펼쳐 무속성 적과 검은 적의 공격력을 낮춘다.'},
  pistachio:{ko:'피스타',ev:'젤라토 마스터 피스타',color:'#93c572',series:'스위츠',hp:98000,atk:43000,range:430,cost:4350,wait:91,speed:12,kb:6,interval:4,windup:.55,duration:1.25,
   extra:{area:true,attackClass:'원거리 범위',zoneMin:230*.034,zoneMax:630*.034,massiveVs:['traitless'],strengthen:{at:.3,mult:2},waveImmune:true,immune:{warp:true}},
   role:'무속성 초데미지 · 원거리 범위 · 체력 30% 이하 공격력 증가',profile:'95번, 남성. 젤라토 제조사. 스위츠 소속. 긴 스쿱으로 젤라토를 날려 무속성 전선을 공격한다. 체력이 30% 이하로 떨어지면 공격력이 두 배가 되지만 안쪽 사각지대와 다른 속성에는 주의해야 한다.'},

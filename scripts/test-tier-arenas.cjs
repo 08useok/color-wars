@@ -3,9 +3,19 @@ const fs=require('fs'),assert=require('node:assert/strict'),path=require('path')
 const filename=require.resolve('./full-harness.cjs'),code=fs.readFileSync(filename,'utf8').replace(' finish=win=>{game.ended=true;game.running=false;game.won=win;};',' // real finish retained for arena persistence test');
 const m=new Module(filename,module);m.filename=filename;m.paths=module.paths;m._compile(code,filename);
 const e=m.exports({extraSetup:`const arenaWrites=[];const beforeSet=localStorage.setItem;localStorage.setItem=(k,v)=>{arenaWrites.push(k);beforeSet(k,v);};globalThis.__arena={groups:TIER_ARENA_GROUPS,select:i=>{selectedStage=i;},finish,reset,incomeRate,walletMax,alienMagnification,resolved:tierArenaResolved,writes:arenaWrites,progress:()=>({cleared:[...cleared],xp:training.xp,tickets:speedTickets}),base:data.bases};`}),h=globalThis.__arena;delete globalThis.__arena;
-assert.equal(h.groups.length,9);const snapshot=h.progress();
+assert.equal(h.groups.length,10);const snapshot=h.progress();
 for(const g of h.groups){h.select(g.index);h.reset();assert.equal(e.getGame().level,7);assert.equal(e.getGame().money,3000);assert.equal(h.incomeRate(),300);assert.equal(h.walletMax(),18000);assert.equal(h.alienMagnification(),1);h.base.enemy.hp=0;assert.equal(h.base.enemy.hp,1,'no castle rush');h.finish(true);assert.deepEqual(h.progress(),snapshot);assert.equal(h.writes.length,0,'no account saves from arena clear');}
 h.select(h.groups.find(g=>g.id==='zombie').index);h.reset();const game=e.getGame();for(const r of game.spawnRules)r.spawned=r.count;game.tierArenaEnemies=[{hp:1,burrowing:true}];assert(!h.resolved());game.tierArenaEnemies=[{hp:0,reviveAt:10}];assert(!h.resolved());game.tierArenaEnemies=[{hp:0}];assert(h.resolved());
-const src=fs.readFileSync(filename,'utf8'),addons=JSON.parse(src.match(/const DEFAULT_ADDONS=(\[[^;]+\]);/)[1].replace(/'/g,'"')).filter(f=>!['cosmos3-data.js','cosmos3.js','true-legend.js','readvent-81.js'].includes(f)),normal=require('./full-harness.cjs')({addons}),old=require('./full-harness.cjs')({addons:addons.filter(f=>f!=='tier-test-stages.js')});// 8.0 맵은 티어 구역 뒤에 붙으므로 비교에서 뺀다
-assert.equal(normal.stageList.length,old.stageList.length+9);for(let i=0;i<old.stageList.length;i++){assert.deepEqual(normal.stageList[i],old.stageList[i]);assert.deepEqual(normal.spawnList[i],old.spawnList[i]);}assert.deepEqual(normal.units,old.units);
-console.log('PASS 9 arenas, fixed economy, no rewards/progress/writes, castle gate, burrow/revive gate, all old enemies/maps preserved');process.exit(0);
+const make=require('./full-harness.cjs'),addons=make.DEFAULT_ADDONS.filter(f=>f!=='true-legend92.js');
+const beforeDream=make({addons:addons.filter(f=>f!=='dream-readvent-92.js')});
+const beforeTraitless=make({addons:addons.filter(f=>!['dream-readvent-92.js','tier-traitless-92.js'].includes(f))});
+const withDream=make({addons});
+for(const [current,previous,added] of [[withDream,beforeDream,2],[beforeDream,beforeTraitless,1]]){
+ assert.equal(current.stageList.length,previous.stageList.length+added);
+ for(let i=0;i<previous.stageList.length;i++){
+  assert.deepEqual(current.stageList[i],previous.stageList[i]);
+  assert.deepEqual(current.spawnList[i],previous.spawnList[i]);
+ }
+ assert.deepEqual(current.units,previous.units);
+}
+console.log('PASS 10 arenas, fixed economy, no rewards/progress/writes, castle gate, burrow/revive gate, all old enemies/maps preserved');process.exit(0);

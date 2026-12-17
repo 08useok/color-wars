@@ -34,11 +34,12 @@ function tierArenaResolved(){return game.spawnRules.every(r=>r.spawned>=r.count)
 }
 {const before=stageXP;stageXP=function(i){return isTierArena(i)?0:before(i);};}
 // Deliberately bypass reward/progression finish wrappers for these arenas only.
-{const before=finish;finish=function(win){if(!isTierArena())return before.apply(this,arguments);if(game.ended)return;
+function finishTierArena(win){if(game.ended)return;
  game.ended=true;game.running=false;game.won=!!win;highlight();$('#result').classList.remove('hidden');$('#resultTitle').textContent=win?'티어 시험 완료':'티어 시험 패배';$('#resultDetail').textContent=STAGES[selectedStage].name+' · '+game.elapsed.toFixed(2)+'초 · 보상 및 클리어 기록 없음';$('#nextStageBtn').classList.add('hidden');
-};}
+}
+{const before=finish;finish=function(win){return isTierArena()?finishTierArena(win):before.apply(this,arguments);};}
 {const before=renderSpecialStages;renderSpecialStages=function(){before();
- const row=document.createElement('div');row.className='special-row today';const label=document.createElement('div');label.className='special-label';label.innerHTML='<strong>🧪 티어 시험 구역</strong><small>9개 비교 맵 · 보상 없음 · 현재 보유 덱으로 연습</small>';row.append(label);
+ const row=document.createElement('div');row.className='special-row today';const label=document.createElement('div');label.className='special-label';label.innerHTML='<strong>🧪 티어 시험 구역</strong><small>' + TIER_ARENA_GROUPS.length + '개 비교 맵 · 보상 없음 · 현재 보유 덱으로 연습</small>';row.append(label);
  for(const g of TIER_ARENA_GROUPS){const b=document.createElement('button');b.className='stage-card';b.innerHTML='<strong>'+g.name+' 시험</strong><small>수입 MAX · 초당 300원 · 보상 없음</small>';b.onclick=()=>{selectedStage=g.index;reset();};row.append(b);}$('#specialGrid').append(row);
 };}
 renderSpecialStages();

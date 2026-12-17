@@ -80,10 +80,10 @@
   if(v.paused&&!v.ended&&sprite.isConnected&&(preview||!game.paused))v.play().catch(()=>{});
  };
 
- // Untyped enemies have an empty trait list. Keep the check local to Lime.
+ // Untyped enemies have an empty trait list. Handle explicit traitless targets alongside normal traits.
  const beforeStatus=statusLands;
  statusLands=function(from,v){
-  if(from?.type==='strollerlime')return !traitsOf(data.units[v.type]).length;
+  if(from?.stats?.statusVs?.includes('traitless')&&!traitsOf(data.units[v.type]).length)return true;
   return beforeStatus.apply(this,arguments);
  };
  const beforeTrait=hasTrait;

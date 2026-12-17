@@ -98,7 +98,18 @@ function wikiReviewEvolution(type,s){
  const release=third&&((typeof TRUE_FORM_REVIEW_RELEASE!=='undefined'&&TRUE_FORM_REVIEW_RELEASE[type])||WIKI_REVIEW_RELEASE_FAMILIES.find(([,ids])=>ids.includes(type))?.[0]);
  const pending=third&&((typeof THIRD810!=='undefined'&&THIRD810[type])||type==='crisp');
  let text=pending?'8.10.0 버전에 3진이 추가되었다. ':release?wikiReviewEscape(release)+' 버전에 3진이 추가되었다. ':third?'3진에서는 ':'';
- text+='체력과 공격력이 각각 <b>'+n(Math.round(current.hp/base.hp*100))+'%</b>, <b>'+n(Math.round(current.atk/base.atk*100))+'%</b>가 된다.';
+ if(third&&current.hp===base.hp&&current.atk===base.atk)text+='체력과 공격력은 그대로다.';
+ else if(third&&current.hp===base.hp)text+='체력은 그대로이고 공격력은 <b>'+n(Math.round(current.atk/base.atk*100))+'%</b>가 된다.';
+ else text+='체력과 공격력이 각각 <b>'+n(Math.round(current.hp/base.hp*100))+'%</b>, <b>'+n(Math.round(current.atk/base.atk*100))+'%</b>가 된다.';
+ if(third&&WIKI_THIRD_TACTICS91[type]){
+  const change={
+   maroon:'빨간 적 느리게 확률이 55%에서 <b>100%</b>로 올랐다. <b>50% 확률로 공격력 다운</b>을 걸고 <b>파동 무효</b>도 얻었다.',
+   silver:'인식 사거리는 그대로이고 <b>전방 타격 범위가 30 늘었다.</b>',
+   plum:'사거리가 520에서 <b>570</b>으로 늘고 <b>원거리 범위 공격</b>으로 바뀌었다. 천사에게 공격력 다운을 걸 확률이 65%에서 <b>100%</b>로 올랐다.',
+   charcoal:'공격 간격 증가 대상에 <b>고대종</b>이 추가됐다. 검은 적과 고대종을 <b>50% 확률로 밀쳐낸다.</b>'
+  };
+  return '<h4>3단 진화</h4><p>'+text+' '+change[type]+'</p>';
+ }
  if(current.interval<base.interval-1e-8)changes.push('공격 주기가 '+n(base.interval)+'초에서 <b>'+n(current.interval)+'초</b>로 줄어 타격 공백이 짧아졌다.');
  if(Math.abs(current.range-base.range)>1e-8)changes.push('사거리는 '+wikiReviewRange(base.range)+'에서 <b>'+wikiReviewRange(current.range)+'</b>으로 '+(current.range>base.range?'늘어 접근 부담을 줄인다.':'줄어 전선 가까이에서 교전해야 한다.'));
  if(current.cooldown<base.cooldown-1e-8)changes.push('생산 대기가 '+n(base.cooldown)+'초에서 <b>'+n(current.cooldown)+'초</b>로 줄어 잃은 개체를 보충하기 쉬워졌다.');
@@ -136,6 +147,8 @@ function wikiCharacterReview(type,evolved){
  const ability=reveal?codexReviewAbilities(spatial).map(t=>s.metalKiller===1&&t.startsWith('메탈 킬러:')?'메탈 킬러: 정상 적중한 메탈에게 남은 체력 이상인 피해를 적용합니다.':s.dodge?.vs?.length&&t.startsWith('피격 시')?s.dodge.vs.map(t=>TRAIT_TARGET[t]||t).join('·')+'의 공격에 '+t:t):[],specialized=reveal?Object.entries(metrics.traits).filter(([t,v])=>t!=='metal'&&v.dps>metrics.expectedDps*1.001):[];
  if(reveal&&(s.massiveVs?.includes('metal')||s.extremeVs?.includes('metal')))ability.push('메탈에게는 일반 타격 피해 1 제한이 먼저 적용됩니다. 속성 특효만으로 이 제한을 뚫지 못하며 크리티컬이나 메탈 킬러가 필요합니다.');
  const conditions=reveal?'<p>직접 DPS는 크리티컬·혼신의 일격 기대값을 반영한다. '+(s.damageTiers?'가장 큰 직접 피해가 나오는 거리 구간, ':'')+(s.pierce?'관통 첫 대상, ':'')+(s.boomerang?'왕복 명중, ':'')+'타격을 계속 맞히는 조건이며 파동·열파 추가 피해는 따로 본다.</p>':'';
- return '<section class="codex-review codex-consistent-review wiki-character-review" data-character="'+e(type)+'" data-form="'+(s.trueForm?3:s.evolved?2:1)+'"><h3>총평</h3><small>합산 Lv.30 · '+(s.trueForm?'3진':s.evolved?'2진':'1진')+' · 현재 보물 반영 · 세계편 2·3장 가격 · 사거리는 냥코식</small><p><b>'+e(intro||'현재 공격 방식에 맞춰 전선에 투입하는 캐릭터다.')+'</b></p>'+(reveal?'<p>'+wikiReviewStrength(type,s)+'</p>':'')+'<p>'+wikiReviewWeakness(type,s)+'</p>'+(reveal&&wikiReviewRivals(type,s)?'<p>'+wikiReviewRivals(type,s)+'</p>':'')+(reveal?wikiReviewEvolution(type,s)+wikiReviewTalents(type,s):'')+'<details class="codex-review-figures"><summary>현재 수치와 능력</summary><dl class="codex-review-numbers">'+numbers.map(([label,value])=>'<dt>'+e(label)+'</dt><dd>'+value+'</dd>').join('')+'</dl>'+(specialized.length?'<p>속성별 직접 기대 DPS: '+specialized.map(([t,v])=>wikiReviewTraits([t])+' <b>'+wikiReviewValue(v.dps,'dps')+'</b>').join(' · ')+'.</p>':'')+(ability.length?'<ul>'+ability.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul>':'')+conditions+'</details></section>';
+ const tactics=reveal&&s.trueForm&&WIKI_THIRD_TACTICS91[type];
+ const assessment=tactics?wikiReviewEvolution(type,s)+tactics.map(line=>'<p>'+e(line)+'</p>').join('')+wikiReviewTalents(type,s):(reveal?'<p>'+wikiReviewStrength(type,s)+'</p>':'')+'<p>'+wikiReviewWeakness(type,s)+'</p>'+(reveal&&wikiReviewRivals(type,s)?'<p>'+wikiReviewRivals(type,s)+'</p>':'')+(reveal?wikiReviewEvolution(type,s)+wikiReviewTalents(type,s):'');
+ return '<section class="codex-review codex-consistent-review wiki-character-review" data-character="'+e(type)+'" data-form="'+(s.trueForm?3:s.evolved?2:1)+'"><h3>총평</h3><small>합산 Lv.30 · '+(s.trueForm?'3진':s.evolved?'2진':'1진')+' · 현재 보물 반영 · 세계편 2·3장 가격 · 사거리는 냥코식</small><p><b>'+e(intro||'현재 공격 방식에 맞춰 전선에 투입하는 캐릭터다.')+'</b></p>'+assessment+'<details class="codex-review-figures"><summary>현재 수치와 능력</summary><dl class="codex-review-numbers">'+numbers.map(([label,value])=>'<dt>'+e(label)+'</dt><dd>'+value+'</dd>').join('')+'</dl>'+(specialized.length?'<p>속성별 직접 기대 DPS: '+specialized.map(([t,v])=>wikiReviewTraits([t])+' <b>'+wikiReviewValue(v.dps,'dps')+'</b>').join(' · ')+'.</p>':'')+(ability.length?'<ul>'+ability.map(t=>'<li>'+e(t)+'</li>').join('')+'</ul>':'')+conditions+'</details></section>';
 }
 allyReview=wikiCharacterReview;
