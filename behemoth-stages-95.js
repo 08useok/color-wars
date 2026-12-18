@@ -30,7 +30,7 @@ function behemoth95Open(k){const s=BEHEMOTH95[k];return !!s&&cleared.includes(BE
  for(const row of [...grid.children])if(row.classList?.contains('behemoth95-row'))row.remove();
  for(const [a,area]of BEHEMOTH95_AREAS.entries()){
   const row=document.createElement('div');row.className='special-row today behemoth95-row';
-  const label=document.createElement('div');label.className='special-label';label.innerHTML='<b class="day">상시</b><strong>'+area.flag+' 초수 토벌 · '+area.name+'</strong><small>'+BEHEMOTH95_NEED[a][1]+' 클리어 후</small>';row.append(label);
+  const label=document.createElement('div');label.className='special-label';label.innerHTML='<b class="day">상시</b><strong style="white-space:normal">'+area.flag+' 초수 토벌 · '+area.name+'</strong><small>'+BEHEMOTH95_NEED[a][1]+' 클리어 후</small>';row.append(label);
   for(const [k,s]of BEHEMOTH95.entries())if(s.area===a){const b=document.createElement('button');b.className='stage-card';b.disabled=!behemoth95Open(k);b.title=STAGES[s.index].desc;
    b.innerHTML='<strong>'+s.name+'</strong><small>'+(!b.disabled?(behemoth95Clears.includes(k)?'클리어 ✓ · ':'')+'XP '+s.xp.toLocaleString():s.n===1?BEHEMOTH95_NEED[a][1]+' 클리어 필요':'이전 구역 클리어 필요')+'</small>';
    b.onclick=()=>{selectedStage=s.index;reset();};row.append(b);}
