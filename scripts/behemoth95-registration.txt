@@ -1,0 +1,28 @@
+// 열림(원작): 밀림 = 세계편 3장, 사막 = 미래편 1장, 화산 = 미래편 3장. 각 지역은 앞 구역을 깨면 다음 구역이 열린다.
+const BEHEMOTH95_NEED=[[CHAPTER1_LEN*3-1,'세계편 3장'],[FUTURE_END-1,'미래편 1장'],[FUTURE3_END-1,'미래편 3장']];
+let behemoth95Clears=[];try{const s=JSON.parse(localStorage.getItem('red-battle-behemoth95-v1')||'[]');if(Array.isArray(s))behemoth95Clears=[...new Set(s.filter(k=>Number.isInteger(k)&&k>=0&&k<BEHEMOTH95.length))];}catch{}
+for(const [k,s]of BEHEMOTH95.entries()){
+ const a=BEHEMOTH95_AREAS[s.area];s.index=STAGES.length;
+ STAGES.push({name:s.name,flag:a.flag,chapter:'special',hp:s.hp,maxEnemies:s.max,gap:4,wave:0,xp:s.xp,special:{xp:s.xp},behemoth95:k,sky:a.sky,land:a.land,originalSchedule:true,originalWidth:s.width,source:s.source,desc:'초수 토벌 · '+a.name+' · '+[...new Set(s.rules.map(r=>UNIT_NAMES[r.type]||r.type))].join(' · ')+' · XP '+s.xp.toLocaleString()});
+ STAGE_SPAWNS[s.index]=s.rules;
+}
+function behemoth95Open(k){const s=BEHEMOTH95[k];return !!s&&cleared.includes(BEHEMOTH95_NEED[s.area][0])&&(s.n===1||behemoth95Clears.includes(k-1));}
+{const before=reset;reset=function(){const k=STAGES[selectedStage]?.behemoth95;if(k!==undefined&&!behemoth95Open(k)){openStages();return;}return before.apply(this,arguments);};}
+{const before=finish;finish=function(win){const fresh=!game.ended,k=STAGES[selectedStage]?.behemoth95;before.apply(this,arguments);if(fresh&&win&&k!==undefined){const d=$('#resultDetail');d.textContent=d.textContent.replace(/^이번에는 .* 얻지 못했어요\. 다시 도전해 보세요!/,'클리어!');}if(fresh&&win&&k!==undefined&&!behemoth95Clears.includes(k)){behemoth95Clears.push(k);try{localStorage.setItem('red-battle-behemoth95-v1',JSON.stringify(behemoth95Clears));}catch{}renderSpecialStages();}};}
+{const before=isStageCleared;isStageCleared=function(i){const k=STAGES[i]?.behemoth95;return k!==undefined?behemoth95Clears.includes(k):before.apply(this,arguments);};}
+{const before=renderSpecialStages;renderSpecialStages=function(){const r=before.apply(this,arguments),grid=$('#specialGrid');if(!grid)return r;
+ for(const row of [...grid.children])if(row.classList?.contains('behemoth95-row'))row.remove();
+ for(const [a,area]of BEHEMOTH95_AREAS.entries()){
+  const row=document.createElement('div');row.className='special-row today behemoth95-row';
+  const label=document.createElement('div');label.className='special-label';label.innerHTML='<b class="day">상시</b><strong>'+area.flag+' 초수 토벌 · '+area.name+'</strong><small>'+BEHEMOTH95_NEED[a][1]+' 클리어 후</small>';row.append(label);
+  for(const [k,s]of BEHEMOTH95.entries())if(s.area===a){const b=document.createElement('button');b.className='stage-card';b.disabled=!behemoth95Open(k);b.title=STAGES[s.index].desc;
+   b.innerHTML='<strong>'+s.name+'</strong><small>'+(!b.disabled?(behemoth95Clears.includes(k)?'클리어 ✓ · ':'')+'XP '+s.xp.toLocaleString():s.n===1?BEHEMOTH95_NEED[a][1]+' 클리어 필요':'이전 구역 클리어 필요')+'</small>';
+   b.onclick=()=>{selectedStage=s.index;reset();};row.append(b);}
+  grid.append(row);
+ }
+ return r;};}
+renderSpecialStages();
+// 아이템이 없는 맵이라 도감의 '특별 보상' 줄을 지운다.
+{const before=renderCodexStagePreview;renderCodexStagePreview=function(){const r=before.apply(this,arguments);
+ if(STAGES[codexType]?.behemoth95!==undefined)for(const t of [...$('#codexStats').querySelectorAll('dt')])if(t.textContent==='특별 보상'){t.nextElementSibling?.remove();t.remove();}
+ return r;};}
