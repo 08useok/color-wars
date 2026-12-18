@@ -19,12 +19,14 @@ const TALENTS95_NEW={
  black:{
   resist:[1,'검은 적 맷집'],
   knockback:[1,'밀치기 무효'],
+  health:[10,'체력 +2%씩 (최대 +20%)'],
   attack:[10,'공격력 +2%씩 (최대 +20%)'],
   speed:[10,'이동 속도 +2%씩 (최대 +20%)']
  },
  forest:{
   behemoth:[1,'초수 특효 (피해 2.5배 · 받는 피해 0.6배 · 5% 확률로 1초 공격 무효)'],
   surge:[1,'열파 무효'],
+  weaken:[1,'공격력 다운 무효'],
   health:[10,'체력 +2%씩 (최대 +20%)']
  },
  ruby:{
@@ -56,6 +58,7 @@ Object.assign(TALENT81_SPEC,TALENTS95_NEW);
   if(t.resist)s.resistVs=[...new Set([...(s.resistVs||[]),'black'])];
   if(t.behemoth)s.behemothSlayer=true;
   if(t.surge)s.surgeImmune=true;
+  if(t.weaken)s.immune={...s.immune,weaken:true};
   if(t.aku)s.statusVs=[...new Set([...(s.statusVs||[]),'aku'])];
   if(t.curse)s.curseDurationResist=.07*t.curse;
   if(t.freezeTime)s.freezeDuration=Math.round((s.freezeDuration+.1*t.freezeTime)*10)/10;
