@@ -19,6 +19,7 @@ function publishedResources(version){
   'assets/iridescent92/form1.svg','assets/iridescent92/form2.svg',
   ...['dandelion','forest','canary','grey'].map(id=>'assets/'+id+'92/third.svg')
  );
+ if(major>9||major===9&&minor>=3)files.push('enemies-93-atlases.js','enemies-93.js','true-legend93.js',...['borejr','raynard','mrmer','ragingory','elderdoron'].map(id=>'assets/anim_'+id+'.webp'));
  return files;
 }
 module.exports={publishedResources};
