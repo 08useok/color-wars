@@ -1,6 +1,8 @@
 // 초수 토벌 신규 적 7종: DB 556·558·605~609. 원작 모션·수치, 사거리 ×.034, 프레임 /30, 이동 ×.5367.
 // 초수·초생명체는 원작처럼 기존 속성 위에 덧붙는 꼬리표라 traits가 아닌 behemoth 표시로 둔다(무속성 초수는 계속 무속성 특효가 통한다).
 TRAIT_NAMES.aku='악마';
+// 이름만 찾히게 한다. 열거되면 카드의 '모든 속성' 판정이 달라진다.
+Object.defineProperty(TRAIT_TARGET,'aku',{value:'악마'});
 const ENEMIES95_HIT=(at,share,min,max)=>({at,share,abilities:{zoneMin:min*.034,zoneMax:max*.034}});
 const ENEMIES95={
  cerberose:{name:'케르베로즈',stats:{trait:'aku',hp:2500,atk:2500,knockbacks:1,interval:52/30,speed:10*.5367,range:120*.034,reward:66,windup:13/30,freezeChance:.3,freezeDuration:4},text:'악마. 한 명만 공격하지만 30% 확률로 움직임을 4초 동안 멈춘다. 앞을 잘 막는 작은 적이다. 정지 무효 아군이나 범위 공격으로 빨리 치우자.'},
