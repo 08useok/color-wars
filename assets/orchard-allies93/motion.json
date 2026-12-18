@@ -1,0 +1,60 @@
+{
+  "width": 240,
+  "height": 200,
+  "columns": 12,
+  "counts": [
+    6,
+    8,
+    12,
+    4
+  ],
+  "rows": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt"
+  ],
+  "frameTicks": [
+    6,
+    3,
+    3,
+    5
+  ],
+  "impactFrame": 5,
+  "anchor": [
+    143,
+    0
+  ],
+  "units": {
+    "candy": [
+      {
+        "form": 1,
+        "file": "candy-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "candy-2.svg"
+      }
+    ],
+    "appleblossom": [
+      {
+        "form": 1,
+        "file": "appleblossom-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "appleblossom-2.svg"
+      }
+    ],
+    "wheat": [
+      {
+        "form": 1,
+        "file": "wheat-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "wheat-2.svg"
+      }
+    ]
+  }
+}

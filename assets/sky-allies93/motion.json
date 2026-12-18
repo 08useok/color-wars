@@ -1,0 +1,60 @@
+{
+  "width": 240,
+  "height": 200,
+  "columns": 12,
+  "counts": [
+    6,
+    8,
+    12,
+    4
+  ],
+  "rows": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt"
+  ],
+  "frameTicks": [
+    6,
+    3,
+    3,
+    5
+  ],
+  "impactFrame": 5,
+  "anchor": [
+    143,
+    0
+  ],
+  "units": {
+    "cerulean": [
+      {
+        "form": 1,
+        "file": "cerulean-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "cerulean-2.svg"
+      }
+    ],
+    "periwinkle": [
+      {
+        "form": 1,
+        "file": "periwinkle-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "periwinkle-2.svg"
+      }
+    ],
+    "moonstone": [
+      {
+        "form": 1,
+        "file": "moonstone-1.svg"
+      },
+      {
+        "form": 2,
+        "file": "moonstone-2.svg"
+      }
+    ]
+  }
+}

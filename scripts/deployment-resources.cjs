@@ -20,6 +20,7 @@ function publishedResources(version){
   ...['dandelion','forest','canary','grey'].map(id=>'assets/'+id+'92/third.svg')
  );
  if(major>9||major===9&&minor>=3)files.push('enemies-93-atlases.js','enemies-93.js','true-legend93.js',...['borejr','raynard','mrmer','ragingory','elderdoron'].map(id=>'assets/anim_'+id+'.webp'));
+ if(major>9||major===9&&minor>=4)files.push('sky-allies-93.js','third-forms-93.js','talents-93.js',...['cerulean','periwinkle','moonstone'].flatMap(id=>[1,2].map(f=>'assets/sky-allies93/'+id+'-'+f+'.svg')),...['candy','appleblossom','wheat'].flatMap(id=>[1,2].map(f=>'assets/orchard-allies93/'+id+'-'+f+'.svg')),...['cherry','celadon'].map(id=>'assets/third-forms93/'+id+'-3.svg'));
  return files;
 }
 module.exports={publishedResources};

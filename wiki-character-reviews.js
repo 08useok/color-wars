@@ -30,7 +30,7 @@ function wikiReviewStrength(type,s){
  if(s.atkDownPct)a.push(target+'의 공격력을 <b>'+p(s.atkDownChance??1)+'</b> 확률로 기본 <b>'+n(s.atkDownDuration)+'초</b> 동안 '+p(1-s.atkDownPct)+'로 낮춘다. 같은 적과 싸우는 다른 아군의 생존도 함께 돕는다.');
  if(s.curseChance)a.push(target+'에게 <b>'+p(s.curseChance)+'</b> 확률로 기본 <b>'+n(s.curseDuration)+'초</b> 저주를 걸어, 저주로 봉인할 수 있는 특수 능력을 잠시 막는다.');
  if(s.intervalUpChance)a.push('공격 주기 증가로 대상 적의 반격 빈도를 낮춘다. 이동을 멈추는 효과는 아니므로 별도의 전선 유지가 필요하다.');
- if(s.wave)a.push('직접 타격에 더해 '+(s.wave.level?n(s.wave.level)+'레벨 ':'')+'파동을 '+p(s.wave.chance)+' 확률로 발생시킨다. 파동이 통하는 전선에서는 앞의 적을 때리면서 뒤쪽 적에게도 피해를 보낼 수 있다.');
+ if(s.wave)a.push('직접 타격에 더해 '+(s.wave.level?n(s.wave.level)+'레벨 ':'')+(s.wave.mini?'소파동을 ':'파동을 ')+p(s.wave.chance)+' 확률로 발생시킨다. 파동이 통하는 전선에서는 앞의 적을 때리면서 뒤쪽 적에게도 피해를 보낼 수 있다.');
  if(s.surge)a.push('발생한 열파 안에 적이 머물면 직접 타격 이후에도 추가 피해를 넣는다. 밀치기로 적을 열파 밖으로 옮기는 편성은 실제 적중 횟수를 살펴야 한다.');
  if(s.pierce)a.push('한 타격에 '+(Number.isFinite(s.pierce)?n(s.pierce)+'명':'범위 안 모든 적')+'까지 관통한다.'+(s.pierceGrowth>1?' 뒤쪽 관통 대상의 피해가 커져 적이 여러 겹으로 서 있는 전선에서 공격 가치가 높아진다.':' 앞의 적에 막히는 개체 딜러보다 뒤쪽 적을 함께 견제하기 좋다.'));
  if(s.boomerang)a.push('부메랑이 나갈 때와 돌아올 때 모두 적중할 수 있다. 왕복 중 표적이 이동하면 두 차례의 피해를 전부 얻지는 못한다.');

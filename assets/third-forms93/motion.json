@@ -1,0 +1,42 @@
+{
+  "width": 240,
+  "height": 200,
+  "columns": 12,
+  "counts": [
+    6,
+    8,
+    12,
+    4
+  ],
+  "rows": [
+    "idle",
+    "walk",
+    "attack",
+    "hurt"
+  ],
+  "frameTicks": [
+    6,
+    3,
+    3,
+    5
+  ],
+  "impactFrame": 5,
+  "anchor": [
+    143,
+    0
+  ],
+  "units": {
+    "cherry": [
+      {
+        "form": 3,
+        "file": "cherry-3.svg"
+      }
+    ],
+    "celadon": [
+      {
+        "form": 3,
+        "file": "celadon-3.svg"
+      }
+    ]
+  }
+}

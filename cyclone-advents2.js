@@ -14,7 +14,7 @@
  ENEMY_TEXT.cosmiccyclone='코스믹 사이클론. 에이리언·떠 있는 적. 사거리가 사이클론 중 긴 편이고, 10% 확률로 맞은 아군의 공격력을 10초간 10%로 낮추며 체력 30% 이하에서는 공격력이 2배가 된다. 에이리언·떠 있는 적 대응 아군과 멀리서 멈추게 하는 아군이 필요하다.';
  // ── 보상 아군(레어, 기존 사이클론 아군과 같은 형식). 그림은 부모 색 아군(실버·스칼렛)을 색만 바꾼 임시 그림이다.
  CYCLONE_ALLIES.hulasilver={name:'훌라 실버',evolved:'훌라 마스터 실버',color:'#c4cbd6',hp:21000,atk:1500,interval:3,range:8,cost:700,cooldown:12,role:'메탈 정지 지원',extra:{statusVs:['metal'],freezeChance:.6,freezeDuration:1.5},profile:'실버의 독립 아종. 몸에 훌라후프를 돌리다 보면 철부스러기가 따라 돈다고 믿는 운동 마니아. 메탈 적을 후프로 휘감아 잠시 멈추게 한다.'};
- CYCLONE_ALLIES.drumscarlet={name:'군악 스칼렛',evolved:'군악대장 스칼렛',color:'#d6402f',hp:18000,atk:1400,interval:2.8,range:10,cost:650,cooldown:10,role:'메탈 약화 지원',extra:{statusVs:['metal'],atkDownChance:.4,atkDownPct:.5,atkDownDuration:6},profile:'스칼렛의 독립 아종. 박자를 한 치도 틀리지 않는 군악대 북잡이. 힘찬 북소리로 메탈 적의 공격력을 반으로 떨어뜨린다.'};
+ CYCLONE_ALLIES.drumscarlet={name:'군악 스칼렛',evolved:'군악대장 스칼렛',color:'#d6402f',hp:18000,atk:1400,interval:2.8,range:10,cost:650,cooldown:10,role:'메탈 약화 지원',extra:{evoCost:845,statusVs:['metal'],atkDownChance:.4,atkDownPct:.5,atkDownDuration:6},profile:'스칼렛의 독립 아종. 박자를 한 치도 틀리지 않는 군악대 북잡이. 힘찬 북소리로 메탈 적의 공격력을 반으로 떨어뜨린다.'};
  for(const [id,parent,tint] of [['hulasilver','silver','saturate(.7) brightness(1.12)'],['drumscarlet','scarlet','hue-rotate(-8deg) saturate(1.25)']]){
   registerCycloneAlly(id,CYCLONE_ALLIES[id]);
   const base=NEW_ATLASES[parent];
@@ -34,5 +34,6 @@
  renderSpecialStages=function(){specialBefore();for(const e of events){if(!e.requireText)continue;const s=document.querySelector('.cyclone-event[data-cyclone="'+e.id+'"] button small');if(s&&!cycloneStageOpen(e))s.textContent=e.requireText}};
  // 이전 파일이 불러올 때 아직 몰랐던 새 강림의 클리어 기록을 되살린다.
  try{const v=JSON.parse(localStorage.getItem('red-battle-cyclone-v1')||'[]');if(Array.isArray(v))cycloneClears=[...new Set([...cycloneClears,...v.filter(id=>CYCLONE_EVENTS.some(e=>e.id===id))])]}catch{}
+ {const before=unitStats;unitStats=function(id,...args){const stats=before(id,...args);if(id==='drumscarlet'&&stats.evolved&&!stats.trueForm){stats.atk=Math.round(stats.atk*1.3);stats.critChance=.1;stats.critMult=2;}return stats;};}
  renderNewButtons();renderDeckButtons();renderTraining();renderSpecialStages();
 })();

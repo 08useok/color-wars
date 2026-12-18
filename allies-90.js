@@ -3,6 +3,7 @@
 const ALLIES90_TRAITS=['red','black','floating','metal','angel','alien','zombie','ancient'];
 TRAIT_NAMES.traitless='무속성';TRAIT_TARGET.traitless='무속성 적';
 const ALLIES90={
+ ...SKY_ALLIES93,
  iridescent:{ko:'이리드',ev:'오로라 래퍼 이리드',color:'#77e2e0',series:'글라스 군단',hp:100000,atk:32200,range:410,cost:3900,wait:75,speed:13,kb:3,interval:3.2,windup:.5,duration:1,
   extra:{area:true,attackClass:'범위',statusVs:['black','traitless'],atkDownChance:1,atkDownPct:.5,atkDownDuration:3.5},
   role:'무속성·검은 적 확정 범위 공격력 다운',profile:'100번, 남성. 자동차 래핑 디자이너. 글라스 군단 소속. 햇빛에 따라 빛깔이 달라지는 필름을 펼쳐 무속성 적과 검은 적의 공격력을 낮춘다.'},
@@ -22,7 +23,7 @@ for(const[id,c]of Object.entries(ALLIES90)){
  for(const list of [ALLIES,NEW_ALLY_TYPES,GENERIC_CD_TYPES,EX_TYPES,EX_GRADE])if(!list.includes(id))list.push(id);
  const target={hp:c.hp/4.025,atk:c.atk/4.025};LV20_TARGET[id]=target;
  data.units[id]={hp:Math.round(target.hp/28),atk:Math.round(target.atk/9),range:c.range*.034,cost:c.cost,cooldown:c.wait+3,speed:c.speed*.5367,knockbacks:c.kb,interval:c.interval,windup:c.windup,attackDuration:c.duration,flatCost:true,noRangeGrow:true,release90:true,...c.extra};
- UNIT_NAMES[id]=EX_NAME[id]=c.ko;COLORS[id]=c.color;ROLES[id]=c.role;PROFILE_TEXT[id]=c.profile;PROFILE_TEXT_EVOLVED[id]=c.ev+'. '+c.profile;EVOLUTION_TEXT[id]='체력·공격력 15% 증가 · 가격·사거리 유지';
+ UNIT_NAMES[id]=EX_NAME[id]=c.ko;COLORS[id]=c.color;ROLES[id]=c.role;PROFILE_TEXT[id]=c.profile;PROFILE_TEXT_EVOLVED[id]=c.ev+'. '+c.profile;EVOLUTION_TEXT[id]=c.evolution||'체력·공격력 15% 증가 · 가격·사거리 유지';
  NEW_ATLASES[id]={...RELEASE90_ART[id+'_1'],evolved:{...RELEASE90_ART[id+'_2']}};EVO_BODY_H[id]=100;
  const lv=SUBSPECIES_SAVED_TRAINING?.levels?.[id];training.levels[id]=Number.isInteger(lv)?Math.max(1,Math.min(LEVEL_HARD_MAX,lv)):1;if(SUBSPECIES_SAVED_TRAINING?.forms?.[id]===1)training.forms[id]=1;
  if(SAVE_BOOT89.progression&&typeof progression!=='undefined')for(const k of ['plus','used']){const n=SAVE_BOOT89.progression[k]?.[id];if(Number.isInteger(n)&&n>=0)progression[k][id]=Math.min(10,n);}
@@ -34,17 +35,16 @@ for(const[id,c]of Object.entries(ALLIES90)){
 }
 {const before=gradeOf;gradeOf=function(id){return ALLIES90[id]?'uber':before(id);};}
 {const before=unitStats;unitStats=function(id,...args){const s=before(id,...args),c=ALLIES90[id];if(!c)return s;s.range=c.range*.034;
+ if(c.forms)return skyAlly93Stats(id,s,args[0]??(training.levels[id]||1));
  // Calibrate the existing integer growth curve to the designated Lv.30 ATK.
  // Retain the same relative growth, treasure and form multipliers at other levels.
  if(id==='pistachio')s.atk=Math.round(s.atk*43000/43003);
  if(c.extra.zoneMin!==undefined){s.zoneMin=c.extra.zoneMin;s.zoneMax=c.extra.zoneMax;s.blindSpot=true;}return s;};}
-{const before=deadZone;deadZone=function(u){return ALLIES90[u.type]?.extra.zoneMin??before.apply(this,arguments);};}
+{const before=deadZone;deadZone=function(u){if(u.ally&&SKY_ALLIES93[u.type])return u.stats?.zoneMin||0;return ALLIES90[u.type]?.extra.zoneMin??before.apply(this,arguments);};}
 // Empty traits mean traitless. Existing EX code already handles traitless resist.
 {const before=traitMult;traitMult=function(own,other){const r=before.apply(this,arguments);if(own?.release90&&!traitsOf(other).length&&own.massiveVs?.includes('traitless'))r[0]*=3;return r;};}
-{const before=unitDisplayName;unitDisplayName=function(id,tr=false,ev=false){const c=ALLIES90[id];return c?(ev?c.ev:c.ko):before(id,tr,ev);};}
-{const before=hasTrueForm;hasTrueForm=function(id){return ALLIES90[id]?false:before.apply(this,arguments);};}
-{const before=canTrueForm;canTrueForm=function(id){return ALLIES90[id]?false:before.apply(this,arguments);};}
-{const before=animateAtlas;animateAtlas=function(u){if(!ALLIES90[u.type])return before(u);const base=NEW_ATLASES[u.type],a=u.stats?.evolved?base.evolved:base,walk=a.walk,step=a.walkStep,hurt=a.hurt,still=u.release90X===u.x;u.release90X=u.x;try{if(u.hurtTime>0){if(u.release90Mode!=='hurt')u.release90HurtDuration=u.hurtTime;const p=Math.max(0,Math.min(.999,1-u.hurtTime/(u.release90HurtDuration||.8)));a.hurt=[hurt[Math.floor(p*hurt.length)]];u.release90Mode='hurt';}else{u.release90Mode=u.attackTime>0?'attack':still?'idle':'walk';if(u.release90Mode==='idle'){a.walk=a.idle;a.walkStep=a.idleStep;}}const r=before(u);u.el.querySelector('.dog-sprite').style.backgroundImage='url('+a.sheet+')';return r;}finally{a.walk=walk;a.walkStep=step;a.hurt=hurt;}};}
+{const before=unitDisplayName;unitDisplayName=function(id,tr=false,ev=false){const c=ALLIES90[id];return c&&!tr?(ev?c.ev:c.ko):before(id,tr,ev);};}
+{const before=animateAtlas;animateAtlas=function(u){if(!ALLIES90[u.type])return before(u);const base=NEW_ATLASES[u.type],a=u.stats?.trueForm?base.true:u.stats?.evolved?base.evolved:base,walk=a.walk,step=a.walkStep,hurt=a.hurt,still=u.release90X===u.x;u.release90X=u.x;try{if(u.hurtTime>0){if(u.release90Mode!=='hurt')u.release90HurtDuration=u.hurtTime;const p=Math.max(0,Math.min(.999,1-u.hurtTime/(u.release90HurtDuration||.8)));a.hurt=[hurt[Math.floor(p*hurt.length)]];u.release90Mode='hurt';}else{u.release90Mode=u.attackTime>0?'attack':still?'idle':'walk';if(u.release90Mode==='idle'){a.walk=a.idle;a.walkStep=a.idleStep;}}const r=before(u);u.el.querySelector('.dog-sprite').style.backgroundImage='url('+a.sheet+')';return r;}finally{a.walk=walk;a.walkStep=step;a.hurt=hurt;}};}
 function release90Profile(a,name){const[x,y,w,h]=a.idle[0],k=110/h;return '<div class="generated-profile" role="img" aria-label="'+name+' 프로필" style="position:relative;overflow:hidden"><span style="position:absolute;display:block;left:50%;bottom:0;width:'+w*k+'px;height:'+h*k+'px;transform:translateX(-50%);background-image:url('+a.sheet+');background-size:'+a.sheetSize[0]*k+'px '+a.sheetSize[1]*k+'px;background-position:-'+x*k+'px -'+y*k+'px"></span></div>';}
 {const before=profileMarkup;profileMarkup=function(id,ev){return ALLIES90[id]?release90Profile(ev?NEW_ATLASES[id].evolved:NEW_ATLASES[id],ALLIES90[id].ko):before.apply(this,arguments);};}
 renderNewButtons();renderDeckButtons();renderTraining();

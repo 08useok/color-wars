@@ -13,7 +13,17 @@ const SERIES_LIST=SERIES_ORDER.filter(s=>SERIES_MEMBERS[s]?.length).concat(Objec
 GACHA_CFG.prism=0;GACHA_CFG.pity=1e9;
 // 시리즈별 천장 카운터: gacha.js의 불러오기는 모르는 키를 버리므로 저장된 값을 직접 읽는다
 gacha.pityS={};
-try{const raw=JSON.parse(localStorage.getItem(GACHA_KEY)||'{}').pityS;if(raw&&typeof raw==='object')for(const s of SERIES_LIST)if(Number.isInteger(raw[s])&&raw[s]>=0)gacha.pityS[s]=Math.min(SERIES_GACHA.pity-1,raw[s])}catch{}
+// Some series are added by later scripts. Preserve their counters before any save.
+try{
+ const raw=JSON.parse(localStorage.getItem(GACHA_KEY)||'{}').pityS;
+ if(raw&&typeof raw==='object'&&!Array.isArray(raw)){
+  for(const [series,count] of Object.entries(raw)){
+   if(Number.isInteger(count)&&count>=0){
+    Object.defineProperty(gacha.pityS,series,{value:Math.min(SERIES_GACHA.pity-1,count),writable:true,enumerable:true,configurable:true});
+   }
+  }
+ }
+}catch{}
 for(const [s,list] of Object.entries(SERIES_MEMBERS))for(const u of list)if(!GACHA_FESTIVALS[s])ACQUIRE_TEXT[u.id]=s+' 전용 뽑기에서 획득';
 // A shared calendar uses Korean midnight, independent of the device timezone.
 const SERIES_ROTATION_START=Date.UTC(2026,9,12),SERIES_ROTATION_DAY=86400000;
