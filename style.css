@@ -389,3 +389,8 @@ body { overflow:auto; }
 .saved-deck-tabs,.saved-deck-actions{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .saved-deck-tabs button[aria-pressed="true"]{outline:2px solid #38bdf8;outline-offset:1px}
 .saved-deck-slots p{margin:4px 0;font-size:.85rem}
+
+/* 성 앞면을 화면 너비의 12%·88%에 고정한다. 유닛 위치도 %라서 창 크기가 바뀌어도 성과의 거리가 같다. */
+.base{width:min(115px,11.2%)}.base b{white-space:nowrap}
+.base.enemy{left:auto;right:88%;transform-origin:right center}.base.ally{right:auto;left:88%;transform-origin:left center}
+@media(max-width:700px){.base{width:min(80px,15%);padding:12px 6px}}
