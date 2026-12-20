@@ -394,3 +394,9 @@ body { overflow:auto; }
 .base{width:min(115px,11.2%)}.base b{white-space:nowrap}
 .base.enemy{left:auto;right:88%;transform-origin:right center}.base.ally{right:auto;left:88%;transform-origin:left center}
 @media(max-width:700px){.base{width:min(80px,15%);padding:12px 6px}}
+/* 악마 실드(enemies-100.js): 맞을 때만 보이는 눈 모양 문양 */
+.aku-shield{position:absolute;left:50%;bottom:0;z-index:6;pointer-events:none;transform:translateX(-50%);border-radius:50%;border:2px solid #7cc8ff;background:radial-gradient(ellipse 14% 34% at 50% 50%,#eaffff 0 60%,transparent 62%),radial-gradient(ellipse 46% 26% at 50% 50%,#2c7fe0aa 0 92%,transparent 94%),radial-gradient(circle,#4aa8ff33,#1d5fc466);box-shadow:0 0 8px #4aa8ff}
+.aku-shield.shield-hit{opacity:.85}
+.aku-shield.shield-crack{animation:aku-shield-break .45s ease-out forwards}
+.aku-shield.shield-pierce{border-color:#fff3a0;box-shadow:0 0 14px #ffe75a;animation:aku-shield-break .45s ease-out forwards}
+@keyframes aku-shield-break{to{opacity:0;transform:translateX(-50%) scale(1.5)}}
