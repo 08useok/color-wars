@@ -1,9 +1,9 @@
-// 마계편 1~29번째 맵(/stage/030/000/001~029)을 원작 출현표 그대로 aku-stages-100.js 로 만든다. 900초 시간제한용 간판 아가씨(023)와 성(576) 줄은 뺀다.
+// 마계편 49맵(/stage/030/000/001~049)을 원작 출현표 그대로 aku-stages-100.js 로 만든다. 900초 시간제한용 간판 아가씨(023)와 성(576) 줄은 뺀다.
 const fs=require('fs'),path=require('path'),root=path.resolve(__dirname,'..'),ref=path.join(root,'reference-sheets/content100');
 const read=p=>require(path.join(root,'reference-sheets',p,'enemy-map.json')),map={};
 for(const [k,v]of Object.entries(read('cosmos-2')))map[k.padStart(3,'0')]=v.game;
 Object.assign(map,read('content89'),read('truelegend89b'),read('content93'),{554:'devilwan',555:'infernyoro',556:'cerberose',557:'guiltypeng',558:'hellgorilla',559:'akubehemoth',560:'akkuma',561:'magaou',572:'mamon',573:'himamon'});
-const COUNT=Number(process.argv[2]||29),text=h=>h.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim(),num=s=>Number(s.replace(/[^\d.]/g,'')),sec=s=>Math.round(Number(s)*30)/30;
+const COUNT=Number(process.argv[2]||49),text=h=>h.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim(),num=s=>Number(s.replace(/[^\d.]/g,'')),sec=s=>Math.round(Number(s)*30)/30;
 const out=[];
 for(let n=1;n<=COUNT;n++){
  const file='stage-030-000-'+String(n).padStart(3,'0')+'.html',h=fs.readFileSync(path.join(ref,file),'utf8').replace(/<(script|style)[\s\S]*?<\/\1>/g,''),t=text(h);

@@ -1,8 +1,8 @@
-// 마계편 1~29: 원작 출현표(따로 읽어 대조), 기존 내용 유지, 열림·저장, 제단 레벨 제한.
+// 마계편 49맵: 원작 출현표(따로 읽어 대조), 기존 내용 유지, 열림·저장, 제단 레벨 제한.
 const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs');
 const before=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='aku-stages-100.js')}),n0=before.stageList.length,bs=JSON.stringify(before.stageList),bu=JSON.stringify(before.units);
 const e=make({extraSetup:`globalThis.__k={S:AKU100_START,E:AKU100_END,c3e:COSMOS3_END,A:AKU100,spawns:STAGE_SPAWNS,unl:isUnlocked,story:isStoryStage,chain:isChainEnd,tag:chapterTag,cat:codexCatOf,clear:i=>{cleared.push(i)},wipe:()=>{cleared=cleared.filter(i=>!inAku100(i))},save:saveProgress,names:UNIT_NAMES,stats:unitStats,cap:akuLevelCap100,seal:v=>{akuSeal100=v},add:addUnit,sel:i=>{selectedStage=i},ls:localStorage,xp:stageXP};`}),h=globalThis.__k;
-assert.equal(h.S,n0);assert.equal(h.E-h.S,29);assert.equal(JSON.stringify(e.stageList.slice(0,n0)),bs);assert.equal(JSON.stringify(e.units),bu);
+assert.equal(h.S,n0);assert.equal(h.E-h.S,49);assert.equal(JSON.stringify(e.stageList.slice(0,n0)),bs);assert.equal(JSON.stringify(e.units),bu);
 // 원작 표를 줄 단위 글자로 다시 읽어 대조(생성기와 다른 방식)
 let rules=0;for(const s of h.A){
  const t=fs.readFileSync('reference-sheets/content100/stage-030-000-'+String(s.n).padStart(3,'0')+'.html','utf8').replace(/<(script|style)[\s\S]*?<\/\1>/g,'').replace(/<[^>]+>/g,'|').replace(/\s+/g,' ').replace(/(\| ?)+/g,'|'),i=h.S+s.n-1,st=e.stageList[i],num=x=>+x.replace(/[,체体]/g,'');
@@ -13,7 +13,7 @@ let rules=0;for(const s of h.A){
   if(r[7]==='城体力')assert.equal(x.at.hp,num(r[8]),msg);else assert(Math.abs(x.at.t-num(r[8]))<.02,msg);if(r[10]==='－')assert(!x.delay,msg);else{const d=r[10].replace('秒','').split('～').map(Number);assert(Math.abs(x.delay[0]-d[0])<.02&&Math.abs(x.delay[1]-(d[1]??d[0]))<.02,msg);}rules++;});
 }
 // 열림·이름·저장
-h.wipe();const c=h.c3e-1;assert(h.story(h.S)&&h.chain(h.E-1)&&!h.chain(h.S));assert.equal(h.tag(h.S),' (마계편)');assert.equal(h.cat(h.S),'aku');assert.equal(e.stageList[h.S].name,'한국');assert.equal(e.stageList[h.E-1].name,'덴마크');
+h.wipe();const c=h.c3e-1;assert(h.story(h.S)&&h.chain(h.E-1)&&!h.chain(h.S));assert.equal(h.tag(h.S),' (마계편)');assert.equal(h.cat(h.S),'aku');assert.equal(e.stageList[h.S].name,'한국');assert.deepEqual([28,29,30,48].map(k=>e.stageList[h.S+k].name),['덴마크','마계 화산','노르웨이','달']);assert.deepEqual(h.spawns[h.S+29].filter(r=>r.boss).map(r=>r.type),['mamon']);assert.deepEqual(h.spawns[h.S+48].filter(r=>r.boss).map(r=>r.type),['himamon']);
 h.clear(c);assert(h.unl(h.S)&&!h.unl(h.S+1));assert.equal(h.cap(),1);h.clear(h.S);assert(h.unl(h.S+1));assert.equal(h.cap(),2);h.save();assert.equal(h.ls.getItem('red-battle-aku100-v1'),'[1]');h.wipe();
 // 레벨 제한: 원작 성장 비율, 20부터는 원래 공식, 낮은 레벨은 그대로, 형태·가격 유지
 e.setProfile({level:30,forms:{red:2,opal:2,blue:2},maxIncome:true});h.wipe();
@@ -22,4 +22,4 @@ for(const id of ['red','opal','blue']){const full=h.stats(id),l20=h.stats(id,20)
 for(let k=0;k<24;k++)h.clear(h.S+k);h.seal(true);assert.deepEqual(h.stats('red').hp,(h.seal(false),h.stats('red',25).hp));h.wipe();
 // 실제 출격에만 적용되고 다른 맵은 그대로
 const g=e.getGame();for(const [i,ratio]of [[h.S,1/4.8],[0,0]]){h.sel(i);e.reset();Object.assign(e.getGame(),{running:true,money:99999,tutorial:99,assetsLoading:false});h.add('red');const u=e.getGame().units.find(u=>u.ally);assert(u,'출격');const want=ratio?h.stats('red',20).hp*ratio:h.stats('red').hp;assert(Math.abs(u.stats.hp/want-1)<.06,i+' '+u.stats.hp+' '+want);}
-console.log('통과: 마계편 29맵 '+rules+'개 출현 규칙 원작 일치, 기존 '+n0+'맵·적 그대로, 열림·저장·레벨 제한');process.exit(0);
+console.log('통과: 마계편 49맵 '+rules+'개 출현 규칙 원작 일치, 기존 '+n0+'맵·적 그대로, 열림·저장·레벨 제한');process.exit(0);

@@ -1,7 +1,7 @@
-// 맵 이름은 세계편과 같은 장소다(원작도 같은 지도를 쓴다). 저장 번호가 밀리지 않게 스테이지 목록 맨 끝에 붙인다.
+// 맵 이름은 세계편과 같은 장소다(원작도 같은 지도를 쓴다). 30번째만 마계편에 새로 생긴 '마계 화산'(한국판 이름)이라 그 뒤는 한 칸씩 밀린다. 저장 번호가 밀리지 않게 스테이지 목록 맨 끝에 붙인다.
 const AKU100_START=STAGES.length;
 for(const s of AKU100){
- const base=STAGES[s.n-1],types=[...new Set(s.rules.map(r=>r.type))];
+ const base=s.n===30?{name:'마계 화산',flag:'🌋'}:STAGES[s.n-(s.n>30?2:1)],types=[...new Set(s.rules.map(r=>r.type))];
  STAGES.push({name:base.name,flag:base.flag,hp:s.hp,gap:4,wave:0,sky:'#3b2a55',land:'#5c4a6b',chapter:11,future:true,aku100:s.n,maxEnemies:s.max,xp:s.xp,originalSchedule:true,originalWidth:s.width,source:'https://battlecats-db.com/stage/030/000/'+String(s.n).padStart(3,'0')+'.html',desc:'마계편 · '+types.map(t=>UNIT_NAMES[t]||t).join(' · ')});
  STAGE_SPAWNS[AKU100_START+s.n-1]=s.rules;
 }
@@ -21,6 +21,8 @@ try{
 {const before=chapterTag;chapterTag=function(i){return inAku100(i)?' (마계편)':before(i);};}
 {const before=codexCatOf;codexCatOf=function(i){return inAku100(i)?'aku':before(i);};}
 if(!CODEX_STAGE_CATS.some(c=>c[0]==='aku'))CODEX_STAGE_CATS.splice(CODEX_STAGE_CATS.findIndex(c=>c[0]==='special'),0,['aku','마계편']);
+// 마지막 맵 보상은 다른 장과 같다: 확정권 10장 + 에픽 개다래 1개(원작은 황금 개다래). 원작 30번째의 악마 개다래는 이 게임에 없는 재료라 넣지 않는다.
+if(typeof gachaStageReward==='function'){const before=gachaStageReward;gachaStageReward=function(i){return i===AKU100_END-1?{t1:0,t10:1}:before(i);};}
 // 마계의 제단: 전투에서만 동료 레벨을 '클리어한 마계편 맵 수 + 1'로 묶고 플러스 레벨을 없앤다. 진화 형태·가격·능력은 그대로다.
 // 이 게임은 Lv.1~20 성장 폭이 원작보다 훨씬 커서(약 28배), Lv.20 아래는 원작 성장 비율(레벨당 첫 능력치의 20%)로 낮춘다. Lv.20부터는 원래 레벨 공식과 같다.
 const akuLevelCap100=()=>akuClears100().length+1;
@@ -51,7 +53,8 @@ if(typeof plusLevel==='function'){const before=plusLevel;plusLevel=function(t){r
  if(!fresh||!win||!d)return r;
  if(idx===COSMOS3_END-1&&!was)d.textContent+=' · 마계편이 열렸어요!';
  if(inAku100(idx)&&!was)d.textContent+=' · 제단 레벨 제한 '+(akuLevelCap100()-1)+' → '+akuLevelCap100();
- if(idx===AKU100_END-1)d.textContent=d.textContent.replace(/\S[^!·]* 스테이지가 열렸어요!/,'마계편 '+AKU100.length+'번째 맵까지 모두 깼어요!');
+ if(idx===AKU100_END-1)d.textContent=d.textContent.replace(/\S[^!·]* 스테이지가 열렸어요!/,'마계편을 모두 정복했어요!');
+ if(idx===AKU100_END-1&&!was&&typeof addCatfruit==='function'){addCatfruit('epic',null,1);d.textContent+=' · '+catfruitText('epic',null,1)+' 획득!';}
  return r;
 };}
 {const last=$('#cosmos3Tab');if(last&&!$('#akuTab')){const b=document.createElement('button');b.id='akuTab';b.className='codex-tab';b.textContent='마계편';last.after(b);b.onclick=()=>{stageChapterView=11;renderStageView();};}}
@@ -60,7 +63,7 @@ if(typeof plusLevel==='function'){const before=plusLevel;plusLevel=function(t){r
  $('#akuTab')?.classList.toggle('active',on);
  if(!on)return r;
  const done=akuClears100().length,open=isUnlocked(AKU100_START);
- $('#chapterNote').textContent='한국 ~ 덴마크 · 원작 마계편 · 마계의 제단: 전투에서 동료 레벨 '+akuLevelCap100()+'까지 · 플러스 레벨 무효 · 진화 형태는 유지 · 맵을 처음 깰 때마다 제한이 1씩 올라가요'+(open?'':' · 우주편 3장 빅뱅을 클리어하면 열립니다');
+ $('#chapterNote').textContent='한국 ~ 달 · 원작 마계편 · 보스 신관 마몬(마계 화산)·대신관 마몬(달) · 마계의 제단: 전투에서 동료 레벨 '+akuLevelCap100()+'까지 · 플러스 레벨 무효 · 진화 형태는 유지 · 맵을 처음 깰 때마다 제한이 1씩 올라가요'+(open?'':' · 우주편 3장 빅뱅을 클리어하면 열립니다');
  $('#progressText').textContent=done+' / '+AKU100.length+' 스테이지 클리어 · 마계편';
  return r;
 };}
