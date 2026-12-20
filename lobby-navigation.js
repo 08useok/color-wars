@@ -50,7 +50,7 @@
  actions.querySelectorAll('[data-lobby-target]').forEach(b=>b.onclick=()=>{const target=document.getElementById(b.dataset.lobbyTarget);if(target.tagName==='DETAILS')target.open=true;target.scrollIntoView({block:'start'});(target.querySelector('input')||target.querySelector('summary'))?.focus()});
  function nextUncleared(){
   if(stageChapterView==='legend'){const done=legendProgress[legendCrown];let list=LEGEND_STAGES.map((s,k)=>k).filter(k=>legendStageUnlocked(k)&&!done.includes(k));if(legendSub){const sc=LEGEND_SUBS[legendSub-1];list=list.filter(k=>k>=sc.start&&k<sc.start+sc.len)}return list.length?legendIdx(list[0]):null}
-  const entries=STAGES.map((s,i)=>i).filter(i=>chapterOf(i)===stageChapterView&&isUnlocked(i)&&!cleared.includes(i));return entries[0]??null;
+  const entries=STAGES.map((s,i)=>i).filter(i=>chapterOf(i)===stageChapterView&&isUnlocked(i)&&!cleared.includes(i));return entries[0]??(stageChapterView===11&&akuInvasionOpen100()?AKU100_INVASION:null);
  }
  function context(){
   const legend=stageChapterView==='legend',sc=legend&&legendSub?LEGEND_SUBS[legendSub-1]:null;

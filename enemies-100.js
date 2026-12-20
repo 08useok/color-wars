@@ -1,4 +1,4 @@
-// 마계편 신규 적 8종: DB 554·555·557·559·560·561·572·573. 원작 모션·수치, 사거리 ×.034, 프레임 /30, 이동 ×.5367.
+// 마계편 신규 적 9종: DB 554·555·557·559·560·561·572·573·574. 원작 모션·수치, 사거리 ×.034, 프레임 /30, 이동 ×.5367.
 // 새 규칙 두 가지: 악마 실드(stats.shield), 데스 열파(stats.deathSurge).
 const ENEMIES100_SURGE=(chance,level,min,max)=>({chance,level,start:min*.034,end:max*.034});
 const ENEMIES100={
@@ -9,7 +9,8 @@ const ENEMIES100={
  akkuma:{name:'악마 각하',stats:{trait:'aku',hp:75000,atk:15000,knockbacks:3,interval:69/30,speed:8*.5367,range:345*.034,area:true,reward:1200,windup:6/30,shield:{hp:250000,regen:.5},deathSurge:ENEMIES100_SURGE(1,1,450,1050)},text:'악마. 체력보다 큰 25만 실드를 두르고, 밀려날 때마다 12만 5천씩 되살린다. 쓰러지면 450~1,050 사이에 1레벨 데스 열파를 남긴다. 실드가 깨진 순간에 화력을 몰아치자.'},
  magaou:{name:'마아왕',stats:{trait:'aku',hp:452000,atk:10200,knockbacks:2,interval:161/30,speed:2*.5367,range:460*.034,area:true,reward:2300,windup:32/30,freezeChance:.3,freezeDuration:2,wave:{chance:1,level:4,reach:1067.5*.034,mult:.2,mini:true},shield:{hp:322000,regen:1}},text:'악마. 먼 거리에서 범위 공격과 4레벨 소파동을 쏘고 30% 확률로 2초 동안 멈춘다. 밀려나면 32만 2천 실드가 전부 되살아난다. 파동을 막는 아군을 앞에 세우자.'},
  mamon:{name:'신관 마몬',stats:{trait:'aku',hp:680000,atk:20999,knockbacks:3,interval:201/30,speed:5*.5367,range:360*.034,zoneMin:0,zoneMax:420*.034,backRange:300*.034,area:true,reward:3000,windup:105/30,shield:{hp:1200000,regen:.5}},text:'악마 보스. 120만 실드를 두르고, 밀려날 때마다 60만씩 되살린다. 주문을 3.5초 동안 외운 뒤 앞 420, 뒤 300까지 공격한다. 주문을 외우는 동안 밀쳐 내면 공격이 끊긴다.'},
- himamon:{name:'대신관 마몬',stats:{trait:'aku',hp:1620000,atk:32200,knockbacks:3,interval:201/30,speed:5*.5367,range:400*.034,zoneMin:0,zoneMax:500*.034,backRange:300*.034,area:true,reward:3000,windup:105/30,poisonChance:1,poisonPct:.15,shield:{hp:1800000,regen:1}},text:'악마 보스. 180만 실드를 두르고, 밀려나면 전부 되살린다. 앞 500, 뒤 300까지 닿는 공격에는 최대 체력의 15%를 깎는 독이 있다. 실드 브레이커와 악마에게 강한 아군을 함께 쓰자.'}
+ himamon:{name:'대신관 마몬',stats:{trait:'aku',hp:1620000,atk:32200,knockbacks:3,interval:201/30,speed:5*.5367,range:400*.034,zoneMin:0,zoneMax:500*.034,backRange:300*.034,area:true,reward:3000,windup:105/30,poisonChance:1,poisonPct:.15,shield:{hp:1800000,regen:1}},text:'악마 보스. 180만 실드를 두르고, 밀려나면 전부 되살린다. 앞 500, 뒤 300까지 닿는 공격에는 최대 체력의 15%를 깎는 독이 있다. 실드 브레이커와 악마에게 강한 아군을 함께 쓰자.'},
+ jagando:{name:'파괴신 자간드',stats:{trait:'aku',hp:2000000,atk:36000,knockbacks:2,interval:151/30,speed:6*.5367,range:300*.034,zoneMin:0,zoneMax:450*.034,backRange:500*.034,area:true,reward:5000,windup:20/30,hits:[{at:20/30,share:1/6},{at:35/30,share:1/6},{at:108/30,share:4/6,abilities:{surge:{chance:.3,start:150*.034,end:750*.034,dur:2/3,tick:2/3,mult:1,randomPoint:true,width:250*.034}}}],shield:{hp:1800000,regen:1}},text:'악마 보스. 봉인에서 풀려난 파괴신. 180만 실드를 두르고, 밀려나면 전부 되살린다. 앞 450, 뒤 500까지 6,000·6,000·24,000으로 세 번 때리고, 세 번째 타격은 30% 확률로 1레벨 열파를 일으킨다. 공격이 느리니 실드 브레이커로 실드를 깬 뒤 화력을 몰아치자.'}
 };
 for(const [id,s]of Object.entries(ENEMIES100)){
  const a=ENEMIES100_ATLASES[id];data.units[id]={...s.stats,attackDuration:Math.max(s.stats.windup,Math.min(s.stats.interval,a.attack.length*a.attackStep/30))};
@@ -66,6 +67,7 @@ function castDeathSurge100(d){
 {const before=codexTraitBadges;codexTraitBadges=function(d){
  const b=before.apply(this,arguments);
  if(d.shield)b.push(`악마 실드 ${d.shield.hp.toLocaleString()}`+(d.knockbacks>1?` · 밀려날 때 ${Math.round(d.shield.regen*100)}% 재생`:''));
+ {const s=d.hits?.find(h=>h.abilities?.surge?.chance)?.abilities.surge;if(s&&!d.surge)b.push(`마지막 타격에 ${Math.round(s.dur/s.tick)}레벨 열파(${freqWord(s.chance)})`);}
  if(d.deathSurge)b.push(`${d.deathSurge.level}레벨 데스 열파(${freqWord(d.deathSurge.chance)})`);
  if(d.shieldBreak)b.push(`실드 브레이커(${freqWord(d.shieldBreak)})`);
  return b;

@@ -2,11 +2,11 @@
 const fs=require('fs'),path=require('path'),root=path.resolve(__dirname,'..'),ref=path.join(root,'reference-sheets/content100');
 const read=p=>require(path.join(root,'reference-sheets',p,'enemy-map.json')),map={};
 for(const [k,v]of Object.entries(read('cosmos-2')))map[k.padStart(3,'0')]=v.game;
-Object.assign(map,read('content89'),read('truelegend89b'),read('content93'),{554:'devilwan',555:'infernyoro',556:'cerberose',557:'guiltypeng',558:'hellgorilla',559:'akubehemoth',560:'akkuma',561:'magaou',572:'mamon',573:'himamon'});
+Object.assign(map,read('content89'),read('truelegend89b'),read('content93'),{554:'devilwan',555:'infernyoro',556:'cerberose',557:'guiltypeng',558:'hellgorilla',559:'akubehemoth',560:'akkuma',561:'magaou',572:'mamon',573:'himamon',574:'jagando'});
 const COUNT=Number(process.argv[2]||49),text=h=>h.replace(/<[^>]+>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim(),num=s=>Number(s.replace(/[^\d.]/g,'')),sec=s=>Math.round(Number(s)*30)/30;
 const out=[];
-for(let n=1;n<=COUNT;n++){
- const file='stage-030-000-'+String(n).padStart(3,'0')+'.html',h=fs.readFileSync(path.join(ref,file),'utf8').replace(/<(script|style)[\s\S]*?<\/\1>/g,''),t=text(h);
+function parse(n,file){
+ const h=fs.readFileSync(path.join(ref,file),'utf8').replace(/<(script|style)[\s\S]*?<\/\1>/g,''),t=text(h);
  const head=t.match(/消費統率力 ([\d,]+) 城体力 ([\d,]+) ステージ幅 ([\d,]+) 敵の最大出現数 ([\d,]+) 獲得XP ([\d,]+)/);if(!head)throw Error('head '+n);
  const rules=[];
  for(const row of h.match(/<tr[\s\S]*?<\/tr>/g)){
@@ -20,8 +20,10 @@ for(let n=1;n<=COUNT;n++){
   if(/BOSS/.test(c.slice(0,i).join(' ')))rule.boss=true;rules.push(rule);
  }
  if(!rules.length)throw Error('빈 맵 '+n);
- out.push({n,hp:num(head[2]),width:num(head[3]),max:num(head[4]),xp:num(head[5]),rules});
+ return {n,hp:num(head[2]),width:num(head[3]),max:num(head[4]),xp:num(head[5]),rules};
 }
+for(let n=1;n<=COUNT;n++)out.push(parse(n,'stage-030-000-'+String(n).padStart(3,'0')+'.html'));
+const invasion=parse(50,'stage-004-042-001.html');// 49맵을 모두 깬 뒤 마계 화산에 나타나는 파괴신 자간드 습격(/stage/004/042/001)
 const code=fs.readFileSync(path.join(__dirname,'aku100-registration.txt'),'utf8');
-fs.writeFileSync(path.join(root,'aku-stages-100.js'),'// 마계편(chapter 11): scripts/build-aku100.cjs 가 만든다. 원작 성 체력·최대 출현 수·XP·출현표 그대로. 출처 https://battlecats-db.com/stage/030/000/\nconst AKU100=[\n'+out.map(s=>' '+JSON.stringify(s)).join(',\n')+'\n];\n'+code);
+fs.writeFileSync(path.join(root,'aku-stages-100.js'),'// 마계편(chapter 11): scripts/build-aku100.cjs 가 만든다. 원작 성 체력·최대 출현 수·XP·출현표 그대로. 출처 https://battlecats-db.com/stage/030/000/\nconst AKU100=[\n'+out.map(s=>' '+JSON.stringify(s)).join(',\n')+'\n];\nconst AKU100_BOSS='+JSON.stringify(invasion)+';\n'+code);
 console.log(out.map(s=>s.n+':'+s.rules.length).join(' '));
