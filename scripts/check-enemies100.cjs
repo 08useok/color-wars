@@ -1,7 +1,7 @@
 // 마계편 신규 적 8종: 원작 수치, 악마 실드, 실드 브레이커, 데스 열파, 기존 내용 유지.
-const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),added=['enemies-100-atlases.js','enemies-100.js'];
-const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!added.includes(f))}),b={n:JSON.stringify(before.stageList),units:JSON.parse(JSON.stringify(before.units))};
-const e=make({extraSetup:`globalThis.__t={fire,update,badges:codexTraitBadges,atlases:NEW_ATLASES,names:UNIT_NAMES,list:ENEMIES100,el:()=>document.createElement('div'),random:v=>Math.random=()=>v,surge:updateSurges,cannon:fireCannon,max:shieldMax100};`}),h=globalThis.__t;
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),added=['enemies-100-atlases.js','enemies-100.js'],stages='aku-stages-100.js';
+const before=make({addons:make.DEFAULT_ADDONS.filter(f=>f!==stages&&!added.includes(f))}),b={n:JSON.stringify(before.stageList),units:JSON.parse(JSON.stringify(before.units))};
+const e=make({addons:make.DEFAULT_ADDONS.filter(f=>f!==stages),extraSetup:`globalThis.__t={fire,update,badges:codexTraitBadges,atlases:NEW_ATLASES,names:UNIT_NAMES,list:ENEMIES100,el:()=>document.createElement('div'),random:v=>Math.random=()=>v,surge:updateSurges,cannon:fireCannon,max:shieldMax100};`}),h=globalThis.__t;
 assert.equal(JSON.stringify(e.stageList),b.n);for(const id of Object.keys(b.units))assert.deepEqual(JSON.parse(JSON.stringify(e.units[id])),b.units[id],id);
 // 원작 정보 쪽과 대조
 const db={devilwan:554,infernyoro:555,guiltypeng:557,akubehemoth:559,akkuma:560,magaou:561,mamon:572,himamon:573},num=x=>Number(x.replace(/,/g,'')),near=(a,x,m)=>assert(Math.abs(a-x)<.006,m+' '+a+' '+x);

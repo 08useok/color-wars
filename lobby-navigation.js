@@ -54,10 +54,10 @@
  }
  function context(){
   const legend=stageChapterView==='legend',sc=legend&&legendSub?LEGEND_SUBS[legendSub-1]:null;
-  const label=legend?'레전드 스토리':stageChapterView===10?'우주편 3장':stageChapterView===9?'우주편 2장':stageChapterView===8?'우주편 1장':stageChapterView>=5?'미래편 '+(stageChapterView-4)+'장':'세계편 '+stageChapterView+'장';
+  const label=legend?'레전드 스토리':stageChapterView===11?'마계편':stageChapterView===10?'우주편 3장':stageChapterView===9?'우주편 2장':stageChapterView===8?'우주편 1장':stageChapterView>=5?'미래편 '+(stageChapterView-4)+'장':'세계편 '+stageChapterView+'장';
   panel.querySelector('.stage-heading h1').textContent=label;
-  const heading=panel.querySelector('.stage-heading small');if(heading.firstChild?.nodeType===3)heading.firstChild.nodeValue=(legend?'LEGEND STORY ':stageChapterView>=8?'CATS OF THE COSMOS ':stageChapterView>=5?'INTO THE FUTURE ':'WORLD CHAPTER ');
-  intro.textContent=legend?(sc?sc.name+' · ★'+legendCrown+' · '+legendSubCount(legendSub-1,legendCrown)+' / '+sc.len+' 클리어':'서브챕터를 선택해 레전드 스토리에 도전하세요.'):stageChapterView>=8?'지구에서 빅뱅까지.':stageChapterView>=5?'일본에서 달까지.':'한국에서 달까지.';
+  const heading=panel.querySelector('.stage-heading small');if(heading.firstChild?.nodeType===3)heading.firstChild.nodeValue=(legend?'LEGEND STORY ':stageChapterView===11?'THE AKU REALMS ':stageChapterView>=8?'CATS OF THE COSMOS ':stageChapterView>=5?'INTO THE FUTURE ':'WORLD CHAPTER ');
+  intro.textContent=legend?(sc?sc.name+' · ★'+legendCrown+' · '+legendSubCount(legendSub-1,legendCrown)+' / '+sc.len+' 클리어':'서브챕터를 선택해 레전드 스토리에 도전하세요.'):stageChapterView===11?'마계의 제단이 동료의 힘을 묶는 세계.':stageChapterView>=8?'지구에서 빅뱅까지.':stageChapterView>=5?'일본에서 달까지.':'한국에서 달까지.';
   const target=nextUncleared(),b=document.getElementById('lobbyNextStage');b.disabled=target===null;b.textContent=target===null?'현재 선택한 장 모두 클리어':'다음 미클리어 · '+STAGES[target].name;b.onclick=()=>{if(target!==null){selectedStage=target;reset()}};
   const note=panel.querySelector('.stage-note:not(.credits)');if(note)note.textContent='현재 선택한 콘텐츠: '+label+' · 출현 시간·보스 조건·전투 수치는 게임 전용입니다. 진행도는 이 브라우저에 저장됩니다.';
  }

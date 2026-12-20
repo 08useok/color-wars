@@ -65,6 +65,18 @@ const SKY_ALLIES93={
    {hp:180000,atk:20000,cost:4200,range:240,interval:2.8,wait:75,abilities:{barrierBreak:1,freezeChance:.5,freezeDuration:2,curseChance:1,curseDuration:10}}
   ],
   evolution:'배리어 브레이커 100% · 정지 50%, 기본 2초 · 고대의 저주 100%, 10초'
+ },
+ shadow:{
+  ko:'섀도',ev:'그림자 연출가 섀도',color:'#66517e',speed:8,kb:3,windup:.9,duration:1.55,
+  series:'인스톨 연합',art:'shadow100',
+  role:'악마 초데미지 · 원거리 범위 · 열파 무효 · 2진 실드 브레이커',
+  profile:'148번, 여성(트랜스젠더). 그림자극 연출가. 투사기로 만든 그림자를 전선 뒤쪽에 보내 악마 무리를 공격한다.',
+  extra:{area:true,attackClass:'원거리 범위',surgeImmune:true,massiveVs:['aku']},
+  forms:[
+   {hp:30000,atk:9500,cost:1200,range:350,zone:[220,480],interval:4.4,wait:28,abilities:{}},
+   {hp:90000,atk:52000,cost:4350,range:440,zone:[250,700],interval:5.5,windup:1.3,duration:1.95,wait:86,abilities:{shieldBreak:1}}
+  ],
+  evolution:'실드 브레이커 100% · 체력·공격력 증가 · 타격 범위 확대 · 선딜 0.9초 → 1.3초'
  }
 };
 for(const [id,config] of Object.entries(SKY_ALLIES93)){
@@ -96,15 +108,17 @@ function skyAlly93Stats(id,stats,level){
   cooldown:Math.round((form.wait+CHAPTER_BONUS.research*(3-n))*100)/100,
   blindSpot:!!form.zone
  });
+ if(form.windup){stats.windup=form.windup;stats.attackDuration=form.duration;}
  if(form.zone)[stats.zoneMin,stats.zoneMax]=form.zone.map(value=>value*ALLY_RANGE80_UNIT);
  return stats;
 }
-// 도감: 소파동을 파동과 구분하고, 이 6명의 워프·고대의 저주 무효를 능력 목록에 적는다.
+// 도감: 소파동을 파동과 구분하고 워프·고대의 저주 무효를 능력 목록에 적는다.
 if(typeof codexReviewAbilities==='function'){const before=codexReviewAbilities;codexReviewAbilities=function(s){
  const a=before.apply(this,arguments);if(!s.ally93)return a;
  const list=a.map(x=>s.wave?.mini?x.replace('확률의 파동','확률의 소파동'):x);
  if(s.immune?.warp)list.push('워프 무효.');
  if(s.immune?.curse)list.push('고대의 저주 무효.');
+ if(s.shieldBreak)list.push('실드 브레이커 '+Math.round(s.shieldBreak*100)+'%: 악마 실드를 바로 깨고 피해를 준다.');
  if(s.curseChance)list.push('고대의 저주 '+Math.round(s.curseChance*100)+'%, '+s.curseDuration+'초.');
  return list;
 };}

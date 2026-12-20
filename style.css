@@ -400,3 +400,5 @@ body { overflow:auto; }
 .aku-shield.shield-crack{animation:aku-shield-break .45s ease-out forwards}
 .aku-shield.shield-pierce{border-color:#fff3a0;box-shadow:0 0 14px #ffe75a;animation:aku-shield-break .45s ease-out forwards}
 @keyframes aku-shield-break{to{opacity:0;transform:translateX(-50%) scale(1.5)}}
+/* 마계의 제단(aku-stages-100.js): 마계편 적 성 */
+.aku-field .base.enemy{background:url(assets/aku-altar.webp) center bottom/contain no-repeat;border-color:transparent;box-shadow:none}.aku-field .base.enemy::before,.aku-field .base.enemy::after{display:none}.aku-field .base.enemy b{visibility:hidden}

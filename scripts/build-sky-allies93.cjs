@@ -1,11 +1,14 @@
 const fs=require('node:fs'),path=require('node:path');
 const orchard=process.argv.includes('--orchard');
 const third=process.argv.includes('--third');
-const out=path.join(__dirname,third?'../assets/third-forms93':orchard?'../assets/orchard-allies93':'../assets/sky-allies93');
+const shadow=process.argv.includes('--shadow');
+const out=path.join(__dirname,shadow?'../assets/shadow100':third?'../assets/third-forms93':orchard?'../assets/orchard-allies93':'../assets/sky-allies93');
 fs.mkdirSync(out,{recursive:true});
 
 const width=240,height=200,counts=[6,8,12,4];
-const characters=third?[
+const characters=shadow?[
+ {id:'shadow',light:'#b6a9d1',color:'#66517e',shade:'#3b284e',cloth:'#372941',trim:'#c6b3ec',dark:'#201729'}
+]:third?[
  {id:'cherry',light:'#ffabc2',color:'#dc245a',shade:'#a50b3c',cloth:'#8f2443',trim:'#ffe3b5',dark:'#34151f'},
  {id:'celadon',light:'#fff3dd',color:'#ffdfbd',shade:'#e6aa8c',cloth:'#41434a',trim:'#dfac68',dark:'#252b29'}
 ]:orchard?[
@@ -25,6 +28,12 @@ const star=(x,y,size,fill)=>group(`translate(${x} ${y}) scale(${size})`,
 const limb=(d,color,w)=>shape(d,'none',w+7)+shape(d,'none',w,color);
 
 function headDetails(c,ev,y,swing){
+ if(c.id==='shadow'){
+  const fringe=shape(`M-45 ${y-12}Q-51 ${y-50} -14 ${y-53}Q17 ${y-62} 41 ${y-36}Q55 ${y-11} 42 ${y+15}L29 ${y+22}Q30 ${y-8} 16 ${y-24}Q-10 ${y-6} -16 ${y-19}L-24 ${y-12} -26 ${y-23}Z`,'#322641');
+  return fringe+shape(`M-39 ${y-30}Q-19 ${y-55} 10 ${y-46}`,'none',3,'#68527e')
+   +star(32,y-31,ev?.66:.43,c.trim)
+   +(ev?shape(`M34 ${y-21}Q51 ${y-20} 47 ${y+4}L35 ${y+28} 29 ${y+16}Z`,'#4c3a69',3):'');
+ }
  if(c.id==='cherry'){
   return group(`translate(30 ${y-33}) rotate(${swing*9}) scale(.82)`,
    shape('M-2 5Q0 -13 9 -17Q17 -32 34 -31L28 -22Q40 -25 46 -18L35 -14Q46 -7 43 5Q26 -8 9 4Z','#bf1b48')
@@ -73,6 +82,13 @@ function headDetails(c,ev,y,swing){
 
 function equipment(c,ev,attack){
  const gold=c.trim,cloth=c.cloth;
+ if(c.id==='shadow'){
+  return shape(ev?'M-31 -5L-20 -20H15L25 -9V16H-30Z':'M-24 -10L-16 -16H13L20 -10V14H-24Z','#47355a')
+   +shape('M-11 -18Q-10 -29 4 -24L10 -16','none',3,gold)
+   +oval(-13,0,ev?15:11,ev?13:10,'#8770aa',3)
+   +oval(-15,0,ev?9:6,ev?8:6,attack?'#ffedff':'#c1a3e8',2)
+   +shape('M5 -7H16M5 2H16M5 10H12','none',2,gold);
+ }
  if(c.id==='cherry')return group(`rotate(${attack?-42:-14})`,
   shape('M-1 7L-10 -28 -8 -49 0 -44 8 5Z','#f9e5ee',3)+shape('M-6 -38L3 -1','none',2,'#eb9ba9')
   +shape('M-10 5H16M1 5L5 23','none',6,gold));
@@ -113,6 +129,11 @@ function equipment(c,ev,attack){
 }
 
 function impact(c,ev,x,y,step){
+ if(c.id==='shadow'){
+  return group(`translate(${x-24} ${y})`,
+   shape('M0 -4Q-19 -8 -37 -19L-51 1 -39 20Q-18 9 0 5Z',ev?'#b498e1':'#c6b6e8',2)
+   +star(-34,1,ev?.86:.57,'#fff0ff'));
+ }
  if(c.id==='cherry'){
   const dx=Math.max(0,step-5)*3;
   return group(`translate(${x-12-dx} ${y-4})`,shape('M-49 11Q-30 -21 4 -22Q-27 -11 -39 14Z','#f79ab6',3)
@@ -164,6 +185,8 @@ function draw(c,ev,row,index){
  if(c.id==='candy'&&ev)back=shape('M25 113Q53 112 62 138L46 151 28 145Z','#da83ae')+star(43,132,.52,c.trim);
  if(c.id==='appleblossom'&&ev)back=shape('M27 114Q47 108 62 125L57 149 34 145Z','#91b56f')+shape('M37 120L52 139 M53 124L42 129','none',3,c.cloth);
  if(c.id==='wheat'&&ev)back=shape('M29 122L40 110H57L65 144 56 157H32Z','#d6b37b')+shape('M39 118H56 M34 145H59','none',4,c.cloth);
+ if(c.id==='shadow'&&ev)back=shape('M17 109Q50 108 60 127L67 158 55 154 47 162 26 149Z','#584274')
+  +shape('M30 117Q40 129 55 145','none',3,c.trim)+star(50,142,.38,c.trim);
  if(c.id==='cherry'){
   back=shape('M13 112L38 106 59 126 65 153 52 147 33 159 22 142Z','#6e1435')+shape('M27 113L45 145','none',4,c.trim);
   coat+=shape('M-27 111L-13 110 -11 124 -23 133 -37 128Z M25 109L36 115 40 128 23 132 16 121Z','#be3453',3)
@@ -179,7 +202,7 @@ function draw(c,ev,row,index){
   +(hurt?shape(`M-35 ${y-6}l8 7 -8 6 M-10 ${y-6}l-7 7 7 6`,'none',4):
     (c.id==='cherry'?oval(-28,y+2,6,10,c.dark,0)+shape(`M-33 ${y-5}l-4 -4 M-27 ${y-7}l-1 -4`,'none',2.5):
      oval(-32,y,4.8,9,c.dark,0)+oval(-10,y-1,5.3,10,c.dark,0))
-     +(['periwinkle','moonstone','candy'].includes(c.id)?shape(`M-37 ${y-9}l-4 -4 M-6 ${y-10}l3 -4`,'none',2.7):''))
+     +(['periwinkle','moonstone','candy','shadow'].includes(c.id)?shape(`M-37 ${y-9}l-4 -4 M-6 ${y-10}l3 -4`,'none',2.7):''))
   +(hurt||strike>.5?oval(-22,y+17,5,5,'#d77783',2):shape(`M-28 ${y+14}q7 7 14 0`,'none',3))
   +headDetails(c,ev,y,step);
  const lx=-43-13*Math.max(0,strike)+7*Math.min(0,strike)+step*5,ly=(ev?133:138)-strike*9-recoil*9;
