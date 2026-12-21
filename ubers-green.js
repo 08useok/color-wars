@@ -78,14 +78,15 @@ resolveAttack=function(u,t,share){
    }
   }
  }
- let centre=null;
+ let centre=null,struck=null;
  if(u.ally&&d.explosion){
   const first=game.units.filter(v=>v.hp>0&&v.kbTime<=0&&!v.emerging&&!v.ally&&-(v.x-u.x)>=-1&&Math.abs(v.x-u.x)<=d.range).sort((a,b)=>Math.abs(a.x-u.x)-Math.abs(b.x-u.x))[0];
-  if(first)centre=first.x;
+  if(first){centre=first.x;struck=first;}
  }
  const r=_guResolve.apply(this,arguments);
  if(centre!==null&&!game.ended){
-  const R=d.explosion.radius,already=v=>-(v.x-u.x)>=-1&&Math.abs(v.x-u.x)<=d.range&&d.area;
+  const R=d.explosion.radius,already=v=>d.area?(-(v.x-u.x)>=-1?Math.abs(v.x-u.x)<=d.range:!!d.backRange&&v.x-u.x<=d.backRange):v===struck;// 본 공격에 이미 맞은 적은 빼고 번진다
+  if(d.explosion.fx){const el=document.createElement('span');el.className='juice-splash orange-splash';el.style.left=centre+'%';el.style.width=R*2+'%';unitsEl.append(el);game.effects.push({el,time:.25});}
   for(const v of [...game.units]){
    if(v.hp<=0||v.kbTime>0||v.ally||v.emerging||already(v))continue;
    if(Math.abs(v.x-centre)<=R)damage(v,d.atk*d.explosion.mult,u);
