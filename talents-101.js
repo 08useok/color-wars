@@ -7,7 +7,7 @@ const TALENTS101={
   health:[10,'체력 +2%씩 (최대 +20%)']
  },
  explorermintcyan:{
-  explosion:[1,'폭파 공격 (맞은 자리 주변 적에게 피해 70%)'],
+  explosion:[1,'폭파 공격 (맞은 자리에서 세 번 퍼짐: 100%·70%·40%)'],
   surgeResist:[10,'열파 피해 -5%씩 (최대 -50%)'],
   surgeCounter:[1,'열파 카운터 (열파를 맞으면 공격력 5배 열파로 반격)'],
   omni:[1,'전방위 공격 (앞뒤 적을 모두 공격)']
@@ -42,7 +42,7 @@ Object.assign(TALENT81_SPEC,TALENTS101);
   if(t.surge)s.surgeImmune=true;
   if(t.weaken)s.atkDownChance=Math.min(1,Math.round(s.atkDownChance*100+3*t.weaken)/100);
   if(t.freeze)s.immune={...s.immune,freeze:true};
-  if(t.explosion)s.explosion={radius:9,mult:.7,fx:true};
+  if(t.explosion)s.explosion=true;
   if(t.surgeResist)s.surgeResist=Math.round(5*t.surgeResist)/100;
   if(t.surgeCounter)s.surgeCounter=true;
   if(t.omni){s.area=true;s.attackClass='전방위';s.backRange=s.range;}

@@ -39,13 +39,7 @@ function talent810Unlocked(id){return TALENT810_IDS.includes(id)&&trueForms.incl
  if(t.miniWave)s.wave={chance:.2,level:1,reach:467.5*.034,mult:.2,mini:true};
  return s;
 };}
-// Same wave damage/status/blocker rules, smaller presentation and faster visual propagation.
-{const before=launchWave;launchWave=function(u,d){
- if(!d.wave?.mini)return before.apply(this,arguments);
- const start=(game.waveFx||[]).length,result=before.apply(this,arguments);
- for(const fx of (game.waveFx||[]).slice(start)){fx.el.classList.add('mini-wave');fx.el.style.transform='scale(.72)';if(fx.t<0)fx.t*=.5;}
- return result;
-};}
+// 소파동의 규칙과 그림은 wave-blast-101.js에서 처리한다.
 {const before=renderTraining;renderTraining=function(){const result=before.apply(this,arguments);
  for(const card of $('#trainingGrid').children){const id=card.dataset.type;if(!TALENT810_IDS.includes(id))continue;
   card.querySelectorAll('.talents81').forEach(box=>box.remove());if(!talent810Unlocked(id))continue;

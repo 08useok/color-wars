@@ -6,10 +6,10 @@
 const GREEN_UBERS={
  lime:{name:'라임',color:'#bfff00',job:'주스 가게 직원',base:'korn',tint:'hue-rotate(15deg) saturate(1.5) brightness(1.05)',
   hp:38000,atk:13000,interval:3.2,speed:5,range:14,cost:3200,cooldown:38,knockbacks:3,
-  extra:{attackClass:'범위',area:true,explosion:{radius:9,mult:.7},atkDownPct:.5,atkDownChance:.4,atkDownDuration:4},
+  extra:{attackClass:'범위',area:true,explosion:true,atkDownPct:.5,atkDownChance:.4,atkDownDuration:4},
   role:'범위 · 폭파 공격 · 공격력 다운',
   text:'주스 가게 직원. 짜낸 과즙이 터지면 주변 적까지 함께 쓸리고, 눈이 따가운 적은 힘이 빠진다.',
-  textEvo:'과즙이 더 세게 터져 더 넓게 번진다.',evoText:'체력·공격력 +15% · 폭파 범위 +30% · 공격력 다운 70%'},
+  textEvo:'과즙이 더 독해져 맞은 적이 힘을 쓰지 못한다.',evoText:'체력·공격력 +15% · 공격력 다운 70%'},
  emerald:{name:'에메랄드',color:'#50c878',job:'보석 세공사',base:'brick',tint:'hue-rotate(95deg) saturate(1.1) brightness(1.2)',
   hp:40000,atk:24000,interval:4,speed:5,range:16,cost:3800,cooldown:42,knockbacks:3,
   extra:{attackClass:'개체',metalKiller:.25,critChance:.3,critMult:2},
@@ -30,7 +30,7 @@ const GREEN_UBERS={
   textEvo:'덩굴이 더 길고 오래 뻗어 적을 붙든다.',evoText:'체력·공격력 +15% · 열파 지속 +1초 · 움직임을 느리게 한다 80%'}
 };
 const GREEN_EVO_EXTRA={
- lime:d=>({explosion:{...d.explosion,radius:d.explosion.radius*1.3},atkDownChance:.7}),
+ lime:d=>({atkDownChance:.7}),
  emerald:d=>({critChance:.45,metalKiller:.35}),
  acid:()=>({atkDownChance:1}),
  spring:d=>({surge:{...d.surge,dur:d.surge.dur+1},slowChance:.8})
@@ -62,7 +62,7 @@ hasTrueForm=function(t){return !GREEN_UBERS[t]&&_guHasTrue(t)};
 const _guTraining=renderTraining;
 renderTraining=function(){_guTraining();for(const card of $('#trainingGrid').children)if(GREEN_UBERS[card.dataset.type])card.querySelector('.true-btn')?.remove()};
 // 새 능력 ① 영혼 공격(애시드): 쓰러져 되살아나길 기다리는 좀비도 사거리 안이면 찾아내 되살아나지 못하게 한다(처치 돈은 그때 받는다).
-// 새 능력 ② 폭파 공격(라임): 공격이 맞은 자리를 중심으로 주변 적에게 번지는 추가 피해(원작 폭파 공격, 맞은 자리에서 좌우로 퍼짐).
+// 새 능력 ② 폭파 공격(라임): 공격이 맞은 자리를 중심으로 원작처럼 좌우로 세 번 퍼진다. 퍼지는 규칙과 그림은 wave-blast-101.js.
 const _guResolve=resolveAttack;
 resolveAttack=function(u,t,share){
  const d=u.stats||data.units[u.type];
@@ -78,19 +78,14 @@ resolveAttack=function(u,t,share){
    }
   }
  }
- let centre=null,struck=null;
+ let centre=null;
  if(u.ally&&d.explosion){
   const first=game.units.filter(v=>v.hp>0&&v.kbTime<=0&&!v.emerging&&!v.ally&&-(v.x-u.x)>=-1&&Math.abs(v.x-u.x)<=d.range).sort((a,b)=>Math.abs(a.x-u.x)-Math.abs(b.x-u.x))[0];
-  if(first){centre=first.x;struck=first;}
+  if(first)centre=first.x;
  }
  const r=_guResolve.apply(this,arguments);
  if(centre!==null&&!game.ended){
-  const R=d.explosion.radius,already=v=>d.area?(-(v.x-u.x)>=-1?Math.abs(v.x-u.x)<=d.range:!!d.backRange&&v.x-u.x<=d.backRange):v===struck;// 본 공격에 이미 맞은 적은 빼고 번진다
-  if(d.explosion.fx){const el=document.createElement('span');el.className='juice-splash orange-splash';el.style.left=centre+'%';el.style.width=R*2+'%';unitsEl.append(el);game.effects.push({el,time:.25});}
-  for(const v of [...game.units]){
-   if(v.hp<=0||v.kbTime>0||v.ally||v.emerging||already(v))continue;
-   if(Math.abs(v.x-centre)<=R)damage(v,d.atk*d.explosion.mult,u);
-  }
+  launchBlast101(u,d,centre);// wave-blast-101.js
  }
  return r;
 };
@@ -110,7 +105,7 @@ const _guBadges=codexTraitBadges;
 codexTraitBadges=function(d){
  const b=_guBadges(d);
  if(d.soulstrike)b.push('영혼 공격 (되살아나려는 좀비도 처치)');
- if(d.explosion)b.push('폭파 공격 (맞은 자리 주변 적에게 번짐)');
+ if(d.explosion)b.push('폭파 공격 (맞은 자리에서 세 번 퍼짐)');
  if(d.metalKiller)b.push(`메탈 킬러 (메탈 적 현재 체력의 ${Math.round(d.metalKiller*100)}%)`);
  if(d.surge?.mini){const k=b.indexOf('열파');if(k>=0)b[k]='소열파';else b.push('소열파')}
  return b;
