@@ -407,3 +407,6 @@ body { overflow:auto; }
 .third100-denim{bottom:calc(15% + 22px);height:56px;background:linear-gradient(to left,#e8fbffd9,#8fd8ff66);clip-path:polygon(100% 42%,100% 58%,0 100%,0 0);filter:drop-shadow(0 0 6px #7fd0ff)}
 .third100-mauve{bottom:calc(15% + 24px);height:46px;background:repeating-linear-gradient(90deg,#fff0 0 11px,#fff 11px 13px),linear-gradient(#fff0 20%,#fff 20% 24%,#fff0 24% 47%,#fff 47% 53%,#fff0 53% 76%,#fff 76% 80%,#fff0 80%);clip-path:polygon(100% 47%,100% 53%,14% 100%,0 72%,0 28%,14% 0);filter:drop-shadow(0 0 4px #c98bff)}
 .third100-navy{bottom:calc(15% - 6px);height:34px;border-radius:50%;background:radial-gradient(ellipse,#fffffff2 0 18%,#7fc4ffb3 42%,#2d6cff00 72%)}
+.third100-bronze{bottom:calc(15% - 8px);height:44px;border-radius:50%;background:radial-gradient(ellipse,#fff8e0f2 0 16%,#ffb04ab8 42%,#d9731f00 72%)}
+.third100-turquoise{bottom:calc(15% + 18px);height:52px;background:radial-gradient(ellipse at 0 50%,#ffffffe6 0 12%,#6ff0e0a6 34%,#40e0d000 70%)}
+.third100-butter{bottom:calc(15% + 10px);height:44px;border-radius:60% 20% 20% 60%;background:radial-gradient(ellipse at 20% 50%,#fffbe0f2 0 14%,#ffe06ac4 40%,#ffd23c00 72%)}

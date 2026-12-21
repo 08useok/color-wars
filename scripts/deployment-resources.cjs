@@ -22,7 +22,7 @@ function publishedResources(version){
  if(major>9||major===9&&minor>=3)files.push('enemies-93-atlases.js','enemies-93.js','true-legend93.js',...['borejr','raynard','mrmer','ragingory','elderdoron'].map(id=>'assets/anim_'+id+'.webp'));
  if(major>9||major===9&&minor>=4)files.push('sky-allies-93.js','third-forms-93.js','talents-93.js',...['cerulean','periwinkle','moonstone'].flatMap(id=>[1,2].map(f=>'assets/sky-allies93/'+id+'-'+f+'.svg')),...['candy','appleblossom','wheat'].flatMap(id=>[1,2].map(f=>'assets/orchard-allies93/'+id+'-'+f+'.svg')),...['cherry','celadon'].map(id=>'assets/third-forms93/'+id+'-3.svg'));
  if(major>9||major===9&&minor>=5)files.push('enemies-95-atlases.js','enemies-95.js','third-forms-95.js','talents-95.js','behemoth-stages-95.js','assets/khaki-3-motion/khaki-3.png',...['cerberose','hellgorilla','wilddoge','duckjaw','owlhazuku','scissorrex','giantbunny'].map(id=>'assets/anim_'+id+'.webp'));
- if(major>10||major===10&&minor>=1)files.push('talents-101.js');
+ if(major>10||major===10&&minor>=1)files.push('talents-101.js','third-forms-101-atlases.js','third-forms-101.js',...['bronze','turquoise','butter'].map(id=>'assets/third-forms100/'+id+'-3.webp'));
  if(major>=10)files.push('talents-100.js','third-forms-100-atlases.js','third-forms-100.js',...['denim','mauve','navy'].map(id=>'assets/third-forms100/'+id+'-3.webp'),'enemies-100-atlases.js','enemies-100.js','aku-stages-100.js','assets/aku-altar.webp','assets/shadow100/shadow-1.svg','assets/shadow100/shadow-2.svg',...['devilwan','infernyoro','guiltypeng','akubehemoth','akkuma','magaou','mamon','himamon','jagando'].map(id=>'assets/anim_'+id+'.webp'));
  return files;
 }
