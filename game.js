@@ -942,7 +942,7 @@ data.units.lilac={hp:550,atk:180,interval:2.8,speed:5,range:14,cost:390,cooldown
 data.units.hotpink={hp:493,atk:219,interval:3.4,speed:5,range:20,cost:300,cooldown:11,knockbacks:3,atkDownPct:.5,atkDownChance:.5,atkDownDuration:3,statusVs:['red'],attackDuration:.6,windup:.2};
 data.units.ruby={hp:600,atk:260,interval:3,speed:5,range:12,cost:425,cooldown:12,knockbacks:3,area:true,freezeChance:.25,freezeDuration:1.5,statusVs:['red'],attackDuration:.6,windup:.2};
 // EX 가넷: 레전드 고대 연구소 첫 클리어 확정 보상 · 살아남는다 + 검은 적 엄강 · Lv.20 체력 10만 / 공격력 16,000 (3장 빠옹 한 방)
-data.units.garnet={hp:3825,atk:1974,interval:3.2,speed:5,range:5,cost:900,cooldown:30,knockbacks:4,strongVs:['black'],survive:.3,attackDuration:1,windup:.45};
+data.units.garnet={hp:3825,atk:1974,interval:3.2,speed:5,range:5,cost:900,cooldown:30,knockbacks:4,strongVs:['black'],survive:.3,surviveOnce:true,attackDuration:1,windup:.45};
 // 울슈레 프리즘: 원거리 범위 · 선딜 길고 맞은 적을 날려버린다 · 인식 범위 28, 타격 구간 10~40 (처음 설계 400 / 250~550 ÷ 20 = 20 / 12.5~27.5에서 확대)
 data.units.prism={hp:1000,atk:3600,interval:5.4,speed:5,range:25,zoneMin:10,zoneMax:30,cost:4000,flatCost:true,cooldown:25,knockbacks:3,area:true,push:7,attackDuration:1,windup:.6};
 // 울슈레 레인보우 (시즌 2, 두 번째 울슈레): 모든 속성 적에게 초데미지(×3) · 범위 · 인식 거리 50 / 타격 구간 0~52.5 (원작 1000 / 0~1050 ÷ 20) · 사각지대 없음 · 서포터 능력 없음
@@ -996,7 +996,7 @@ data.units.cooper={hp:410,atk:157,interval:2.5,speed:4.5,range:9.5,cost:200,cool
 data.units.navy={hp:490,atk:604,interval:2.27,speed:4.5,range:8.5,cost:440,cooldown:15,knockbacks:2,area:true,massiveVs:['alien'],attackDuration:0.8,windup:0.35};
 data.units.dandelion={hp:430,atk:274,interval:2.7,speed:4.5,range:14.5,cost:200,cooldown:6,knockbacks:3,slowChance:.3,slowDuration:2,statusVs:['black'],attackDuration:0.8,windup:0.35};
 data.units.babyblue={hp:210,atk:81,interval:1.5,speed:4.0,range:13.5,cost:295,cooldown:11,knockbacks:3,blowChance:.3,blowDistance:14,attackDuration:0.8,windup:0.35};
-data.units.mintcyan={hp:240,atk:142,interval:1.63,speed:5.0,range:7.5,cost:110,cooldown:4,knockbacks:3,survive:.5,attackDuration:0.8,windup:0.35};
+data.units.mintcyan={hp:240,atk:142,interval:1.63,speed:5.0,range:7.5,cost:110,cooldown:4,knockbacks:3,survive:.5,surviveOnce:true,attackDuration:0.8,windup:0.35};
 data.units.peach={hp:460,atk:102,interval:0.33,speed:4.0,range:6.0,cost:135,cooldown:8,knockbacks:1,resistVs:['angel'],attackDuration:0.3,windup:0.12};
 data.units.lightcream={hp:410,atk:157,interval:1.03,speed:6.0,range:7.5,cost:250,cooldown:12,knockbacks:3,critChance:.05,critMult:2,attackDuration:0.8,windup:0.35};
 data.units.midnight={hp:129,atk:285,interval:2.7,speed:4.0,range:17.0,cost:300,cooldown:12,knockbacks:3,freezeChance:.2,freezeDuration:2,statusVs:['alien'],attackDuration:0.8,windup:0.35};
@@ -1202,7 +1202,7 @@ function traitMult(own,other){// [dealt, taken] multipliers for `own` (stats hol
 function statusLands(from,v){const list=from?.stats?.statusVs;return !list||traitsOf(data.units[v.type]).some(t=>list.includes(t))}
 const SURVIVE_FX_TIME=1.6;// the 살아남는다 badge stays longer than the instant crit/pull ones
 const STATUS_FX_TIME=.6;// crit/pull are instant, so their badge lingers briefly
-const SLOW_SPEED=.5;// Battle Cats: a slowed enemy's speed drops to 0.5
+const SLOW_SPEED=.5*.5367;// 원작: 느려지면 속도 0.5. 원작 속도 1은 이 게임에서 .5367이다
 function baseDamage(n){return Math.round(n)}// castle HP stays an integer: x.5 and above rounds up (.999 -> +1), below rounds down (.001 -> +0)
 // Critical hit burst: flash + starburst + ring + sparks + "CRITICAL!" pop, drawn on the field at the
 // target (so it survives the target dying), plus a short field shake.
@@ -1233,12 +1233,13 @@ function damage(v,amount,from){
  if(from?.stats?.bossDamage&&isBoss)amount*=from.stats.bossDamage;
  if(hasTrait(data.units[v.type],'metal')&&!crit)amount=1+(from?.stats?.metalKiller?Math.ceil(v.hp*from.stats.metalKiller):0);
  // A full-HP metal finisher also works when this hit is critical.
+ if(crit&&from.stats.metalKiller&&hasTrait(data.units[v.type],'metal'))amount+=Math.ceil(v.hp*from.stats.metalKiller);// 메탈 킬러는 크리티컬 피해에 더해진다(원작)
  if(from?.stats?.metalKiller===1&&hasTrait(data.units[v.type],'metal'))amount=Math.max(amount,v.hp);
  if(v.stats?.barrier&&!v.barrierBroken){const broke=amount>v.stats.barrier;if(broke){v.barrierBroken=true;v.el.classList.remove('barrier-on')}if(typeof barrierFx101==='function')barrierFx101(v,broke?'crack':'hit');v.flashTime=.1;v.el.classList.add('damage-flash');return}// 베리어: a hit at or below the barrier value does nothing; the first bigger hit breaks it (and deals no damage itself)// metal: every non-critical hit deals exactly 1
  if(v.shieldHp!==0&&v.stats?.shield&&typeof absorbShield100==='function'&&absorbShield100(v,amount))return;// 악마 실드(enemies-100.js): 실드가 남아 있으면 피해와 부가 효과를 모두 대신 받는다
  // Poison adds max-HP damage after ordinary attack modifiers; immunity blocks only this extra portion.
  if(v.ally&&from&&!from.ally&&from.stats?.poisonPct&&!v.stats?.immune?.poison&&Math.random()<(from.stats.poisonChance??1))amount+=v.max*from.stats.poisonPct;
- if(v.stats?.survive&&(!v.stats.surviveOnce||!v.survived)&&amount>=v.hp&&Math.random()<v.stats.survive){if(v.stats.surviveOnce)v.survived=true;amount=v.hp-1;v.surviveFxUntil=game.elapsed+SURVIVE_FX_TIME}// 살아남는다: a lethal blow (i.e. once every hitback is used up) leaves 1 HP instead
+ let saved=false;if(v.stats?.survive&&(!v.stats.surviveOnce||!v.survived)&&amount>=v.hp&&Math.random()<v.stats.survive){if(v.stats.surviveOnce)v.survived=true;amount=v.hp-1;saved=true;v.surviveFxUntil=game.elapsed+SURVIVE_FX_TIME}// 살아남는다: a lethal blow (i.e. once every hitback is used up) leaves 1 HP instead
  v.hp=Math.max(0,v.hp-amount);v.flashTime=.1;v.el.classList.add('damage-flash');
  v.el.querySelector('i').style.setProperty('width',Math.max(0,v.hp/v.max)*100+'%');
  if(v.hp===0){
@@ -1257,15 +1258,14 @@ function damage(v,amount,from){
  if(from?.stats?.pull&&!isBoss){const dir=Math.sign(from.x-v.x)||(from.ally?-1:1);v.x=Math.max(0,Math.min(100,v.x+dir*(from.stats.pullDistance||3)));v.el.style.left=`calc(${v.x}% - 21px)`;v.pullFxUntil=game.elapsed+STATUS_FX_TIME}
  if(lands&&from?.stats?.intervalUpChance&&Math.random()<from.stats.intervalUpChance){v.intervalUntil=game.elapsed+from.stats.intervalUpDuration;v.intervalMult=from.stats.intervalUpMult||1.5}// 공격 주기 증가
  const kbImmune=v.stats?.knockbackImmune||data.units[v.type].knockbackImmune;// 날려버린다 무효
- if(from?.stats?.push&&!kbImmune)startHitback(v,from.stats.push*fruitPushMultiplier(from,v),'push');// 날려버린다: always shoves the target back (bosses too) unless knockback-immune
+ // 원작: 피해로 밀려나는 넉백이 '날려버린다'보다 먼저다. 살아남은 타격은 언제나 넉백된다.
+ const total=v.stats?.knockbacks??data.units[v.type].knockbacks;
+ // Consume every crossed threshold, but play only one hitback for a single blow.
+ const crossed=Math.min(total-1,Math.floor((v.max-v.hp)*total/v.max+1e-9));
+ if(crossed>v.kb||saved){v.kb=Math.max(v.kb,crossed);startHitback(v);if(v.stats?.rage&&crossed>=total-1&&!v.rageOn){v.rageOn=true;v.el.classList.add('raging')}}
+ else if(from?.stats?.push&&!kbImmune)startHitback(v,from.stats.push*fruitPushMultiplier(from,v),'push');// 날려버린다: always shoves the target back (bosses too) unless knockback-immune
  else if(from?.stats?.forceKnockback&&!isBoss&&!kbImmune){startHitback(v,HITBACK_DISTANCE,'push')}
  else if(!kbImmune&&from?.stats?.blowChance&&(!from.stats.blowVs||from.stats.blowVs.some(t=>hasTrait(data.units[v.type],t)))&&!from.stats.blowNot?.some(t=>hasTrait(data.units[v.type],t))&&Math.random()<from.stats.blowChance){startHitback(v,(from.stats.blowDistance||14)*fruitPushMultiplier(from,v),'push')}// blowVs restricts only the push, including enemies with multiple traits.
- else{
-  const total=v.stats?.knockbacks??data.units[v.type].knockbacks;
-  // Consume every crossed threshold, but play only one hitback for a single blow.
-  const crossed=Math.min(total-1,Math.floor((v.max-v.hp)*total/v.max+1e-9));
-  if(crossed>v.kb){v.kb=crossed;startHitback(v);if(v.stats?.rage&&crossed>=total-1&&!v.rageOn){v.rageOn=true;v.el.classList.add('raging')}}
- }
 }
 function launchBoomerang(u){
  const el=document.createElement('span');el.className='boomerang';unitsEl.append(el);
@@ -1450,7 +1450,7 @@ function update(dt){
   else v.el.style.opacity=v.kbTime/HITBACK_DURATION;
   if(v.reviveAt!==undefined){
    if(game.elapsed>=v.reviveAt){
-    delete v.reviveAt;v.el.classList.remove('zombie-corpse');v.puddleEl?.remove();v.puddleEl=null;v.hp=Math.max(1,Math.round(v.max*(v.stats?.reviveHp??.5)));v.kb=0;v.kbTime=0;v.hurtTime=0;v.attackTime=0;v.attackCd=v.stats.interval;delete v.pendingAttack;
+    delete v.reviveAt;v.el.classList.remove('zombie-corpse');v.puddleEl?.remove();v.puddleEl=null;v.hp=v.corpseHp??Math.max(1,Math.round(v.max*(v.stats?.reviveHp??.5)));delete v.corpseHp;v.kb=0;v.kbTime=0;v.hurtTime=0;v.attackTime=0;v.attackCd=v.stats.interval;delete v.pendingAttack;
     v.el.classList.remove('defeated','knocked-back');v.el.style.opacity='1';v.el.querySelector('i').style.setProperty('width',v.hp/v.max*100+'%');game.defeated.splice(game.defeated.indexOf(v),1);game.units.push(v);
     // 웅덩이에서 원작 '출현(Surface)' 모션으로 올라온다. 올라오는 동안은 땅속처럼 제자리·무적 (그림 없는 좀비는 히트백 시간만큼)
     const sd=NEW_ATLASES[v.type]?.surface?.length?SURFACE_DURATION:HITBACK_DURATION;

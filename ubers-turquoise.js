@@ -48,7 +48,7 @@ damage=function(v,amount,from){
  const dd=v&&v.ally&&v.hp>0?v.stats?.dodge:null;
  if(dd){
   if(v.dodgeUntil>game.elapsed)return;
-  if(from&&!from.ally&&Math.random()<dd.chance){v.dodgeUntil=game.elapsed+dd.duration;return}
+  if(from&&!from.ally&&Math.random()<dd.chance){v.dodgeUntil=game.elapsed+dd.duration*(dd.vs?1+.2*fruitTreasurePower(data.units[from.type],dd.vs):1);return}// 속성이 정해진 회피는 보물로 최대 20% 길어진다
  }
  return _tqDamage.apply(this,arguments);
 };

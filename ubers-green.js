@@ -61,7 +61,7 @@ canTrueForm=function(t){return !GREEN_UBERS[t]&&_guCanTrue(t)};
 hasTrueForm=function(t){return !GREEN_UBERS[t]&&_guHasTrue(t)};
 const _guTraining=renderTraining;
 renderTraining=function(){_guTraining();for(const card of $('#trainingGrid').children)if(GREEN_UBERS[card.dataset.type])card.querySelector('.true-btn')?.remove()};
-// 새 능력 ① 영혼 공격(애시드): 쓰러져 되살아나길 기다리는 좀비도 사거리 안이면 찾아내 되살아나지 못하게 한다(처치 돈은 그때 받는다).
+// 새 능력 ① 영혼 공격(애시드): 쓰러져 되살아나길 기다리는 좀비의 시체도 사거리 안이면 찾아내 때린다. 시체 체력을 다 깎으면 되살아나지 못한다(처치 돈은 그때 받는다).
 // 새 능력 ② 폭파 공격(라임): 공격이 맞은 자리를 중심으로 원작처럼 좌우로 세 번 퍼진다. 퍼지는 규칙과 그림은 wave-blast-101.js.
 const _guResolve=resolveAttack;
 resolveAttack=function(u,t,share){
@@ -71,6 +71,11 @@ resolveAttack=function(u,t,share){
    if(v.reviveAt===undefined||v.ally)continue;
    const dx=v.x-u.x;
    if(-dx>=-1&&Math.abs(dx)<=d.range){
+    // 원작: 시체는 부활할 때의 체력을 가진다. 그만큼 깎아야 사라지고, 못 없애면 깎인 체력으로 부활한다.
+    v.corpseHp??=Math.max(1,Math.round(v.max*(v.stats?.reviveHp??.5)));
+    v.corpseHp-=d.atk*traitMult(d,data.units[v.type])[0]*(u.atkDownUntil>game.elapsed?u.atkDownMult:1)*(d.critChance&&Math.random()<d.critChance?d.critMult||2:1);
+    v.el?.classList.add('damage-flash');if(typeof setTimeout==='function')setTimeout(()=>v.el?.classList.remove('damage-flash'),100);
+    if(v.corpseHp>0)continue;
     delete v.reviveAt;
     // Soulstrike bypasses the normal lethal-hit path; release the cyclone castle too.
     if(typeof CYCLONE_EVENTS!=='undefined'&&CYCLONE_EVENTS.some(e=>e.index===selectedStage&&e.boss===v.type))game.cyBossDown=true;
@@ -104,7 +109,7 @@ target=function(u){
 const _guBadges=codexTraitBadges;
 codexTraitBadges=function(d){
  const b=_guBadges(d);
- if(d.soulstrike)b.push('영혼 공격 (되살아나려는 좀비도 처치)');
+ if(d.soulstrike)b.push('영혼 공격 (되살아나려는 좀비도 공격)');
  if(d.explosion)b.push('폭파 공격 (맞은 자리에서 세 번 퍼짐)');
  if(d.metalKiller)b.push(`메탈 킬러 (메탈 적 현재 체력의 ${Math.round(d.metalKiller*100)}%)`);
  if(d.surge?.mini){const k=b.indexOf('열파');if(k>=0)b[k]='소열파';else b.push('소열파')}

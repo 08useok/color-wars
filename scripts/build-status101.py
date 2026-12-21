@@ -11,6 +11,8 @@ c=new();k=p('clock').resize((55,63),1);c.alpha_composite(k,(4,0))
 for h,a in(('hand1',-55),('hand2',0)):
     t=Image.new('RGBA',(64,64));m=p(h);t.alpha_composite(m,(32-m.width//2,38-m.height));c.alpha_composite(t.rotate(a,center=(32,37),resample=3))
 save(c,'freeze')
+c=new();m=s.crop((130,64,192,109));c.alpha_composite(m,(1,9));save(c,'survive')# 살아남는다=근육맨
+c=new();m=p('sword');m=m.resize((round(m.width*60/58),60),1);c.alpha_composite(m,(6,2));c.alpha_composite(s.crop((35,54,79,112)).resize((33,44),1),(31,2));save(c,'strengthen')# 공격력 업=칼+주황 화살표
 for n,a in(('slow','run'),('weaken','sword')):
     c=new();m=p(a);r=min(44/m.width,60/m.height);m=m.resize((round(m.width*r),round(m.height*r)),1);c.alpha_composite(m,(0 if a=='run' else 6,2))
     d=p('down').resize((33,44),1);c.alpha_composite(d,(31,20));save(c,n)

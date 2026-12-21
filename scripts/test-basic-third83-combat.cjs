@@ -12,7 +12,7 @@ h.setRand(()=>0);
 {const {g,u,foes:[red]}=arena('pink',[['pigge',68]]);h.fire(u,red);assert(red.freezeUntil>g.elapsed&&red.slowUntil>g.elapsed);}
 {const {g,u,foes:[floating,red]}=arena('cyan',[['owlbrow',68],['pigge',67]]);h.fire(u,floating);assert(floating.freezeUntil>g.elapsed);assert(!(red.freezeUntil>g.elapsed));}
 {const {g,u,foes:[boss]}=arena('yellow',[['clionel',68]]);boss.stats.slowChance=1;boss.stats.slowDuration=4;g.inWave=true;const hp=u.hp;e.damage(u,100,boss);assert.equal(u.hp,hp);g.inWave=false;e.damage(u,100,boss);assert(u.hp<hp&&!(u.slowUntil>g.elapsed));}
-{const {g,u,foes:[red]}=arena('blue',[['pigge',68]]);red.stats.atkDownChance=1;red.stats.atkDownPct=.5;red.stats.atkDownDuration=5;e.damage(u,1,red);assert(!(u.atkDownUntil>g.elapsed));u.hp=20;e.damage(u,100,red);assert.equal(u.hp,1);e.damage(u,100,red);assert(!g.units.includes(u),'survive is one-use');}
+{const {g,u,foes:[red]}=arena('blue',[['pigge',68]]);red.stats.atkDownChance=1;red.stats.atkDownPct=.5;red.stats.atkDownDuration=5;e.damage(u,1,red);assert(!(u.atkDownUntil>g.elapsed));u.hp=20;e.damage(u,100,red);assert.equal(u.hp,1);assert(u.kbTime>0,'survive always knocks back');u.kbTime=0;e.damage(u,100,red);assert(!g.units.includes(u),'survive is one-use');}
 {const {u,foes:[red]}=arena('green',[['pigge',68]]);e.damage(red,1,u);assert(red.kbTime>0&&red.kbKind==='push');}
 h.setRand(()=>.999);
 {const {u,foes}=arena('green',[['pigge',68],['darkdog',67]]);h.launchBoomerang(u);for(let f=0;f<38;f++)e.update(1/30);assert(foes.every(v=>v.hp<1e9),'both enemies hit by boomerang');}

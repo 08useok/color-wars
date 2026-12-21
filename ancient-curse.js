@@ -59,6 +59,9 @@
  let targetSealed=false;
  const sealTarget=()=>{targetSealed=true;const before=target;target=function(u){const d=u.stats;return u.ally&&cursed(u)&&(d?.onlyTargets||d?.onlyTraitless)?undefined:before.apply(this,arguments)}};
  // 화면 표시: 저주 중에는 원작 도깨비불(아군 초록, 적 노랑). 그림은 style.css의 .st-curse
+ const addBadge=(u,name)=>{const badges=u.el.querySelector?.('.status-badges');if(badges&&!badges.querySelector?.('.st-'+name)){const i=document.createElement('span');i.className=name+'-icon st-'+name;badges.append(i)}};
+ // 공격력 업(strengthen)이나 분노(rage)가 켜져 있는가
+ const strengthOn=u=>u.hp>0&&!!(u.rageOn&&u.stats?.rage||u.stats?.strengthen&&u.hp<=u.max*u.stats.strengthen.at);
  const updateBefore=update;
  update=function(dt){
   if(!targetSealed)sealTarget();
@@ -66,11 +69,13 @@
   for(const u of game?.units||[]){
    if(!u.el)continue;
    // 상태 아이콘이 얼굴을 가리지 않게, 처음 상태에 걸릴 때 체력바 바로 위로 한 번 옮긴다.
-   if(!u.badgeFit&&(u.cursedUntil>game.elapsed||u.freezeUntil>game.elapsed||u.slowUntil>game.elapsed||u.atkDownUntil>game.elapsed)){u.badgeFit=true;const bar=u.el.querySelector?.('.bar'),box=u.el.querySelector?.('.status-badges');if(box&&Number.isFinite(bar?.offsetTop)){box.style.top=bar.offsetTop-23+'px';box.style.left=bar.offsetLeft+bar.offsetWidth/2+'px'}}
+   if(!u.badgeFit&&(u.cursedUntil>game.elapsed||u.freezeUntil>game.elapsed||u.slowUntil>game.elapsed||u.atkDownUntil>game.elapsed||u.surviveFxUntil>game.elapsed||strengthOn(u))){u.badgeFit=true;const bar=u.el.querySelector?.('.bar'),box=u.el.querySelector?.('.status-badges');if(box&&Number.isFinite(bar?.offsetTop)){box.style.top=bar.offsetTop-23+'px';box.style.left=bar.offsetLeft+bar.offsetWidth/2+'px'}}
+   const up=strengthOn(u);
+   if(up!==!!u.strengthShown){u.strengthShown=up;u.el.classList.toggle('strengthened',up);if(up)addBadge(u,'strengthen')}
    const on=u.cursedUntil>game.elapsed;
    if(on!==!!u.cursedOn){
     u.cursedOn=on;u.el.classList.toggle('cursed',on);
-    if(on){const badges=u.el.querySelector?.('.status-badges');if(badges&&!badges.querySelector?.('.st-curse')){const i=document.createElement('span');i.className='curse-icon st-curse';badges.append(i)}}
+    if(on)addBadge(u,'curse');
    }
   }
   return r;
