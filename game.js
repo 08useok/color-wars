@@ -1234,7 +1234,7 @@ function damage(v,amount,from){
  if(hasTrait(data.units[v.type],'metal')&&!crit)amount=1+(from?.stats?.metalKiller?Math.ceil(v.hp*from.stats.metalKiller):0);
  // A full-HP metal finisher also works when this hit is critical.
  if(from?.stats?.metalKiller===1&&hasTrait(data.units[v.type],'metal'))amount=Math.max(amount,v.hp);
- if(v.stats?.barrier&&!v.barrierBroken){if(amount>v.stats.barrier){v.barrierBroken=true;v.el.classList.remove('barrier-on')}v.flashTime=.1;v.el.classList.add('damage-flash');return}// 베리어: a hit at or below the barrier value does nothing; the first bigger hit breaks it (and deals no damage itself)// metal: every non-critical hit deals exactly 1
+ if(v.stats?.barrier&&!v.barrierBroken){const broke=amount>v.stats.barrier;if(broke){v.barrierBroken=true;v.el.classList.remove('barrier-on')}if(typeof barrierFx101==='function')barrierFx101(v,broke?'crack':'hit');v.flashTime=.1;v.el.classList.add('damage-flash');return}// 베리어: a hit at or below the barrier value does nothing; the first bigger hit breaks it (and deals no damage itself)// metal: every non-critical hit deals exactly 1
  if(v.shieldHp!==0&&v.stats?.shield&&typeof absorbShield100==='function'&&absorbShield100(v,amount))return;// 악마 실드(enemies-100.js): 실드가 남아 있으면 피해와 부가 효과를 모두 대신 받는다
  // Poison adds max-HP damage after ordinary attack modifiers; immunity blocks only this extra portion.
  if(v.ally&&from&&!from.ally&&from.stats?.poisonPct&&!v.stats?.immune?.poison&&Math.random()<(from.stats.poisonChance??1))amount+=v.max*from.stats.poisonPct;

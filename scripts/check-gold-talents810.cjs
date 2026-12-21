@@ -12,7 +12,7 @@ for(const form of [1,2]){assert(h.choice('gold',form));assert.deepEqual(e.unitSt
 const game=e.getGame();game.elapsed=10;game.ended=false;game.defeated=[];h.rand(0);
 function unit(type,ally,stats,x=50){return{type,ally,stats:{...stats},x,hp:1e8,max:1e8,kb:0,kbTime:0,hurtTime:0,attackTime:.5,el:h.el()};}
 const enemy=unit('dog',false,{...e.units.dog,freezeChance:1,freezeDuration:10,slowChance:1,slowDuration:10,atkDownChance:1,atkDownPct:.5,atkDownDuration:10,blowChance:1,blowDistance:10,warpChance:1,warpDistance:17,warpDuration:3},49);
-let v=unit('gold',true,base);game.units=[v,enemy];game.warped=[];e.damage(v,1,enemy);assert(v.freezeUntil>10);assert(v.slowUntil>10);assert(v.atkDownUntil>10);assert(v.kbTime>0);assert(v.warpLeft>0,'positive control receives warp');
+let v=unit('gold',true,base);game.units=[v,enemy];game.warped=[];e.damage(v,1,enemy);assert(v.freezeUntil>10);assert(v.slowUntil>10);assert(v.atkDownUntil>10);assert(v.kbTime>0);assert(!v.warpLeft,'넉백이 먼저라 워프되지 않는다');v=unit('gold',true,base);game.units=[v,enemy];enemy.stats.blowChance=0;e.damage(v,1,enemy);enemy.stats.blowChance=1;assert(v.warpLeft>0,'positive control receives warp');
 v=unit('gold',true,s);game.units=[v,enemy];game.warped=[];e.damage(v,1,enemy);assert(v.hp<1e8,'ordinary damage is retained');assert(!v.freezeUntil||v.freezeUntil<=10);assert(!v.slowUntil||v.slowUntil<=10);assert(!v.atkDownUntil||v.atkDownUntil<=10);assert.equal(v.atkDownMult,1);assert.equal(v.kbTime,0);assert.equal(v.x,50);assert(!v.warpLeft);assert.equal(game.warped.length,0);
 // Health-threshold hitback remains despite hostile-push immunity.
 const direct=unit('dog',false,{...e.units.dog},49);v=unit('gold',true,s);game.units=[v,direct];e.damage(v,4e7,direct);assert(v.kbTime>0);assert(v.kb>0);

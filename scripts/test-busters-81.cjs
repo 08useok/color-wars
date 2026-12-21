@@ -30,7 +30,7 @@ function arena(id,foes){e.reset();const g=e.getGame();g.running=true;g.paused=fa
 h.setRand(()=>0);
 // 애프리: 고대종·좀비 두 마리를 한 번에 정지+저주, 빨간 적은 영향 없음, 연속 적중하면 저주가 끊기지 않음
 {const {g,u,foes:[anc,zom,red]}=arena('apricot',[[F.ancient,66],[F.zombie,65],[F.red,64]]);h.fire(u,anc);
- for(const v of [anc,zom]){assert(v.hp<1e12,'초데미지');assert(v.freezeUntil>g.elapsed+3.4,'정지');assert(v.cursedUntil>g.elapsed+3.9&&v.cursedUntil<=g.elapsed+4+1e-9,'저주 4초 '+(v.cursedUntil-g.elapsed))}
+ for(const v of [anc,zom]){assert(v.hp<1e12,'초데미지');assert(v.freezeUntil>g.elapsed+3.4,'정지');assert(v.cursedUntil>g.elapsed+3.9&&v.cursedUntil<=g.elapsed+4*1.2+1e-9,'저주 4초(보물 최대 +20%) '+(v.cursedUntil-g.elapsed))}
  assert(red.hp<1e12&&1e12-red.hp<(1e12-anc.hp)/2,'빨간 적은 보통 피해만');assert(!red.cursedUntil||red.cursedUntil<=g.elapsed);assert(!(red.freezeUntil>g.elapsed));
  u.atkCd=0;for(let n=0;n<360;n++){e.update(1/30);if(g.elapsed>.8)for(const v of [anc,zom])assert(v.freezeUntil>g.elapsed&&v.cursedUntil>g.elapsed,'연속 정지·저주 '+n)}}
 // 저주 무효: 같은 적의 저주가 레드는 걸리고 애프리는 안 걸린다

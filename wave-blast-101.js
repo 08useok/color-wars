@@ -42,11 +42,11 @@ const waveReach101=(level,ally)=>(WAVE101.first[ally?'ally':'enemy']+WAVE101.ste
     const far=q.first+WAVE101.step*q.k,near=far-WAVE101.width,end=q.k===q.n-1?Math.max(far*K,q.reach):far*K,a=q.x+q.dir*near*K,b=q.x+q.dir*end;
     q.lo=Math.min(a,b);q.hi=Math.max(a,b);drawWave(q,q.x+q.dir*(near+WAVE101.width/2)*K);
    }else if(q.k<0)return true;
-   // 파동 스토퍼: 판정에 닿은 가장 앞의 스토퍼에서 파동이 끝나고, 그 아군과 뒤쪽 아군은 맞지 않는다.
+   // 파동 스토퍼: 판정에 닿은 가장 앞의 스토퍼가 그 칸을 통째로 지운다. 그 칸 안에 있으면 스토퍼보다 앞에 선 아군도 맞지 않는다.
    let block=null;
    if(!q.ally)for(const b of game.units)if(b.ally&&b.hp>0&&b.kbTime<=0&&b.stats?.waveBlock&&b.x>=Math.max(q.x,q.lo)&&b.x<=q.hi&&(!block||b.x<block.x))block=b;
-   for(const v of [...game.units])if(open(v,q)&&!q.hit.has(v)&&v.x>=q.lo&&v.x<=q.hi&&!(block&&v.x>=block.x)){q.hit.add(v);strike(q.u,q.d,v,q.amount,'inWave');}
    if(block){waveBlockFx(block);return false;}
+   for(const v of [...game.units])if(open(v,q)&&!q.hit.has(v)&&v.x>=q.lo&&v.x<=q.hi){q.hit.add(v);strike(q.u,q.d,v,q.amount,'inWave');}
    if(next<=q.k)return true;
   }
   return false;

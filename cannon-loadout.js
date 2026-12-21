@@ -23,6 +23,8 @@ function equipCannon(id){
  game.cannonCharge=0;
  for(const v of [...game.units]){
   if(v.ally||v.hp<=0||v.emerging)continue;
+  // 베리어가 깨지기 전에는 정지·느리게도 들어가지 않는다(원작).
+  if((equippedCannon==='thunder'||equippedCannon==='slow')&&v.stats?.barrier&&!v.barrierBroken){if(typeof barrierFx101==='function')barrierFx101(v,'hit');continue}
   if(equippedCannon==='thunder'){
    if(v.stats?.immune?.freeze)continue;
    v.freezeUntil=Math.max(v.freezeUntil||0,game.elapsed+2);
@@ -31,7 +33,7 @@ function equipCannon(id){
    v.slowUntil=Math.max(v.slowUntil||0,game.elapsed+4);
   }else if(equippedCannon==='breaker'){
    if(!v.stats?.barrier||v.barrierBroken)continue;
-   v.barrierBroken=true;v.el.classList.remove('barrier-on');
+   v.barrierBroken=true;v.el.classList.remove('barrier-on');if(typeof barrierFx101==='function')barrierFx101(v,'pierce');
   }else if(equippedCannon==='holy'){
    if(!hasTrait(v.stats||data.units[v.type],'zombie'))continue;
    damage(v,cannonPower(),{type:'red',ally:true,x:data.bases.ally.frontX,hp:1,max:1,stats:{zombieKiller:true}});

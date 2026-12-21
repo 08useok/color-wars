@@ -66,7 +66,7 @@ target=function(u){
 const _yuDamage=damage;
 damage=function(v,amount,from){
  const p=from?.stats?.barrierBreak;
- if(p&&v.stats?.barrier&&!v.barrierBroken&&Math.random()<p){v.barrierBroken=true;v.el?.classList.remove('barrier-on')}
+ if(p&&v.stats?.barrier&&!v.barrierBroken&&Math.random()<p){v.barrierBroken=true;v.el?.classList.remove('barrier-on');if(typeof barrierFx101==='function')barrierFx101(v,'pierce')}
  return _yuDamage.apply(this,arguments);
 };
 // 도감·툴팁 배지

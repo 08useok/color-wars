@@ -37,8 +37,9 @@ function updateCannon(dt){
    if(game.ended)return;
    if(v.ally||v.hp<=0||v.emerging||w.hit.has(v)||v.x<w.x)continue;
    w.hit.add(v);
+   const guarded=v.stats?.barrier&&!v.barrierBroken||typeof shieldUp100==='function'&&shieldUp100(v);// 베리어·실드가 막은 대포는 밀지도 못한다(원작)
    damage(v,w.power);
-   if(v.hp>0&&!(v.kbTime>0)&&!(v.stats?.knockbackImmune||data.units[v.type].knockbackImmune))startHitback(v,CANNON.push,'push');
+   if(!guarded&&v.hp>0&&!(v.kbTime>0)&&!(v.stats?.knockbackImmune||data.units[v.type].knockbackImmune))startHitback(v,CANNON.push,'push');
   }
   if(w.x<=w.end){w.el.remove();game.cannonWaves.splice(game.cannonWaves.indexOf(w),1)}
  }
