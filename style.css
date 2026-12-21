@@ -403,3 +403,7 @@ body { overflow:auto; }
 /* 마계의 제단(aku-stages-100.js): 마계편 적 성 */
 .aku-field .base.enemy{background:url(assets/aku-altar.webp) center bottom/contain no-repeat;border-color:transparent;box-shadow:none}.aku-field .base.enemy::before,.aku-field .base.enemy::after{display:none}.aku-field .base.enemy b{visibility:hidden}
 .stage-card.aku-invasion{border-color:#ff5d7a;background:#4a1630;color:#ffd9e0;box-shadow:0 0 10px #ff5d7a88}
+.third100-fx{position:absolute;z-index:5;pointer-events:none}
+.third100-denim{bottom:calc(15% + 22px);height:56px;background:linear-gradient(to left,#e8fbffd9,#8fd8ff66);clip-path:polygon(100% 42%,100% 58%,0 100%,0 0);filter:drop-shadow(0 0 6px #7fd0ff)}
+.third100-mauve{bottom:calc(15% + 24px);height:46px;background:repeating-linear-gradient(90deg,#fff0 0 11px,#fff 11px 13px),linear-gradient(#fff0 20%,#fff 20% 24%,#fff0 24% 47%,#fff 47% 53%,#fff0 53% 76%,#fff 76% 80%,#fff0 80%);clip-path:polygon(100% 47%,100% 53%,14% 100%,0 72%,0 28%,14% 0);filter:drop-shadow(0 0 4px #c98bff)}
+.third100-navy{bottom:calc(15% - 6px);height:34px;border-radius:50%;background:radial-gradient(ellipse,#fffffff2 0 18%,#7fc4ffb3 42%,#2d6cff00 72%)}
