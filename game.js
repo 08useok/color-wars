@@ -1466,7 +1466,8 @@ game.spawnCd=Math.max(0,game.spawnCd-dt);game.orangeCd=Math.max(0,game.orangeCd-
   u.flashTime=Math.max(0,u.flashTime-dt);u.el.classList.toggle('damage-flash',u.flashTime>0);u.el.classList.toggle('frozen',u.freezeUntil>game.elapsed);u.el.classList.toggle('slowed',u.slowUntil>game.elapsed);u.el.classList.toggle('weakened',u.atkDownUntil>game.elapsed);u.el.classList.toggle('marked',u.markUntil>game.elapsed);u.el.classList.toggle('crit-hit',u.critFxUntil>game.elapsed);u.el.classList.toggle('pulled',u.pullFxUntil>game.elapsed);u.el.classList.toggle('surviving',u.surviveFxUntil>game.elapsed);u.el.classList.toggle('slow-cycle',u.intervalUntil>game.elapsed);
   if(u.bossKbTime>0){tickBossKnockback(u,dt);continue}
   if(u.kbTime>0){tickHitback(u,dt);continue}
-  if(u.freezeUntil>game.elapsed){animateUnit(u);continue}
+  // 정지: 움직임과 공격 동작만 멈추고 공격 대기 시간은 계속 흐른다(원작). 멈춘 동작이 끝나기 전에 다음 공격이 시작되지 않게 남은 동작 시간까지만 줄인다.
+  if(u.freezeUntil>game.elapsed){u.atkCd=Math.min(u.atkCd,Math.max(u.atkCd-dt,u.attackTime||0));animateUnit(u);continue}
   if(u.pendingAttack){u.pendingAttack.remaining-=dt;if(u.pendingAttack.remaining<=(u.ally?1e-9:0)){const p=u.pendingAttack,hits=(u.stats||data.units[u.type]).hits,h=hits?.[p.hit];u.pendingAttack=null;u.currentHit=h||null;fire(u,undefined,h?h.share:1);u.currentHit=null;if(game.ended)break;if(h&&hits[p.hit+1])u.pendingAttack={remaining:hits[p.hit+1].at-h.at+p.remaining,hit:p.hit+1}}}
   u.atkCd-=dt;if(u.ally&&Math.abs(u.atkCd)<1e-9)u.atkCd=0;u.animTime+=dt;u.attackTime=Math.max(0,u.attackTime-dt);u.hurtTime=Math.max(0,u.hurtTime-dt);
   let d=u.stats||data.units[u.type];

@@ -20,12 +20,12 @@ const waveReach101=(level,ally)=>(WAVE101.first[ally?'ally':'enemy']+WAVE101.ste
   return s;
  };
  const levelOf=(w,ally)=>w.level??Math.max(1,Math.round((w.reach/K-WAVE101.first[ally?'ally':'enemy'])/WAVE101.step)+1);
- // 추가 공격은 그것을 만든 타격의 능력을 그대로 가진다. 피해가 늦게 들어가므로 그동안만 그 타격의 능력치로 되돌린다.
+ // 추가 공격은 그것을 만든 타격의 능력을 그대로 가진다. 피해가 늦게 들어가므로 쏠 때의 능력치를 복사해 두고(타격별 능력은 그 순간에만 붙는다: strike-hits.js) 피해를 줄 때만 되돌려 쓴다.
  const strike=(u,d,v,amount,flag)=>{const own=u.stats,was=game[flag];u.stats=d;game[flag]=true;try{damage(v,amount,u);}finally{u.stats=own;game[flag]=was;}};
  const open=(v,u)=>v.hp>0&&v.kbTime<=0&&v.ally!==u.ally;
  launchWave=function(u,d){
   const w=d.wave,dir=u.ally?-1:1;
-  (game.waves101??=[]).push({u,d,ally:u.ally,x:u.x,dir,n:levelOf(w,u.ally),first:WAVE101.first[u.ally?'ally':'enemy'],reach:u.ally?0:w.reach||0,
+  (game.waves101??=[]).push({u,d:{...d},ally:u.ally,x:u.x,dir,n:levelOf(w,u.ally),first:WAVE101.first[u.ally?'ally':'enemy'],reach:u.ally?0:w.reach||0,
    gap:w.mini?WAVE101.miniGap:WAVE101.gap,mini:!!w.mini,amount:d.atk*(w.mult||1),t:0,k:-1,hit:new Set(),lo:0,hi:0});
  };
  const drawWave=(q,centre)=>{
@@ -51,7 +51,7 @@ const waveReach101=(level,ally)=>(WAVE101.first[ally?'ally':'enemy']+WAVE101.ste
   }
   return false;
  };
- globalThis.launchBlast101=function(u,d,centre){(game.blasts101??=[]).push({u,d,ally:u.ally,centre,t:0,k:0,live:[]});};
+ globalThis.launchBlast101=function(u,d,centre){(game.blasts101??=[]).push({u,d:{...d},ally:u.ally,centre,t:0,k:0,live:[]});};
  const drawBlast=(q,x,i)=>{
   const el=document.createElement('span');el.className='blast101';el.style.left=x+'%';el.style.transform='scale('+BLAST101.size[i]+')';unitsEl.append(el);return el;
  };

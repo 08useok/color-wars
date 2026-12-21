@@ -419,3 +419,9 @@ body { overflow:auto; }
 /* 원작 소파동·폭파 */
 .mini101-ally{background-image:url("assets/blast101/mini-wave-ally.webp?v=1")}.mini101-enemy{background-image:url("assets/blast101/mini-wave-enemy.webp?v=1")}
 .blast101{position:absolute;bottom:calc(15% - 4px);width:96px;height:97px;margin-left:-48px;z-index:5;pointer-events:none;transform-origin:50% 100%;background:url("assets/blast101/blast-ally.webp?v=1") no-repeat;image-rendering:pixelated}
+/* 원작 상태 아이콘 */
+.freeze-icon{background-image:url("assets/status101/freeze.webp?v=1")}.slow-icon{background-image:url("assets/status101/slow.webp?v=1")}.weaken-icon{background-image:url("assets/status101/weaken.webp?v=1")}
+.status-badges>.st-freeze,.status-badges>.st-slow,.status-badges>.st-weaken,.status-badges>.st-curse{width:20px;height:20px}
+.unit.frozen .st-slow{display:none}
+.unit.cursed .st-curse{display:inline-block}.st-curse{background:url("assets/status101/curse-enemy.webp?v=1") 0 0/200% 100% no-repeat;animation:curseFlame .4s steps(1) infinite}.ally-art .st-curse{background-image:url("assets/status101/curse-ally.webp?v=1")}
+@keyframes curseFlame{0%{background-position:0 0}50%{background-position:100% 0}}
