@@ -13,7 +13,7 @@
  const level=5,tick=.6;
  TRUE_FORM_BONUS[id]={
   wave:null,blowChance:1,blowDistance:8,
-  surge:{level,start:0,end:46,dur:level*tick,tick,mult:.5}
+  surge:{level,start:350*.034,end:350*.034,randomPoint:true,dur:level*tick,tick,mult:.5}
  };
  THIRD91[id]={name:TRUE_NAME[id],hp:TRUE_FORM_HP_MULT[id],atk:TRUE_FORM_ATK_MULT[id],bonus:TRUE_FORM_BONUS[id]};
  renderTraining();renderDeckButtons();

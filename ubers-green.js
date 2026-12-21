@@ -24,7 +24,7 @@ const GREEN_UBERS={
   textEvo:'폐기물의 농도가 짙어져 좀비가 거의 항상 약해진다.',evoText:'체력·공격력 +15% · 좀비 공격력 다운 100%'},
  spring:{name:'스프링',color:'#00ff7f',job:'묘목원 직원',base:'maple',tint:'hue-rotate(115deg) saturate(1.8) brightness(1.15)',
   hp:36000,atk:12000,interval:3.4,speed:5,range:16,cost:4500,cooldown:75,knockbacks:3,
-  extra:{attackClass:'범위',area:true,surge:{start:3,end:13,dur:1.8,tick:.45,mult:.4},slowChance:.5,slowDuration:3},
+  extra:{attackClass:'범위',area:true,surge:{start:250*.034,end:250*.034,dur:1.8,tick:.45,mult:.4,randomPoint:true,mini:true},slowChance:.5,slowDuration:3},
   role:'범위 · 소열파 · 움직임을 느리게 한다',
   text:'묘목원 직원. 휘두른 삽 끝에서 어린 덩굴이 솟아 짧은 열파를 일으키고, 휘감긴 적의 걸음을 붙잡는다.',
   textEvo:'덩굴이 더 길고 오래 뻗어 적을 붙든다.',evoText:'체력·공격력 +15% · 열파 지속 +1초 · 움직임을 느리게 한다 80%'}
@@ -112,7 +112,7 @@ codexTraitBadges=function(d){
  if(d.soulstrike)b.push('영혼 공격 (되살아나려는 좀비도 처치)');
  if(d.explosion)b.push('폭파 공격 (맞은 자리 주변 적에게 번짐)');
  if(d.metalKiller)b.push(`메탈 킬러 (메탈 적 현재 체력의 ${Math.round(d.metalKiller*100)}%)`);
- if(d.surge&&d.surge.end-d.surge.start<=12){const k=b.indexOf('열파');if(k>=0)b[k]='소열파';else b.push('소열파')}
+ if(d.surge?.mini){const k=b.indexOf('열파');if(k>=0)b[k]='소열파';else b.push('소열파')}
  return b;
 };
 renderNewButtons();renderDeckButtons();renderTraining();

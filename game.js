@@ -1012,7 +1012,7 @@ data.units.brick={hp:550,atk:472,interval:2.17,speed:5,range:6.25,cost:345,coold
 data.units.korn={hp:430,atk:367,interval:2.6,speed:5,range:22,cost:350,cooldown:12,knockbacks:3,killGold:.75,attackDuration:0.8,windup:0.35};
 data.units.teal={hp:586,atk:555,interval:3,speed:5,range:14,cost:550,cooldown:17,knockbacks:3,atkDownPct:.5,atkDownChance:.5,atkDownDuration:5,statusVs:['red','floating','black','angel','alien'],attackDuration:0.8,windup:0.35};
 data.units.violet={hp:430,atk:144,interval:2.8,speed:5,range:12,cost:325,cooldown:11,knockbacks:3,area:true,slowChance:.15,slowDuration:2,statusVs:['red','floating','black','angel','alien'],attackDuration:0.8,windup:0.35};
-data.units.orchid={hp:1070,atk:1000,interval:4.5,speed:5,range:24,cost:3000,cooldown:25,knockbacks:3,area:true,attackClass:'범위',flatCost:true,surge:{start:22,end:44,dur:2.4,tick:.6,mult:.5},attackDuration:0.8,windup:0.35};
+data.units.orchid={hp:1070,atk:1000,interval:4.5,speed:5,range:24,cost:3000,cooldown:25,knockbacks:3,area:true,attackClass:'범위',flatCost:true,surge:{start:22,end:44,dur:2.4,tick:.6,mult:.5,randomPoint:true},attackDuration:0.8,windup:0.35};
 // v4.7.0: player-supplied Iron, Grey and Carmine artwork.
 data.units.iron={hp:2600,atk:1700,interval:4.8,speed:5,range:12,cost:3600,cooldown:32,knockbacks:3,area:true,flatCost:true,strongVs:['zombie'],zombieKiller:true,attackDuration:1.6,windup:.65};
 data.units.grey={hp:1500,atk:1800,interval:5.2,speed:4,range:23,cost:3900,cooldown:35,knockbacks:3,area:true,flatCost:true,wave:{chance:1,reach:38,mult:1},attackDuration:1.8,windup:.8};

@@ -19,7 +19,7 @@ const TALENTS101={
   attack:[10,'공격력 +2%씩 (최대 +20%)']
  }
 };
-const SURGE_COUNTER101={reach:500*.034,mult:5};
+const SURGE_COUNTER101={at:250*.034,mult:5};
 Object.assign(TALENT81_SPEC,TALENTS101);
 {
  let saved;
@@ -58,7 +58,7 @@ Object.assign(TALENT81_SPEC,TALENTS101);
   const hit=sg.countered??=new Set();
   if(hit.has(v))continue;
   hit.add(v);
-  launchSurge(v,{...s,surge:{start:0,end:SURGE_COUNTER101.reach,dur:sg.dur,tick:sg.tick,mult:SURGE_COUNTER101.mult,counter:true}});
+  launchSurge(v,{...s,surge:{start:SURGE_COUNTER101.at,end:SURGE_COUNTER101.at,randomPoint:true,dur:sg.dur,tick:sg.tick,mult:SURGE_COUNTER101.mult,counter:true}});
  }
  return before.call(this,v,amount*(1-(s.surgeResist||0)),from);
 };}
@@ -71,7 +71,7 @@ Object.assign(TALENT81_SPEC,TALENTS101);
 if(typeof codexReviewAbilities==='function'){const before=codexReviewAbilities;codexReviewAbilities=function(s){
  const a=before.apply(this,arguments);
  if(s.surgeResist)a.push('적 열파에게 받는 피해가 '+Math.round(s.surgeResist*100)+'% 줄어듭니다.');
- if(s.surgeCounter)a.push('열파 카운터: 적 열파를 맞으면 앞쪽 500 범위에 공격력 5배 열파를 일으킵니다. 적 열파 하나에 한 번만 반격합니다.');
+ if(s.surgeCounter)a.push('열파 카운터: 적 열파를 맞으면 앞쪽 250 자리에 공격력 5배 열파를 일으킵니다. 적 열파 하나에 한 번만 반격합니다.');
  return a;
 };}
 renderTraining();

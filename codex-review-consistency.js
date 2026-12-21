@@ -70,7 +70,7 @@ function codexReviewAbilities(s){
  if(s.pull)a.push('적을 '+n(s.pullDistance||3)+'만큼 당깁니다. 보스는 당기지 못하며 보스에게 주는 피해는 30% 늘어납니다.');
  if(s.push||s.blowChance)a.push(s.push?'적을 기본 '+n(s.push)+'만큼 날려 보냅니다.':(s.blowVs?.map(t=>TRAIT_TARGET[t]||t).join('·')||'적')+'을 '+p(s.blowChance)+' 확률로 기본 '+n(s.blowDistance||14)+'만큼 날려 보냅니다.');
  if(s.wave)a.push('공격 시 '+p(s.wave.chance)+' 확률의 파동: 기본 공격력의 '+n(s.wave.mult||1)+'배, 파동 도달 거리 '+n(s.wave.reach)+'.');
- if(s.surge)a.push('열파 추가 공격: '+n(s.surge.dur)+'초 동안 '+n(s.surge.tick)+'초 간격으로 기본 공격력의 '+n(s.surge.mult)+'배 피해. 위치가 맞아야 적중합니다.');
+ if(s.surge)a.push('열파 추가 공격: '+n(s.surge.dur)+'초 동안 '+n(s.surge.tick)+'초 간격으로 기본 공격력의 '+n(s.surge.mult)+'배 피해. '+(s.surge.randomPoint?'앞쪽 '+n(Math.round(s.surge.start/.034))+(s.surge.end>s.surge.start?'~'+n(Math.round(s.surge.end/.034))+' 중 한 곳에 무작위로':' 자리에')+' 생기고 폭은 375입니다. ':'')+'위치가 맞아야 적중합니다.');
  if(s.killGold)a.push('직접 처치 보상금이 '+n(1+s.killGold)+'배가 됩니다.');
  if(s.pierce)a.push('한 타격에 '+(Number.isFinite(s.pierce)?s.pierce+'명':'범위 안 모든 적')+'까지 관통합니다.'+(s.pierceGrowth>1?' 뒤쪽 관통 피해가 증가하지만 아래 DPS는 첫 대상 기준입니다.':''));
  if(s.boomerang)a.push('부메랑이 나갈 때와 돌아올 때 각각 적중할 수 있습니다.');

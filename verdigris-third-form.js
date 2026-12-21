@@ -3,14 +3,14 @@ TRUE_NAME.verdigris='터빈 베르디그리';
 TRUE_FORM_HP_MULT.verdigris=1.5;
 TRUE_FORM_ATK_MULT.verdigris=1.5;
 TRUE_FORM_BONUS.verdigris={interval:1.7,attackDuration:1.2,windup:.35,strikes:true,
- surge:{start:8,end:30,dur:2,tick:.5,mult:1/6}};
+ surge:{start:8,end:30,dur:2,tick:.5,mult:1/6,randomPoint:true}};
 {const before=unitStats;unitStats=function(type,...args){
  const s=before(type,...args);if(type!=='verdigris'||!s.trueForm)return s;
  const shove=s.blowChance,dist=s.blowDistance;
  s.hits=[
   {at:.35,share:1/3,abilities:{range:7.2,blowChance:0,surge:null}},
   {at:.65,share:1/3,abilities:{range:12,blowChance:0,surge:null}},
-  {at:.95,share:1/3,abilities:{range:18,blowChance:shove,blowDistance:dist,surge:{start:8,end:30,dur:2,tick:.5,mult:1/6}}}
+  {at:.95,share:1/3,abilities:{range:18,blowChance:shove,blowDistance:dist,surge:{start:8,end:30,dur:2,tick:.5,mult:1/6,randomPoint:true}}}
  ];
  return s;
 };}

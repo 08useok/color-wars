@@ -411,7 +411,7 @@ body { overflow:auto; }
 .third100-turquoise{bottom:calc(15% + 18px);height:52px;background:radial-gradient(ellipse at 0 50%,#ffffffe6 0 12%,#6ff0e0a6 34%,#40e0d000 70%)}
 .third100-butter{bottom:calc(15% + 10px);height:44px;border-radius:60% 20% 20% 60%;background:radial-gradient(ellipse at 20% 50%,#fffbe0f2 0 14%,#ffe06ac4 40%,#ffd23c00 72%)}
 /* 원작 열파 */
-.surge101{position:absolute;bottom:15%;height:0;transform:translateX(-50%);z-index:5;pointer-events:none}
+.surge101{position:absolute;bottom:15%;height:0;z-index:5;pointer-events:none}.surge101 b{position:absolute;left:0;right:0;bottom:-9px;height:18px;border-radius:50%;background:radial-gradient(ellipse,#fffc 0,#ff4ff599 45%,#ff4ff500 72%)}.surge101-enemy b{background:radial-gradient(ellipse,#fffc 0,#12b0ff99 45%,#12b0ff00 72%)}
 .surge101 i{position:absolute;bottom:-6px;width:96px;height:200px;margin-left:-48px;background-repeat:no-repeat;image-rendering:pixelated}
 .surge101-ally i{background-image:url("assets/surge101/surge-ally.webp?v=1")}.surge101-enemy i{background-image:url("assets/surge101/surge-enemy.webp?v=1")}
 .surge101-pop{position:absolute;bottom:calc(15% + 6px);width:96px;margin-left:-48px;z-index:6;pointer-events:none;background-repeat:no-repeat}
