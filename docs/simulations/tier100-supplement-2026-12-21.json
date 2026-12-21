@@ -1,0 +1,4606 @@
+{
+ "date": "2026-12-21",
+ "version": "10.0.0 출시 전",
+ "conditions": {
+  "level": 30,
+  "treasures": "complete",
+  "income": "MAX",
+  "combos": "disabled",
+  "maps": [
+   "general",
+   "red",
+   "black",
+   "angel",
+   "alien",
+   "floating",
+   "metal",
+   "zombie",
+   "wave",
+   "traitless",
+   "ancient"
+  ],
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "policies": [
+   "auto",
+   "smart2"
+  ],
+  "limit": 300,
+  "battles": 4926,
+  "tierRule": "기존 395형태 고정, 점수가 가장 가까운 형태의 등급"
+ },
+ "akuArena": [
+  {
+   "type": "devilwan",
+   "mag": 400,
+   "at": {
+    "t": 5
+   },
+   "count": 12,
+   "delay": [
+    5,
+    5
+   ]
+  },
+  {
+   "type": "guiltypeng",
+   "mag": 400,
+   "at": {
+    "t": 15
+   },
+   "count": 5,
+   "delay": [
+    12,
+    12
+   ]
+  },
+  {
+   "type": "akkuma",
+   "mag": 300,
+   "at": {
+    "t": 40
+   },
+   "count": 1,
+   "delay": [
+    40,
+    40
+   ]
+  }
+ ],
+ "controlCheck": {
+  "same": 792,
+  "diff": []
+ },
+ "rows": [
+  {
+   "key": "darklilac:3:talents",
+   "id": "darklilac",
+   "form": 3,
+   "talents": true,
+   "name": "다크 라일락 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 62786,
+    "atk": 21484,
+    "range": 380,
+    "displayCost": 340,
+    "cooldown": 18.9,
+    "interval": 1
+   },
+   "per": {
+    "general": 0.9772151898734177,
+    "red": 0.9518987341772152,
+    "black": 0.9189873417721519,
+    "angel": 0.959493670886076,
+    "alien": 0.9139240506329114,
+    "floating": 0.6734177215189874,
+    "metal": 0.9987341772151899,
+    "zombie": 0.9569620253164557,
+    "wave": 0.9696202531645569,
+    "traitless": 0.9924050632911392,
+    "ancient": 0.959493670886076
+   },
+   "score": 0.9338319907940161,
+   "wins": 33,
+   "conditions": 33,
+   "meanWinSeconds": 93.54333333333336,
+   "tier": "OP",
+   "nearest": "아이보리 3진",
+   "rankAmongOld": 2,
+   "akuRank": 13
+  },
+  {
+   "key": "salmon:3:talents",
+   "id": "salmon",
+   "form": 3,
+   "talents": true,
+   "name": "살몬 3진 (풀본능)",
+   "grade": "basic",
+   "stats": {
+    "hp": 127745,
+    "atk": 37674,
+    "range": 600,
+    "displayCost": 1240,
+    "cooldown": 20.8,
+    "interval": 3.4
+   },
+   "per": {
+    "general": 0.7924050632911392,
+    "red": 0.769620253164557,
+    "black": 0.7417721518987341,
+    "angel": 0.9632911392405064,
+    "alien": 0.6734177215189874,
+    "floating": 0.769620253164557,
+    "metal": 0.43291139240506327,
+    "zombie": 0.8835443037974684,
+    "wave": 0.9569620253164557,
+    "traitless": 0.8683544303797468,
+    "ancient": 0.8658227848101265
+   },
+   "score": 0.7925201380897583,
+   "wins": 30,
+   "conditions": 33,
+   "meanWinSeconds": 113.11233333333331,
+   "tier": "A++",
+   "nearest": "민들레 3진",
+   "rankAmongOld": 38,
+   "akuRank": 43
+  },
+  {
+   "key": "black:3:talents",
+   "id": "black",
+   "form": 3,
+   "talents": true,
+   "name": "블랙 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 275244,
+    "atk": 22435,
+    "range": 280,
+    "displayCost": 590,
+    "cooldown": 21,
+    "interval": 1.8
+   },
+   "per": {
+    "general": 0.3012658227848101,
+    "red": 0.9164556962025316,
+    "black": 0.979746835443038,
+    "angel": 0.310126582278481,
+    "alien": 0.8379746835443038,
+    "floating": 0.7367088607594937,
+    "metal": 0.43291139240506327,
+    "zombie": 0.8987341772151899,
+    "wave": 0.9088607594936708,
+    "traitless": 0.9215189873417722,
+    "ancient": 0.979746835443038
+   },
+   "score": 0.7476409666283085,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 106.94592592592589,
+   "tier": "A--",
+   "nearest": "시안 3진",
+   "rankAmongOld": 51,
+   "akuRank": 150
+  },
+  {
+   "key": "peach:3:talents",
+   "id": "peach",
+   "form": 3,
+   "talents": true,
+   "name": "피치 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 123168,
+    "atk": 5540,
+    "range": 190,
+    "displayCost": 230,
+    "cooldown": 5.2,
+    "interval": 0.33
+   },
+   "per": {
+    "general": 0.7924050632911392,
+    "red": 0.8215189873417722,
+    "black": 0.579746835443038,
+    "angel": 0.7113924050632912,
+    "alien": 0.3392405063291139,
+    "floating": 0.41265822784810124,
+    "metal": 0.43291139240506327,
+    "zombie": 0.6329113924050633,
+    "wave": 0.8607594936708861,
+    "traitless": 0.9873417721518988,
+    "ancient": 0.9860759493670886
+   },
+   "score": 0.6869965477560415,
+   "wins": 30,
+   "conditions": 33,
+   "meanWinSeconds": 154.78200000000007,
+   "tier": "C-",
+   "nearest": "라피스 3진",
+   "rankAmongOld": 81,
+   "akuRank": 2
+  },
+  {
+   "key": "cherry:3",
+   "id": "cherry",
+   "form": 3,
+   "name": "체리 3진",
+   "grade": "sr",
+   "stats": {
+    "hp": 126675,
+    "atk": 22660,
+    "range": 230,
+    "displayCost": 910,
+    "cooldown": 25,
+    "interval": 2
+   },
+   "per": {
+    "general": 0.9240506329113924,
+    "red": 0.8329113924050633,
+    "black": 0.7417721518987341,
+    "angel": 0.310126582278481,
+    "alien": 0.36455696202531646,
+    "floating": 0.5443037974683544,
+    "metal": 0.9721518987341772,
+    "zombie": 0.6658227848101266,
+    "wave": 0.40253164556962023,
+    "traitless": 0.7215189873417721,
+    "ancient": 0.8810126582278481
+   },
+   "score": 0.6691599539700807,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 133.85481481481483,
+   "tier": "D+",
+   "nearest": "바닐라 1진",
+   "rankAmongOld": 93,
+   "akuRank": 264
+  },
+  {
+   "key": "navy:3",
+   "id": "navy",
+   "form": 3,
+   "name": "네이비 3진",
+   "grade": "rare",
+   "stats": {
+    "hp": 71162,
+    "atk": 29702,
+    "range": 270,
+    "displayCost": 740,
+    "cooldown": 27,
+    "interval": 2.27
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.8556962025316456,
+    "black": 0.850632911392405,
+    "angel": 0.310126582278481,
+    "alien": 0.9645569620253165,
+    "floating": 0.5468354430379747,
+    "metal": 0.43291139240506327,
+    "zombie": 0.6987341772151898,
+    "wave": 0.40253164556962023,
+    "traitless": 0.6835443037974683,
+    "ancient": 0.9291139240506329
+   },
+   "score": 0.6678941311852704,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 120.50833333333337,
+   "tier": "D+",
+   "nearest": "피스타 1진",
+   "rankAmongOld": 93,
+   "akuRank": 214
+  },
+  {
+   "key": "ruby:3:talents",
+   "id": "ruby",
+   "form": 3,
+   "talents": true,
+   "name": "루비 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 139104,
+    "atk": 16605,
+    "range": 300,
+    "displayCost": 720,
+    "cooldown": 21,
+    "interval": 3
+   },
+   "per": {
+    "general": 0.1810126582278481,
+    "red": 0.9645569620253165,
+    "black": 0.6582278481012658,
+    "angel": 0.310126582278481,
+    "alien": 0.6253164556962025,
+    "floating": 0.49873417721518987,
+    "metal": 0.43291139240506327,
+    "zombie": 0.7088607594936709,
+    "wave": 0.9696202531645569,
+    "traitless": 0.7063291139240506,
+    "ancient": 0.959493670886076
+   },
+   "score": 0.6377445339470657,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 125.7837037037037,
+   "tier": "D--",
+   "nearest": "옵시디언 2진",
+   "rankAmongOld": 104,
+   "akuRank": 211
+  },
+  {
+   "key": "khaki:3",
+   "id": "khaki",
+   "form": 3,
+   "name": "카키 3진",
+   "grade": "sr",
+   "stats": {
+    "hp": 70116,
+    "atk": 30030,
+    "range": 520,
+    "displayCost": 910,
+    "cooldown": 29,
+    "interval": 2.55
+   },
+   "per": {
+    "general": 0.1810126582278481,
+    "red": 0.6050632911392405,
+    "black": 0.7367088607594937,
+    "angel": 0.8607594936708861,
+    "alien": 0.5848101265822785,
+    "floating": 0.8911392405063291,
+    "metal": 0.43291139240506327,
+    "zombie": 0.6556962025316456,
+    "wave": 0.40253164556962023,
+    "traitless": 0.32151898734177214,
+    "ancient": 0.9696202531645569
+   },
+   "score": 0.6037974683544304,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 135.11925925925928,
+   "tier": "E--",
+   "nearest": "오션 2진",
+   "rankAmongOld": 118,
+   "akuRank": 64
+  },
+  {
+   "key": "mauve:3",
+   "id": "mauve",
+   "form": 3,
+   "name": "모브 3진",
+   "grade": "sr",
+   "stats": {
+    "hp": 108642,
+    "atk": 32220,
+    "range": 500,
+    "displayCost": 700,
+    "cooldown": 23,
+    "interval": 3.6
+   },
+   "per": {
+    "general": 0.8962025316455696,
+    "red": 0.2810126582278481,
+    "black": 0.6987341772151898,
+    "angel": 0.8607594936708861,
+    "alien": 0.5620253164556962,
+    "floating": 0.6759493670886076,
+    "metal": 0.43291139240506327,
+    "zombie": 0.7113924050632912,
+    "wave": 0.40253164556962023,
+    "traitless": 0.46329113924050636,
+    "ancient": 0.6164556962025316
+   },
+   "score": 0.600115074798619,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 145.18629629629632,
+   "tier": "E--",
+   "nearest": "오션 1진",
+   "rankAmongOld": 121,
+   "akuRank": 54
+  },
+  {
+   "key": "cerulean:2",
+   "id": "cerulean",
+   "form": 2,
+   "name": "세룰 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 105000,
+    "atk": 42000,
+    "range": 440,
+    "displayCost": 4200,
+    "cooldown": 82,
+    "interval": 4.8
+   },
+   "per": {
+    "general": 0.32151898734177214,
+    "red": 0.1949367088607595,
+    "black": 0.5873417721518988,
+    "angel": 0.7367088607594937,
+    "alien": 0.9189873417721519,
+    "floating": 0.7822784810126582,
+    "metal": 0.9037974683544304,
+    "zombie": 0.4,
+    "wave": 0.40253164556962023,
+    "traitless": 0.6430379746835443,
+    "ancient": 0.5518987341772152
+   },
+   "score": 0.5857307249712315,
+   "wins": 30,
+   "conditions": 33,
+   "meanWinSeconds": 142.96300000000002,
+   "tier": "F",
+   "nearest": "살몬 2진",
+   "rankAmongOld": 131,
+   "akuRank": 162
+  },
+  {
+   "key": "periwinkle:2",
+   "id": "periwinkle",
+   "form": 2,
+   "name": "페리 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 86000,
+    "atk": 34000,
+    "range": 460,
+    "displayCost": 3600,
+    "cooldown": 68,
+    "interval": 4
+   },
+   "per": {
+    "general": 0.0759493670886076,
+    "red": 0.2708860759493671,
+    "black": 0.6050632911392405,
+    "angel": 0.7316455696202532,
+    "alien": 0.7443037974683544,
+    "floating": 0.7367088607594937,
+    "metal": 0.9443037974683545,
+    "zombie": 0.6936708860759494,
+    "wave": 0.40253164556962023,
+    "traitless": 0.369620253164557,
+    "ancient": 0.6860759493670886
+   },
+   "score": 0.5691599539700806,
+   "wins": 30,
+   "conditions": 33,
+   "meanWinSeconds": 141.02499999999998,
+   "tier": "F--",
+   "nearest": "스칼렛 3진",
+   "rankAmongOld": 138,
+   "akuRank": 161
+  },
+  {
+   "key": "shadow:2",
+   "id": "shadow",
+   "form": 2,
+   "name": "섀도 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 90000,
+    "atk": 52000,
+    "range": 440,
+    "displayCost": 4350,
+    "cooldown": 86,
+    "interval": 5.5
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.5670886075949367,
+    "black": 0.4759493670886076,
+    "angel": 0.6683544303797468,
+    "alien": 0.6658227848101266,
+    "floating": 0.769620253164557,
+    "metal": 0.43291139240506327,
+    "zombie": 0.34430379746835443,
+    "wave": 0.40253164556962023,
+    "traitless": 0.47341772151898737,
+    "ancient": 0.5860759493670886
+   },
+   "score": 0.5507479861910242,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 158.6781481481481,
+   "tier": "G--",
+   "nearest": "오렌지 1진",
+   "rankAmongOld": 155,
+   "akuRank": 3
+  },
+  {
+   "key": "lightcream:3:talents",
+   "id": "lightcream",
+   "form": 3,
+   "talents": true,
+   "name": "라이트 크림 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 68768,
+    "atk": 8513,
+    "range": 230,
+    "displayCost": 425,
+    "cooldown": 14.7,
+    "interval": 1.03
+   },
+   "per": {
+    "general": 0.5924050632911393,
+    "red": 0.6810126582278481,
+    "black": 0.41012658227848103,
+    "angel": 0.310126582278481,
+    "alien": 0.29620253164556964,
+    "floating": 0.3620253164556962,
+    "metal": 0.9822784810126582,
+    "zombie": 0.5367088607594936,
+    "wave": 0.40253164556962023,
+    "traitless": 0.5113924050632911,
+    "ancient": 0.9645569620253165
+   },
+   "score": 0.5499424626006905,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 146.03407407407408,
+   "tier": "G--",
+   "nearest": "로열 블루 2진",
+   "rankAmongOld": 155,
+   "akuRank": 283
+  },
+  {
+   "key": "verdigris:3:talents",
+   "id": "verdigris",
+   "form": 3,
+   "talents": true,
+   "name": "베르디그리 3진 (풀본능)",
+   "grade": "sr",
+   "stats": {
+    "hp": 193200,
+    "atk": 31752,
+    "range": 190,
+    "displayCost": 1000,
+    "cooldown": 27,
+    "interval": 1.7
+   },
+   "per": {
+    "general": 0.36835443037974686,
+    "red": 0.7620253164556962,
+    "black": 0.4379746835443038,
+    "angel": 0.310126582278481,
+    "alien": 0.3670886075949367,
+    "floating": 0.5873417721518988,
+    "metal": 0.43291139240506327,
+    "zombie": 0.5189873417721519,
+    "wave": 0.40253164556962023,
+    "traitless": 0.7772151898734178,
+    "ancient": 0.7341772151898734
+   },
+   "score": 0.5180667433831991,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 148.96083333333334,
+   "tier": "I++",
+   "nearest": "아이언 2진",
+   "rankAmongOld": 176,
+   "akuRank": 271
+  },
+  {
+   "key": "celadon:3",
+   "id": "celadon",
+   "form": 3,
+   "name": "셀라 3진",
+   "grade": "uber",
+   "stats": {
+    "hp": 90000,
+    "atk": 60000,
+    "range": 230,
+    "displayCost": 2250,
+    "cooldown": 25,
+    "interval": 2.1
+   },
+   "per": {
+    "general": 0.7924050632911392,
+    "red": 0.8784810126582279,
+    "black": 0.5974683544303797,
+    "angel": 0.310126582278481,
+    "alien": 0.4,
+    "floating": 0.26582278481012656,
+    "metal": 0.43291139240506327,
+    "zombie": 0.46582278481012657,
+    "wave": 0.40253164556962023,
+    "traitless": 0.4189873417721519,
+    "ancient": 0.6253164556962025
+   },
+   "score": 0.5081703107019563,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 158.97374999999997,
+   "tier": "I",
+   "nearest": "바이올 3진 (풀본능 기준)",
+   "rankAmongOld": 181,
+   "akuRank": 343
+  },
+  {
+   "key": "denim:3",
+   "id": "denim",
+   "form": 3,
+   "name": "데님 3진",
+   "grade": "sr",
+   "stats": {
+    "hp": 152952,
+    "atk": 28678,
+    "range": 250,
+    "displayCost": 820,
+    "cooldown": 25,
+    "interval": 2.4
+   },
+   "per": {
+    "general": 0.9240506329113924,
+    "red": 0.6810126582278481,
+    "black": 0.5392405063291139,
+    "angel": 0.310126582278481,
+    "alien": 0.3341772151898734,
+    "floating": 0.41265822784810124,
+    "metal": 0.43291139240506327,
+    "zombie": 0.43544303797468353,
+    "wave": 0.40253164556962023,
+    "traitless": 0.6873417721518987,
+    "ancient": 0.25443037974683547
+   },
+   "score": 0.492174913693901,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 159.37458333333333,
+   "tier": "I--",
+   "nearest": "씨 1진",
+   "rankAmongOld": 191,
+   "akuRank": 141
+  },
+  {
+   "key": "cerulean:1",
+   "id": "cerulean",
+   "form": 1,
+   "name": "세룰 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 38000,
+    "atk": 12000,
+    "range": 350,
+    "displayCost": 1050,
+    "cooldown": 22,
+    "interval": 3.8
+   },
+   "per": {
+    "general": 0.42025316455696204,
+    "red": 0.5341772151898734,
+    "black": 0.48860759493670886,
+    "angel": 0.310126582278481,
+    "alien": 0.6303797468354431,
+    "floating": 0.5949367088607594,
+    "metal": 0.43291139240506327,
+    "zombie": 0.6658227848101266,
+    "wave": 0.40253164556962023,
+    "traitless": 0.3987341772151899,
+    "ancient": 0.4860759493670886
+   },
+   "score": 0.48768699654775616,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 144.2795833333333,
+   "tier": "J++",
+   "nearest": "하시엔다 3진 (풀본능 기준)",
+   "rankAmongOld": 195,
+   "akuRank": 230
+  },
+  {
+   "key": "forest:3:talents",
+   "id": "forest",
+   "form": 3,
+   "talents": true,
+   "name": "포레스트 3진 (풀본능)",
+   "grade": "sr",
+   "stats": {
+    "hp": 343590,
+    "atk": 33027,
+    "range": 150,
+    "displayCost": 820,
+    "cooldown": 27,
+    "interval": 2.2
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.5455696202531646,
+    "black": 0.24050632911392406,
+    "angel": 0.6531645569620254,
+    "alien": 0.2607594936708861,
+    "floating": 0.37468354430379747,
+    "metal": 0.43291139240506327,
+    "zombie": 0.2481012658227848,
+    "wave": 0.40253164556962023,
+    "traitless": 0.5240506329113924,
+    "ancient": 0.8784810126582279
+   },
+   "score": 0.4757192174913694,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 180.0377777777778,
+   "tier": "J-",
+   "nearest": "루비 2진",
+   "rankAmongOld": 202,
+   "akuRank": 203
+  },
+  {
+   "key": "appleblossom:2",
+   "id": "appleblossom",
+   "form": 2,
+   "name": "애플 블로섬 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 80000,
+    "atk": 38000,
+    "range": 380,
+    "displayCost": 4400,
+    "cooldown": 85,
+    "interval": 4.4
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.1911392405063291,
+    "black": 0.45569620253164556,
+    "angel": 0.310126582278481,
+    "alien": 0.8734177215189873,
+    "floating": 0.5822784810126582,
+    "metal": 0.43291139240506327,
+    "zombie": 0.27848101265822783,
+    "wave": 0.40253164556962023,
+    "traitless": 0.46329113924050636,
+    "ancient": 0.3658227848101266
+   },
+   "score": 0.4570771001150748,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 148.2404166666667,
+   "tier": "K",
+   "nearest": "이리드 2진",
+   "rankAmongOld": 216,
+   "akuRank": 183
+  },
+  {
+   "key": "periwinkle:1",
+   "id": "periwinkle",
+   "form": 1,
+   "name": "페리 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 28000,
+    "atk": 11500,
+    "range": 340,
+    "displayCost": 900,
+    "cooldown": 18,
+    "interval": 3
+   },
+   "per": {
+    "general": 0.05822784810126582,
+    "red": 0.4860759493670886,
+    "black": 0.5025316455696203,
+    "angel": 0.310126582278481,
+    "alien": 0.5468354430379747,
+    "floating": 0.43544303797468353,
+    "metal": 0.9367088607594937,
+    "zombie": 0.6151898734177215,
+    "wave": 0.40253164556962023,
+    "traitless": 0.1620253164556962,
+    "ancient": 0.4177215189873418
+   },
+   "score": 0.4430379746835444,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 150.34370370370374,
+   "tier": "K--",
+   "nearest": "브론즈 2진",
+   "rankAmongOld": 226,
+   "akuRank": 285
+  },
+  {
+   "key": "moonstone:2",
+   "id": "moonstone",
+   "form": 2,
+   "name": "문스 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 94000,
+    "atk": 56000,
+    "range": 590,
+    "displayCost": 4800,
+    "cooldown": 90,
+    "interval": 5
+   },
+   "per": {
+    "general": 0.950632911392405,
+    "red": 0.12784810126582277,
+    "black": 0.2379746835443038,
+    "angel": 0.660759493670886,
+    "alien": 0.43291139240506327,
+    "floating": 0.389873417721519,
+    "metal": 0.43291139240506327,
+    "zombie": 0.24050632911392406,
+    "wave": 0.40253164556962023,
+    "traitless": 0.25063291139240507,
+    "ancient": 0.6962025316455697
+   },
+   "score": 0.4384349827387802,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 179.86296296296297,
+   "tier": "L+",
+   "nearest": "실버 2진",
+   "rankAmongOld": 229,
+   "akuRank": 149
+  },
+  {
+   "key": "candy:2",
+   "id": "candy",
+   "form": 2,
+   "name": "캔디 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 88000,
+    "atk": 18000,
+    "range": 450,
+    "displayCost": 3800,
+    "cooldown": 72,
+    "interval": 4
+   },
+   "per": {
+    "general": 0.002531645569620253,
+    "red": 0.25949367088607594,
+    "black": 0.31645569620253167,
+    "angel": 0.310126582278481,
+    "alien": 0.5848101265822785,
+    "floating": 0.5341772151898734,
+    "metal": 0.43291139240506327,
+    "zombie": 0.3569620253164557,
+    "wave": 0.40253164556962023,
+    "traitless": 0.5772151898734177,
+    "ancient": 0.42278481012658226
+   },
+   "score": 0.38181818181818183,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 159.79125000000005,
+   "tier": "N-",
+   "nearest": "코발트 3진",
+   "rankAmongOld": 271,
+   "akuRank": 247
+  },
+  {
+   "key": "moonstone:1",
+   "id": "moonstone",
+   "form": 1,
+   "name": "문스 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 32000,
+    "atk": 15000,
+    "range": 460,
+    "displayCost": 1200,
+    "cooldown": 25,
+    "interval": 3.5
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.15569620253164557,
+    "black": 0.2683544303797468,
+    "angel": 0.6556962025316456,
+    "alien": 0.4151898734177215,
+    "floating": 0.3594936708860759,
+    "metal": 0.43291139240506327,
+    "zombie": 0.30632911392405066,
+    "wave": 0.40253164556962023,
+    "traitless": 0.0810126582278481,
+    "ancient": 0.3822784810126582
+   },
+   "score": 0.3756041426927503,
+   "wins": 27,
+   "conditions": 33,
+   "meanWinSeconds": 185.32925925925926,
+   "tier": "N--",
+   "nearest": "데님 2진",
+   "rankAmongOld": 276,
+   "akuRank": 212
+  },
+  {
+   "key": "shadow:1",
+   "id": "shadow",
+   "form": 1,
+   "name": "섀도 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 30000,
+    "atk": 9500,
+    "range": 350,
+    "displayCost": 1200,
+    "cooldown": 28,
+    "interval": 4.4
+   },
+   "per": {
+    "general": 0.6721518987341772,
+    "red": 0.18734177215189873,
+    "black": 0.20253164556962025,
+    "angel": 0.310126582278481,
+    "alien": 0.5189873417721519,
+    "floating": 0.4531645569620253,
+    "metal": 0.43291139240506327,
+    "zombie": 0.3594936708860759,
+    "wave": 0.40253164556962023,
+    "traitless": 0.04050632911392405,
+    "ancient": 0.3556962025316456
+   },
+   "score": 0.35776754890678947,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 170.08541666666665,
+   "tier": "O",
+   "nearest": "스칼렛 2진",
+   "rankAmongOld": 285,
+   "akuRank": 210
+  },
+  {
+   "key": "appleblossom:1",
+   "id": "appleblossom",
+   "form": 1,
+   "name": "애플 블로섬 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 28000,
+    "atk": 11000,
+    "range": 300,
+    "displayCost": 1100,
+    "cooldown": 24,
+    "interval": 3.6
+   },
+   "per": {
+    "general": 0.1810126582278481,
+    "red": 0.13670886075949368,
+    "black": 0.3341772151898734,
+    "angel": 0.310126582278481,
+    "alien": 0.8151898734177215,
+    "floating": 0.4050632911392405,
+    "metal": 0.43291139240506327,
+    "zombie": 0.3341772151898734,
+    "wave": 0.40253164556962023,
+    "traitless": 0.13670886075949368,
+    "ancient": 0.2
+   },
+   "score": 0.33532796317606445,
+   "wins": 24,
+   "conditions": 33,
+   "meanWinSeconds": 158.35,
+   "tier": "P+",
+   "nearest": "퍼플 1진",
+   "rankAmongOld": 298,
+   "akuRank": 328
+  },
+  {
+   "key": "wheat:2",
+   "id": "wheat",
+   "form": 2,
+   "name": "위트 2진",
+   "grade": "uber",
+   "stats": {
+    "hp": 180000,
+    "atk": 20000,
+    "range": 240,
+    "displayCost": 4200,
+    "cooldown": 75,
+    "interval": 2.8
+   },
+   "per": {
+    "general": 0,
+    "red": 0.2430379746835443,
+    "black": 0.1949367088607595,
+    "angel": 0.310126582278481,
+    "alien": 0.45569620253164556,
+    "floating": 0.39746835443037976,
+    "metal": 0.43291139240506327,
+    "zombie": 0.0620253164556962,
+    "wave": 0.40253164556962023,
+    "traitless": 0.46835443037974683,
+    "ancient": 0.5189873417721519
+   },
+   "score": 0.31691599539700804,
+   "wins": 21,
+   "conditions": 33,
+   "meanWinSeconds": 156.28238095238095,
+   "tier": "P-",
+   "nearest": "포레스트 2진",
+   "rankAmongOld": 308,
+   "akuRank": 424
+  },
+  {
+   "key": "candy:1",
+   "id": "candy",
+   "form": 1,
+   "name": "캔디 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 30000,
+    "atk": 5000,
+    "range": 330,
+    "displayCost": 950,
+    "cooldown": 20,
+    "interval": 3.2
+   },
+   "per": {
+    "general": 0.1810126582278481,
+    "red": 0.14936708860759493,
+    "black": 0.21772151898734177,
+    "angel": 0.310126582278481,
+    "alien": 0.4810126582278481,
+    "floating": 0.1962025316455696,
+    "metal": 0.43291139240506327,
+    "zombie": 0.21772151898734177,
+    "wave": 0.40253164556962023,
+    "traitless": 0.2721518987341772,
+    "ancient": 0.27341772151898736
+   },
+   "score": 0.28492520138089755,
+   "wins": 23,
+   "conditions": 33,
+   "meanWinSeconds": 165.48739130434785,
+   "tier": "R+",
+   "nearest": "애쉬 1진",
+   "rankAmongOld": 323,
+   "akuRank": 375
+  },
+  {
+   "key": "ash:3:talents",
+   "id": "ash",
+   "form": 3,
+   "talents": true,
+   "name": "애쉬 3진 (풀본능)",
+   "grade": "rare",
+   "stats": {
+    "hp": 168000,
+    "atk": 75,
+    "range": 150,
+    "displayCost": 350,
+    "cooldown": 4,
+    "interval": 3
+   },
+   "per": {
+    "general": 0.2746835443037975,
+    "red": 0.3278481012658228,
+    "black": 0.20253164556962025,
+    "angel": 0.310126582278481,
+    "alien": 0.03291139240506329,
+    "floating": 0.08354430379746836,
+    "metal": 0.43291139240506327,
+    "zombie": 0.8632911392405064,
+    "wave": 0.40253164556962023,
+    "traitless": 0.060759493670886074,
+    "ancient": 0.12658227848101267
+   },
+   "score": 0.2834292289988492,
+   "wins": 23,
+   "conditions": 33,
+   "meanWinSeconds": 167.6582608695652,
+   "tier": "R+",
+   "nearest": "체리 2진",
+   "rankAmongOld": 325,
+   "akuRank": 368
+  },
+  {
+   "key": "wheat:1",
+   "id": "wheat",
+   "form": 1,
+   "name": "위트 1진",
+   "grade": "uber",
+   "stats": {
+    "hp": 50000,
+    "atk": 6000,
+    "range": 200,
+    "displayCost": 1050,
+    "cooldown": 20,
+    "interval": 2.6
+   },
+   "per": {
+    "general": 0.1810126582278481,
+    "red": 0.25063291139240507,
+    "black": 0.06582278481012659,
+    "angel": 0.310126582278481,
+    "alien": 0.17974683544303796,
+    "floating": 0.3367088607594937,
+    "metal": 0.43291139240506327,
+    "zombie": 0.0620253164556962,
+    "wave": 0.40253164556962023,
+    "traitless": 0.060759493670886074,
+    "ancient": 0.0759493670886076
+   },
+   "score": 0.21438434982738777,
+   "wins": 21,
+   "conditions": 33,
+   "meanWinSeconds": 171.35999999999999,
+   "tier": "X+",
+   "nearest": "코발트 1진",
+   "rankAmongOld": 385,
+   "akuRank": 409
+  }
+ ],
+ "controls": [
+  {
+   "key": "azure:3",
+   "id": "azure",
+   "form": 3,
+   "talents": false,
+   "name": "애저 3진",
+   "grade": "basic",
+   "remeasured": 0.9596087456846951,
+   "old": 0.9596087456846951,
+   "tier": "OP",
+   "rank": 1,
+   "akuRank": 40
+  },
+  {
+   "key": "denim:2",
+   "id": "denim",
+   "form": 2,
+   "talents": false,
+   "name": "데님 2진",
+   "grade": "sr",
+   "remeasured": 0.37617951668584576,
+   "old": 0.37617951668584576,
+   "tier": "N--",
+   "rank": 275,
+   "akuRank": 290
+  },
+  {
+   "key": "mauve:2",
+   "id": "mauve",
+   "form": 2,
+   "talents": false,
+   "name": "모브 2진",
+   "grade": "sr",
+   "remeasured": 0.5481012658227847,
+   "old": 0.5481012658227847,
+   "tier": "H++",
+   "rank": 156,
+   "akuRank": 86
+  },
+  {
+   "key": "navy:2",
+   "id": "navy",
+   "form": 2,
+   "talents": false,
+   "name": "네이비 2진",
+   "grade": "rare",
+   "remeasured": 0.5250863060989643,
+   "old": 0.5250863060989643,
+   "tier": "H-",
+   "rank": 168,
+   "akuRank": 257
+  },
+  {
+   "key": "khaki:2",
+   "id": "khaki",
+   "form": 2,
+   "talents": false,
+   "name": "카키 2진",
+   "grade": "sr",
+   "remeasured": 0.5277330264672038,
+   "old": 0.5277330264672038,
+   "tier": "H",
+   "rank": 166,
+   "akuRank": 91
+  },
+  {
+   "key": "peach:3",
+   "id": "peach",
+   "form": 3,
+   "talents": false,
+   "name": "피치 3진",
+   "grade": "rare",
+   "remeasured": 0.5592635212888378,
+   "old": 0.5592635212888378,
+   "tier": "G",
+   "rank": 148,
+   "akuRank": 199
+  }
+ ],
+ "aku": [
+  {
+   "key": "blue:3",
+   "name": "블루 3진",
+   "gain": 0.3672555555555555,
+   "wins": 3,
+   "seconds": 65.1,
+   "rank": 1
+  },
+  {
+   "key": "peach:3:talents",
+   "name": "피치 3진 (풀본능)",
+   "gain": 0.3662222222222223,
+   "wins": 3,
+   "seconds": 65.41000000000001,
+   "rank": 2
+  },
+  {
+   "key": "shadow:2",
+   "name": "섀도 2진",
+   "gain": 0.3661777777777779,
+   "wins": 3,
+   "seconds": 65.42333333333333,
+   "rank": 3
+  },
+  {
+   "key": "clover:3",
+   "name": "클로버 3진",
+   "gain": 0.36414444444444444,
+   "wins": 3,
+   "seconds": 66.03333333333335,
+   "rank": 4
+  },
+  {
+   "key": "grey:3",
+   "name": "그레이 3진",
+   "gain": 0.36395555555555564,
+   "wins": 3,
+   "seconds": 66.08999999999999,
+   "rank": 5
+  },
+  {
+   "key": "spring:2",
+   "name": "스프링 2진",
+   "gain": 0.36337777777777786,
+   "wins": 3,
+   "seconds": 66.26333333333334,
+   "rank": 6
+  },
+  {
+   "key": "apricot:2",
+   "name": "애프리 2진",
+   "gain": 0.35463333333333336,
+   "wins": 3,
+   "seconds": 68.88666666666667,
+   "rank": 7
+  },
+  {
+   "key": "wisteria:2",
+   "name": "위스테리아 2진",
+   "gain": 0.3520000000000001,
+   "wins": 3,
+   "seconds": 69.67666666666666,
+   "rank": 8
+  },
+  {
+   "key": "lightrainbow:2",
+   "name": "라이트 레인보우 2진",
+   "gain": 0.35136666666666666,
+   "wins": 3,
+   "seconds": 69.86666666666666,
+   "rank": 9
+  },
+  {
+   "key": "blossom:2",
+   "name": "블로섬 2진",
+   "gain": 0.35133333333333333,
+   "wins": 3,
+   "seconds": 69.87666666666667,
+   "rank": 10
+  },
+  {
+   "key": "prism:2",
+   "name": "프리즘 2진",
+   "gain": 0.3498888888888889,
+   "wins": 3,
+   "seconds": 70.31,
+   "rank": 11
+  },
+  {
+   "key": "heliotrope:2",
+   "name": "헬리오트로프 2진",
+   "gain": 0.34713333333333335,
+   "wins": 3,
+   "seconds": 71.13666666666667,
+   "rank": 12
+  },
+  {
+   "key": "darklilac:3:talents",
+   "name": "다크 라일락 3진 (풀본능)",
+   "gain": 0.3464777777777779,
+   "wins": 3,
+   "seconds": 71.33333333333333,
+   "rank": 13
+  },
+  {
+   "key": "wisteria:1",
+   "name": "위스테리아 1진",
+   "gain": 0.3460666666666667,
+   "wins": 3,
+   "seconds": 71.45666666666666,
+   "rank": 14
+  },
+  {
+   "key": "lightrainbow:1",
+   "name": "라이트 레인보우 1진",
+   "gain": 0.3457111111111111,
+   "wins": 3,
+   "seconds": 71.56333333333333,
+   "rank": 15
+  },
+  {
+   "key": "prism:1",
+   "name": "프리즘 1진",
+   "gain": 0.3455111111111111,
+   "wins": 3,
+   "seconds": 71.62333333333333,
+   "rank": 16
+  },
+  {
+   "key": "apricot:1",
+   "name": "애프리 1진",
+   "gain": 0.3441888888888889,
+   "wins": 3,
+   "seconds": 72.02,
+   "rank": 17
+  },
+  {
+   "key": "banana:2",
+   "name": "바나나 2진",
+   "gain": 0.3394333333333334,
+   "wins": 3,
+   "seconds": 73.44666666666667,
+   "rank": 18
+  },
+  {
+   "key": "marigold:2",
+   "name": "메리 2진",
+   "gain": 0.3383333333333334,
+   "wins": 3,
+   "seconds": 73.77666666666667,
+   "rank": 19
+  },
+  {
+   "key": "blossom:1",
+   "name": "블로섬 1진",
+   "gain": 0.3374888888888889,
+   "wins": 3,
+   "seconds": 74.03,
+   "rank": 20
+  },
+  {
+   "key": "dandelion:3",
+   "name": "민들레 3진",
+   "gain": 0.3363777777777779,
+   "wins": 3,
+   "seconds": 74.36333333333334,
+   "rank": 21
+  },
+  {
+   "key": "ivory:3",
+   "name": "아이보리 3진",
+   "gain": 0.33598888888888895,
+   "wins": 3,
+   "seconds": 74.48,
+   "rank": 22
+  },
+  {
+   "key": "chartreuse:3",
+   "name": "샤르트뢰즈 3진",
+   "gain": 0.3353333333333334,
+   "wins": 3,
+   "seconds": 74.67666666666666,
+   "rank": 23
+  },
+  {
+   "key": "babyblue:3:talents",
+   "name": "베이비 블루 3진 (풀본능 기준)",
+   "gain": 0.33355555555555555,
+   "wins": 3,
+   "seconds": 75.21,
+   "rank": 24
+  },
+  {
+   "key": "almondblossom:2",
+   "name": "아몬드 블로섬 2진",
+   "gain": 0.3311111111111111,
+   "wins": 3,
+   "seconds": 75.94333333333334,
+   "rank": 25
+  },
+  {
+   "key": "babyblue:3",
+   "name": "베이비 블루 3진",
+   "gain": 0.3308111111111111,
+   "wins": 3,
+   "seconds": 76.03333333333333,
+   "rank": 26
+  },
+  {
+   "key": "orange:3",
+   "name": "오렌지 3진",
+   "gain": 0.3287111111111112,
+   "wins": 3,
+   "seconds": 76.66333333333334,
+   "rank": 27
+  },
+  {
+   "key": "night:2",
+   "name": "나이트 2진",
+   "gain": 0.32321111111111117,
+   "wins": 3,
+   "seconds": 78.31333333333333,
+   "rank": 28
+  },
+  {
+   "key": "mint:3",
+   "name": "민트 3진",
+   "gain": 0.32255555555555565,
+   "wins": 3,
+   "seconds": 78.51,
+   "rank": 29
+  },
+  {
+   "key": "magenta:3",
+   "name": "마젠타 3진",
+   "gain": 0.31918888888888897,
+   "wins": 3,
+   "seconds": 79.52,
+   "rank": 30
+  },
+  {
+   "key": "marigold:1",
+   "name": "메리 1진",
+   "gain": 0.3190777777777778,
+   "wins": 3,
+   "seconds": 79.55333333333333,
+   "rank": 31
+  },
+  {
+   "key": "sea:3",
+   "name": "씨 3진",
+   "gain": 0.3171444444444445,
+   "wins": 3,
+   "seconds": 80.13333333333333,
+   "rank": 32
+  },
+  {
+   "key": "cyan:3",
+   "name": "시안 3진",
+   "gain": 0.31570000000000004,
+   "wins": 3,
+   "seconds": 80.56666666666668,
+   "rank": 33
+  },
+  {
+   "key": "carmine:3",
+   "name": "카민 3진",
+   "gain": 0.31503333333333344,
+   "wins": 3,
+   "seconds": 80.76666666666667,
+   "rank": 34
+  },
+  {
+   "key": "heliotrope:1",
+   "name": "헬리오트로프 1진",
+   "gain": 0.3101777777777779,
+   "wins": 3,
+   "seconds": 82.22333333333334,
+   "rank": 35
+  },
+  {
+   "key": "topaz:3",
+   "name": "토파즈 3진",
+   "gain": 0.30984444444444453,
+   "wins": 3,
+   "seconds": 82.32333333333334,
+   "rank": 36
+  },
+  {
+   "key": "sapphire:1",
+   "name": "사파이어 1진",
+   "gain": 0.30881111111111115,
+   "wins": 3,
+   "seconds": 82.63333333333334,
+   "rank": 37
+  },
+  {
+   "key": "banana:1",
+   "name": "바나나 1진",
+   "gain": 0.3078888888888889,
+   "wins": 3,
+   "seconds": 82.91000000000001,
+   "rank": 38
+  },
+  {
+   "key": "almondblossom:1",
+   "name": "아몬드 블로섬 1진",
+   "gain": 0.3052888888888889,
+   "wins": 3,
+   "seconds": 83.69,
+   "rank": 39
+  },
+  {
+   "key": "azure:3",
+   "name": "애저 3진",
+   "gain": 0.3048111111111112,
+   "wins": 3,
+   "seconds": 83.83333333333333,
+   "rank": 40
+  },
+  {
+   "key": "sapphire:2",
+   "name": "사파이어 2진",
+   "gain": 0.30457777777777784,
+   "wins": 3,
+   "seconds": 83.90333333333332,
+   "rank": 41
+  },
+  {
+   "key": "fuchsia:2",
+   "name": "퓨샤 2진",
+   "gain": 0.3039222222222222,
+   "wins": 3,
+   "seconds": 84.10000000000001,
+   "rank": 42
+  },
+  {
+   "key": "salmon:3:talents",
+   "name": "살몬 3진 (풀본능)",
+   "gain": 0.3017,
+   "wins": 3,
+   "seconds": 84.76666666666667,
+   "rank": 43
+  },
+  {
+   "key": "coral:3:talents",
+   "name": "코랄 3진 (풀본능 기준)",
+   "gain": 0.2974000000000001,
+   "wins": 3,
+   "seconds": 86.05666666666667,
+   "rank": 44
+  },
+  {
+   "key": "gold:3:talents",
+   "name": "골드 3진 (풀본능 기준)",
+   "gain": 0.2971444444444446,
+   "wins": 3,
+   "seconds": 86.13333333333333,
+   "rank": 45
+  },
+  {
+   "key": "obsidian:3",
+   "name": "옵시디언 3진",
+   "gain": 0.2951777777777778,
+   "wins": 3,
+   "seconds": 86.72333333333331,
+   "rank": 46
+  },
+  {
+   "key": "opal:2",
+   "name": "오팔 2진",
+   "gain": 0.2935111111111111,
+   "wins": 3,
+   "seconds": 87.22333333333331,
+   "rank": 47
+  },
+  {
+   "key": "lilac:3",
+   "name": "라일락 3진",
+   "gain": 0.29211111111111115,
+   "wins": 3,
+   "seconds": 87.64333333333332,
+   "rank": 48
+  },
+  {
+   "key": "sky:3",
+   "name": "스카이 3진",
+   "gain": 0.2918888888888889,
+   "wins": 3,
+   "seconds": 87.71,
+   "rank": 49
+  },
+  {
+   "key": "gold:3",
+   "name": "골드 3진",
+   "gain": 0.29073333333333345,
+   "wins": 3,
+   "seconds": 88.05666666666667,
+   "rank": 50
+  },
+  {
+   "key": "amber:2",
+   "name": "앰버 2진",
+   "gain": 0.2903222222222222,
+   "wins": 3,
+   "seconds": 88.18,
+   "rank": 51
+  },
+  {
+   "key": "grey:2",
+   "name": "그레이 2진",
+   "gain": 0.2898111111111111,
+   "wins": 3,
+   "seconds": 88.33333333333333,
+   "rank": 52
+  },
+  {
+   "key": "drumscarlet:3",
+   "name": "군악 스칼렛 3진",
+   "gain": 0.28370000000000006,
+   "wins": 3,
+   "seconds": 90.16666666666667,
+   "rank": 53
+  },
+  {
+   "key": "mauve:3",
+   "name": "모브 3진",
+   "gain": 0.2831777777777779,
+   "wins": 3,
+   "seconds": 90.32333333333334,
+   "rank": 54
+  },
+  {
+   "key": "spring:1",
+   "name": "스프링 1진",
+   "gain": 0.2829888888888889,
+   "wins": 3,
+   "seconds": 90.38,
+   "rank": 55
+  },
+  {
+   "key": "lavender:3",
+   "name": "라벤더 3진",
+   "gain": 0.2818444444444445,
+   "wins": 3,
+   "seconds": 90.72333333333331,
+   "rank": 56
+  },
+  {
+   "key": "night:1",
+   "name": "나이트 1진",
+   "gain": 0.2768444444444445,
+   "wins": 3,
+   "seconds": 92.22333333333331,
+   "rank": 57
+  },
+  {
+   "key": "darklilac:3",
+   "name": "다크 라일락 3진",
+   "gain": 0.27674444444444446,
+   "wins": 3,
+   "seconds": 92.25333333333333,
+   "rank": 58
+  },
+  {
+   "key": "raspberry:3",
+   "name": "라즈베리 3진",
+   "gain": 0.2758888888888889,
+   "wins": 3,
+   "seconds": 92.51,
+   "rank": 59
+  },
+  {
+   "key": "rainbow:2",
+   "name": "레인보우 2진",
+   "gain": 0.2728555555555556,
+   "wins": 3,
+   "seconds": 93.42,
+   "rank": 60
+  },
+  {
+   "key": "salmon:3",
+   "name": "살몬 3진",
+   "gain": 0.26977777777777784,
+   "wins": 3,
+   "seconds": 94.34333333333332,
+   "rank": 61
+  },
+  {
+   "key": "crystal:3:talents",
+   "name": "크리스탈 3진 (풀본능 기준)",
+   "gain": 0.26933333333333337,
+   "wins": 3,
+   "seconds": 94.47666666666667,
+   "rank": 62
+  },
+  {
+   "key": "indigo:3:talents",
+   "name": "인디고 3진 (풀본능 기준)",
+   "gain": 0.26647777777777776,
+   "wins": 3,
+   "seconds": 95.33333333333333,
+   "rank": 63
+  },
+  {
+   "key": "khaki:3",
+   "name": "카키 3진",
+   "gain": 0.26217777777777784,
+   "wins": 3,
+   "seconds": 96.62333333333333,
+   "rank": 64
+  },
+  {
+   "key": "crisp:3",
+   "name": "크리스프 3진",
+   "gain": 0.2617333333333334,
+   "wins": 3,
+   "seconds": 96.75666666666667,
+   "rank": 65
+  },
+  {
+   "key": "babypink:3",
+   "name": "베이비 핑크 3진",
+   "gain": 0.26124444444444445,
+   "wins": 3,
+   "seconds": 96.90333333333332,
+   "rank": 66
+  },
+  {
+   "key": "hotpink:3:talents",
+   "name": "핫 핑크 3진 (풀본능 기준)",
+   "gain": 0.2610333333333334,
+   "wins": 3,
+   "seconds": 96.96666666666665,
+   "rank": 67
+  },
+  {
+   "key": "salmon:2",
+   "name": "살몬 2진",
+   "gain": 0.2595888888888889,
+   "wins": 3,
+   "seconds": 97.39999999999999,
+   "rank": 68
+  },
+  {
+   "key": "emerald:2",
+   "name": "에메랄드 2진",
+   "gain": 0.25955555555555554,
+   "wins": 3,
+   "seconds": 97.41000000000001,
+   "rank": 69
+  },
+  {
+   "key": "claret:2",
+   "name": "아틀라스 레드 2진",
+   "gain": 0.2584777777777778,
+   "wins": 3,
+   "seconds": 97.73333333333335,
+   "rank": 70
+  },
+  {
+   "key": "crystal:3",
+   "name": "크리스탈 3진",
+   "gain": 0.25714444444444456,
+   "wins": 3,
+   "seconds": 98.13333333333333,
+   "rank": 71
+  },
+  {
+   "key": "maroon:3",
+   "name": "마룬 3진",
+   "gain": 0.2553,
+   "wins": 3,
+   "seconds": 98.68666666666667,
+   "rank": 72
+  },
+  {
+   "key": "aquamarine:3",
+   "name": "아쿠아마린 3진",
+   "gain": 0.25476666666666675,
+   "wins": 3,
+   "seconds": 98.84666666666668,
+   "rank": 73
+  },
+  {
+   "key": "orchid:2",
+   "name": "오키드 2진",
+   "gain": 0.2539222222222222,
+   "wins": 3,
+   "seconds": 99.10000000000001,
+   "rank": 74
+  },
+  {
+   "key": "fuchsia:1",
+   "name": "퓨샤 1진",
+   "gain": 0.2535888888888889,
+   "wins": 3,
+   "seconds": 99.19999999999999,
+   "rank": 75
+  },
+  {
+   "key": "ivory:2",
+   "name": "아이보리 2진",
+   "gain": 0.2529555555555556,
+   "wins": 3,
+   "seconds": 99.38999999999999,
+   "rank": 76
+  },
+  {
+   "key": "cream:3:talents",
+   "name": "크림 3진 (풀본능 기준)",
+   "gain": 0.24841111111111114,
+   "wins": 3,
+   "seconds": 100.75333333333333,
+   "rank": 77
+  },
+  {
+   "key": "orchid:3",
+   "name": "오키드 3진",
+   "gain": 0.24751111111111115,
+   "wins": 3,
+   "seconds": 101.02333333333335,
+   "rank": 78
+  },
+  {
+   "key": "canary:3",
+   "name": "카나리 3진",
+   "gain": 0.24736666666666673,
+   "wins": 3,
+   "seconds": 101.06666666666666,
+   "rank": 79
+  },
+  {
+   "key": "selenite:2",
+   "name": "셀레나이트 2진",
+   "gain": 0.2468555555555556,
+   "wins": 3,
+   "seconds": 101.22000000000001,
+   "rank": 80
+  },
+  {
+   "key": "rainbow:1",
+   "name": "레인보우 1진",
+   "gain": 0.24640000000000004,
+   "wins": 3,
+   "seconds": 101.35666666666667,
+   "rank": 81
+  },
+  {
+   "key": "cream:3",
+   "name": "크림 3진",
+   "gain": 0.24600000000000008,
+   "wins": 3,
+   "seconds": 101.47666666666667,
+   "rank": 82
+  },
+  {
+   "key": "hotpink:3",
+   "name": "핫 핑크 3진",
+   "gain": 0.24584444444444445,
+   "wins": 3,
+   "seconds": 101.52333333333335,
+   "rank": 83
+  },
+  {
+   "key": "carmine:2",
+   "name": "카민 2진",
+   "gain": 0.24554444444444448,
+   "wins": 3,
+   "seconds": 101.61333333333334,
+   "rank": 84
+  },
+  {
+   "key": "magenta:2",
+   "name": "마젠타 2진",
+   "gain": 0.24306666666666676,
+   "wins": 3,
+   "seconds": 102.35666666666667,
+   "rank": 85
+  },
+  {
+   "key": "mauve:2",
+   "name": "모브 2진",
+   "gain": 0.2428444444444445,
+   "wins": 3,
+   "seconds": 102.42333333333333,
+   "rank": 86
+  },
+  {
+   "key": "salmon:1",
+   "name": "살몬 1진",
+   "gain": 0.24173333333333336,
+   "wins": 3,
+   "seconds": 102.75666666666666,
+   "rank": 87
+  },
+  {
+   "key": "grey:1",
+   "name": "그레이 1진",
+   "gain": 0.24125555555555564,
+   "wins": 3,
+   "seconds": 102.90000000000002,
+   "rank": 88
+  },
+  {
+   "key": "green:3",
+   "name": "그린 3진",
+   "gain": 0.24092222222222234,
+   "wins": 3,
+   "seconds": 103,
+   "rank": 89
+  },
+  {
+   "key": "mint:2",
+   "name": "민트 2진",
+   "gain": 0.24051111111111112,
+   "wins": 3,
+   "seconds": 103.12333333333333,
+   "rank": 90
+  },
+  {
+   "key": "khaki:2",
+   "name": "카키 2진",
+   "gain": 0.24006666666666673,
+   "wins": 3,
+   "seconds": 103.25666666666666,
+   "rank": 91
+  },
+  {
+   "key": "opal:1",
+   "name": "오팔 1진",
+   "gain": 0.23948888888888895,
+   "wins": 3,
+   "seconds": 103.43,
+   "rank": 92
+  },
+  {
+   "key": "vanilla:2",
+   "name": "바닐라 2진",
+   "gain": 0.23728888888888897,
+   "wins": 3,
+   "seconds": 104.08999999999999,
+   "rank": 93
+  },
+  {
+   "key": "obsidian:2",
+   "name": "옵시디언 2진",
+   "gain": 0.2359555555555556,
+   "wins": 3,
+   "seconds": 104.49000000000001,
+   "rank": 94
+  },
+  {
+   "key": "sunset:2",
+   "name": "선셋 2진",
+   "gain": 0.23521111111111112,
+   "wins": 3,
+   "seconds": 104.71333333333332,
+   "rank": 95
+  },
+  {
+   "key": "moss:3",
+   "name": "모스 3진",
+   "gain": 0.23433333333333337,
+   "wins": 3,
+   "seconds": 104.97666666666667,
+   "rank": 96
+  },
+  {
+   "key": "orchid:1",
+   "name": "오키드 1진",
+   "gain": 0.23144444444444442,
+   "wins": 3,
+   "seconds": 105.84333333333332,
+   "rank": 97
+  },
+  {
+   "key": "amber:1",
+   "name": "앰버 1진",
+   "gain": 0.2302888888888889,
+   "wins": 3,
+   "seconds": 106.19,
+   "rank": 98
+  },
+  {
+   "key": "vanilla:1",
+   "name": "바닐라 1진",
+   "gain": 0.22911111111111118,
+   "wins": 3,
+   "seconds": 106.54333333333334,
+   "rank": 99
+  },
+  {
+   "key": "chartreuse:2",
+   "name": "샤르트뢰즈 2진",
+   "gain": 0.22906666666666675,
+   "wins": 3,
+   "seconds": 106.55666666666667,
+   "rank": 100
+  },
+  {
+   "key": "lapis:3",
+   "name": "라피스 3진",
+   "gain": 0.22806666666666672,
+   "wins": 3,
+   "seconds": 106.85666666666667,
+   "rank": 101
+  },
+  {
+   "key": "crystal:2",
+   "name": "크리스탈 2진",
+   "gain": 0.22673333333333337,
+   "wins": 3,
+   "seconds": 107.25666666666666,
+   "rank": 102
+  },
+  {
+   "key": "gold:2",
+   "name": "골드 2진",
+   "gain": 0.22618888888888886,
+   "wins": 3,
+   "seconds": 107.42,
+   "rank": 103
+  },
+  {
+   "key": "henna:2",
+   "name": "헤나 2진",
+   "gain": 0.2251444444444445,
+   "wins": 3,
+   "seconds": 107.73333333333335,
+   "rank": 104
+  },
+  {
+   "key": "khaki:1",
+   "name": "카키 1진",
+   "gain": 0.2244333333333334,
+   "wins": 3,
+   "seconds": 107.94666666666666,
+   "rank": 105
+  },
+  {
+   "key": "cyan:1",
+   "name": "시안 1진",
+   "gain": 0.2225111111111111,
+   "wins": 3,
+   "seconds": 108.52333333333335,
+   "rank": 106
+  },
+  {
+   "key": "silver:3",
+   "name": "실버 3진",
+   "gain": 0.2200333333333334,
+   "wins": 3,
+   "seconds": 109.26666666666665,
+   "rank": 107
+  },
+  {
+   "key": "mauve:1",
+   "name": "모브 1진",
+   "gain": 0.21973333333333342,
+   "wins": 3,
+   "seconds": 109.35666666666667,
+   "rank": 108
+  },
+  {
+   "key": "pistachio:1",
+   "name": "피스타 1진",
+   "gain": 0.2197111111111112,
+   "wins": 3,
+   "seconds": 109.36333333333334,
+   "rank": 109
+  },
+  {
+   "key": "topaz:2",
+   "name": "토파즈 2진",
+   "gain": 0.21548888888888892,
+   "wins": 3,
+   "seconds": 110.63,
+   "rank": 110
+  },
+  {
+   "key": "selenite:3",
+   "name": "셀레나이트 3진",
+   "gain": 0.21484444444444448,
+   "wins": 3,
+   "seconds": 110.82333333333332,
+   "rank": 111
+  },
+  {
+   "key": "indigo:3",
+   "name": "인디고 3진",
+   "gain": 0.2140666666666667,
+   "wins": 3,
+   "seconds": 111.05666666666667,
+   "rank": 112
+  },
+  {
+   "key": "ribbonorange:2",
+   "name": "리본 오렌지 2진",
+   "gain": 0.21373333333333333,
+   "wins": 3,
+   "seconds": 111.15666666666668,
+   "rank": 113
+  },
+  {
+   "key": "lavender:2",
+   "name": "라벤더 2진",
+   "gain": 0.21300000000000008,
+   "wins": 3,
+   "seconds": 111.37666666666667,
+   "rank": 114
+  },
+  {
+   "key": "crystal:1",
+   "name": "크리스탈 1진",
+   "gain": 0.21281111111111115,
+   "wins": 3,
+   "seconds": 111.43333333333332,
+   "rank": 115
+  },
+  {
+   "key": "sunset:1",
+   "name": "선셋 1진",
+   "gain": 0.21217777777777788,
+   "wins": 3,
+   "seconds": 111.62333333333333,
+   "rank": 116
+  },
+  {
+   "key": "charcoal:3",
+   "name": "차콜 3진",
+   "gain": 0.2088888888888889,
+   "wins": 3,
+   "seconds": 112.61,
+   "rank": 117
+  },
+  {
+   "key": "sunflower:2",
+   "name": "썬플라워 2진",
+   "gain": 0.20236666666666672,
+   "wins": 3,
+   "seconds": 114.56666666666666,
+   "rank": 118
+  },
+  {
+   "key": "fusioncream:3",
+   "name": "퓨전 크림 3진",
+   "gain": 0.20051111111111117,
+   "wins": 3,
+   "seconds": 115.12333333333333,
+   "rank": 119
+  },
+  {
+   "key": "pistachio:2",
+   "name": "피스타 2진",
+   "gain": 0.19907777777777783,
+   "wins": 3,
+   "seconds": 115.55333333333334,
+   "rank": 120
+  },
+  {
+   "key": "cyan:2",
+   "name": "시안 2진",
+   "gain": 0.1984,
+   "wins": 3,
+   "seconds": 115.75666666666666,
+   "rank": 121
+  },
+  {
+   "key": "cornflower:2",
+   "name": "길리먼 블루 2진",
+   "gain": 0.19836666666666672,
+   "wins": 3,
+   "seconds": 115.76666666666667,
+   "rank": 122
+  },
+  {
+   "key": "earphonered:2",
+   "name": "이어폰 레드 2진",
+   "gain": 0.19833333333333333,
+   "wins": 3,
+   "seconds": 115.77666666666666,
+   "rank": 123
+  },
+  {
+   "key": "ivory:1",
+   "name": "아이보리 1진",
+   "gain": 0.19822222222222222,
+   "wins": 3,
+   "seconds": 115.81,
+   "rank": 124
+  },
+  {
+   "key": "henna:1",
+   "name": "헤나 1진",
+   "gain": 0.1977,
+   "wins": 3,
+   "seconds": 115.96666666666665,
+   "rank": 125
+  },
+  {
+   "key": "mixedwhite:2",
+   "name": "뒤죽박죽 화이트 2진",
+   "gain": 0.19757777777777777,
+   "wins": 3,
+   "seconds": 116.00333333333333,
+   "rank": 126
+  },
+  {
+   "key": "sunflower:1",
+   "name": "썬플라워 1진",
+   "gain": 0.1962111111111112,
+   "wins": 3,
+   "seconds": 116.41333333333334,
+   "rank": 127
+  },
+  {
+   "key": "claret:1",
+   "name": "아틀라스 레드 1진",
+   "gain": 0.19592222222222225,
+   "wins": 3,
+   "seconds": 116.5,
+   "rank": 128
+  },
+  {
+   "key": "sky:2",
+   "name": "스카이 2진",
+   "gain": 0.1955111111111111,
+   "wins": 3,
+   "seconds": 116.62333333333333,
+   "rank": 129
+  },
+  {
+   "key": "emerald:1",
+   "name": "에메랄드 1진",
+   "gain": 0.19546666666666676,
+   "wins": 3,
+   "seconds": 116.63666666666666,
+   "rank": 130
+  },
+  {
+   "key": "babypink:2",
+   "name": "베이비 핑크 2진",
+   "gain": 0.1945444444444445,
+   "wins": 3,
+   "seconds": 116.91333333333334,
+   "rank": 131
+  },
+  {
+   "key": "purple:3",
+   "name": "퍼플 3진",
+   "gain": 0.1944444444444445,
+   "wins": 3,
+   "seconds": 116.94333333333333,
+   "rank": 132
+  },
+  {
+   "key": "ocean:2",
+   "name": "오션 2진",
+   "gain": 0.19441111111111123,
+   "wins": 3,
+   "seconds": 116.95333333333333,
+   "rank": 133
+  },
+  {
+   "key": "korn:2",
+   "name": "콘 2진",
+   "gain": 0.19384444444444449,
+   "wins": 3,
+   "seconds": 117.12333333333333,
+   "rank": 134
+  },
+  {
+   "key": "gold:1",
+   "name": "골드 1진",
+   "gain": 0.19298888888888902,
+   "wins": 3,
+   "seconds": 117.38,
+   "rank": 135
+  },
+  {
+   "key": "orange:2",
+   "name": "오렌지 2진",
+   "gain": 0.19088888888888897,
+   "wins": 3,
+   "seconds": 118.00999999999999,
+   "rank": 136
+  },
+  {
+   "key": "earphonered:1",
+   "name": "이어폰 레드 1진",
+   "gain": 0.1903222222222222,
+   "wins": 3,
+   "seconds": 118.18,
+   "rank": 137
+  },
+  {
+   "key": "crimson:3",
+   "name": "크림슨 3진",
+   "gain": 0.18784444444444448,
+   "wins": 3,
+   "seconds": 118.92333333333333,
+   "rank": 138
+  },
+  {
+   "key": "moss:2",
+   "name": "모스 2진",
+   "gain": 0.1872666666666667,
+   "wins": 3,
+   "seconds": 119.09666666666665,
+   "rank": 139
+  },
+  {
+   "key": "obsidian:1",
+   "name": "옵시디언 1진",
+   "gain": 0.18688888888888888,
+   "wins": 3,
+   "seconds": 119.21,
+   "rank": 140
+  },
+  {
+   "key": "denim:3",
+   "name": "데님 3진",
+   "gain": 0.18252222222222225,
+   "wins": 3,
+   "seconds": 120.52,
+   "rank": 141
+  },
+  {
+   "key": "sky:1",
+   "name": "스카이 1진",
+   "gain": 0.1823,
+   "wins": 3,
+   "seconds": 120.58666666666666,
+   "rank": 142
+  },
+  {
+   "key": "selenite:1",
+   "name": "셀레나이트 1진",
+   "gain": 0.18168888888888893,
+   "wins": 3,
+   "seconds": 120.77,
+   "rank": 143
+  },
+  {
+   "key": "ocean:1",
+   "name": "오션 1진",
+   "gain": 0.18041111111111108,
+   "wins": 3,
+   "seconds": 121.15333333333335,
+   "rank": 144
+  },
+  {
+   "key": "coral:3",
+   "name": "코랄 3진",
+   "gain": 0.17992222222222232,
+   "wins": 3,
+   "seconds": 121.3,
+   "rank": 145
+  },
+  {
+   "key": "pink:3",
+   "name": "핑크 3진",
+   "gain": 0.17895555555555562,
+   "wins": 3,
+   "seconds": 121.58999999999999,
+   "rank": 146
+  },
+  {
+   "key": "lilac:2",
+   "name": "라일락 2진",
+   "gain": 0.17887777777777783,
+   "wins": 3,
+   "seconds": 121.61333333333334,
+   "rank": 147
+  },
+  {
+   "key": "yellow:3",
+   "name": "옐로우 3진",
+   "gain": 0.17885555555555563,
+   "wins": 3,
+   "seconds": 121.62,
+   "rank": 148
+  },
+  {
+   "key": "moonstone:2",
+   "name": "문스 2진",
+   "gain": 0.17806666666666668,
+   "wins": 3,
+   "seconds": 121.85666666666667,
+   "rank": 149
+  },
+  {
+   "key": "black:3:talents",
+   "name": "블랙 3진 (풀본능)",
+   "gain": 0.17366666666666677,
+   "wins": 3,
+   "seconds": 123.17666666666666,
+   "rank": 150
+  },
+  {
+   "key": "lava:3",
+   "name": "라바 3진",
+   "gain": 0.1734111111111111,
+   "wins": 3,
+   "seconds": 123.25333333333333,
+   "rank": 151
+  },
+  {
+   "key": "maroon:2",
+   "name": "마룬 2진",
+   "gain": 0.17311111111111122,
+   "wins": 3,
+   "seconds": 123.34333333333332,
+   "rank": 152
+  },
+  {
+   "key": "hulasilver:3",
+   "name": "훌라 실버 3진",
+   "gain": 0.17237777777777774,
+   "wins": 3,
+   "seconds": 123.56333333333335,
+   "rank": 153
+  },
+  {
+   "key": "raspberry:2",
+   "name": "라즈베리 2진",
+   "gain": 0.17110000000000003,
+   "wins": 3,
+   "seconds": 123.94666666666667,
+   "rank": 154
+  },
+  {
+   "key": "iron:3",
+   "name": "아이언 3진",
+   "gain": 0.17065555555555564,
+   "wins": 3,
+   "seconds": 124.08,
+   "rank": 155
+  },
+  {
+   "key": "canary:2",
+   "name": "카나리 2진",
+   "gain": 0.1700333333333334,
+   "wins": 3,
+   "seconds": 124.26666666666667,
+   "rank": 156
+  },
+  {
+   "key": "lavender:1",
+   "name": "라벤더 1진",
+   "gain": 0.1697666666666667,
+   "wins": 3,
+   "seconds": 124.34666666666668,
+   "rank": 157
+  },
+  {
+   "key": "midnight:3",
+   "name": "미드나잇 3진",
+   "gain": 0.1682555555555556,
+   "wins": 3,
+   "seconds": 124.8,
+   "rank": 158
+  },
+  {
+   "key": "teal:2",
+   "name": "틸 2진",
+   "gain": 0.16654444444444447,
+   "wins": 3,
+   "seconds": 125.31333333333333,
+   "rank": 159
+  },
+  {
+   "key": "chartreuse:1",
+   "name": "샤르트뢰즈 1진",
+   "gain": 0.16392222222222222,
+   "wins": 3,
+   "seconds": 126.09999999999998,
+   "rank": 160
+  },
+  {
+   "key": "periwinkle:2",
+   "name": "페리 2진",
+   "gain": 0.16370000000000004,
+   "wins": 3,
+   "seconds": 126.16666666666667,
+   "rank": 161
+  },
+  {
+   "key": "cerulean:2",
+   "name": "세룰 2진",
+   "gain": 0.1600333333333334,
+   "wins": 3,
+   "seconds": 127.26666666666667,
+   "rank": 162
+  },
+  {
+   "key": "mixedwhite:1",
+   "name": "뒤죽박죽 화이트 1진",
+   "gain": 0.15998888888888896,
+   "wins": 3,
+   "seconds": 127.27999999999999,
+   "rank": 163
+  },
+  {
+   "key": "korn:1",
+   "name": "콘 1진",
+   "gain": 0.15798888888888896,
+   "wins": 3,
+   "seconds": 127.88,
+   "rank": 164
+  },
+  {
+   "key": "saffron:2",
+   "name": "사프 2진",
+   "gain": 0.15762222222222225,
+   "wins": 3,
+   "seconds": 127.99,
+   "rank": 165
+  },
+  {
+   "key": "topaz:1",
+   "name": "토파즈 1진",
+   "gain": 0.15584444444444445,
+   "wins": 3,
+   "seconds": 128.52333333333334,
+   "rank": 166
+  },
+  {
+   "key": "charcoal:1",
+   "name": "차콜 1진",
+   "gain": 0.15370000000000003,
+   "wins": 3,
+   "seconds": 129.16666666666666,
+   "rank": 167
+  },
+  {
+   "key": "dandelion:2",
+   "name": "민들레 2진",
+   "gain": 0.15300000000000002,
+   "wins": 3,
+   "seconds": 129.37666666666667,
+   "rank": 168
+  },
+  {
+   "key": "cornflower:1",
+   "name": "길리먼 블루 1진",
+   "gain": 0.15152222222222225,
+   "wins": 3,
+   "seconds": 129.82000000000002,
+   "rank": 169
+  },
+  {
+   "key": "sea:2",
+   "name": "씨 2진",
+   "gain": 0.15000000000000005,
+   "wins": 3,
+   "seconds": 130.27666666666667,
+   "rank": 170
+  },
+  {
+   "key": "maple:3",
+   "name": "메이플 3진",
+   "gain": 0.14947777777777782,
+   "wins": 3,
+   "seconds": 130.43333333333334,
+   "rank": 171
+  },
+  {
+   "key": "clover:2",
+   "name": "클로버 2진",
+   "gain": 0.14874444444444448,
+   "wins": 3,
+   "seconds": 130.65333333333334,
+   "rank": 172
+  },
+  {
+   "key": "garnet:2",
+   "name": "가넷 2진",
+   "gain": 0.14739999999999998,
+   "wins": 3,
+   "seconds": 131.05666666666667,
+   "rank": 173
+  },
+  {
+   "key": "moss:1",
+   "name": "모스 1진",
+   "gain": 0.1470000000000001,
+   "wins": 3,
+   "seconds": 131.17666666666665,
+   "rank": 174
+  },
+  {
+   "key": "mint:1",
+   "name": "민트 1진",
+   "gain": 0.14585555555555563,
+   "wins": 3,
+   "seconds": 131.52,
+   "rank": 175
+  },
+  {
+   "key": "cheerdandelion:2",
+   "name": "응원단 민들레 2진",
+   "gain": 0.1456888888888889,
+   "wins": 3,
+   "seconds": 131.57000000000002,
+   "rank": 176
+  },
+  {
+   "key": "blue:2",
+   "name": "블루 2진",
+   "gain": 0.14540000000000006,
+   "wins": 3,
+   "seconds": 131.65666666666667,
+   "rank": 177
+  },
+  {
+   "key": "orange:1",
+   "name": "오렌지 1진",
+   "gain": 0.1446222222222223,
+   "wins": 3,
+   "seconds": 131.89,
+   "rank": 178
+  },
+  {
+   "key": "ribbonorange:1",
+   "name": "리본 오렌지 1진",
+   "gain": 0.14344444444444449,
+   "wins": 3,
+   "seconds": 132.24333333333334,
+   "rank": 179
+  },
+  {
+   "key": "fern:2",
+   "name": "펀 2진",
+   "gain": 0.14243333333333333,
+   "wins": 3,
+   "seconds": 132.54666666666665,
+   "rank": 180
+  },
+  {
+   "key": "rhythmpink:3",
+   "name": "리듬 핑크 3진",
+   "gain": 0.1416666666666666,
+   "wins": 3,
+   "seconds": 132.77666666666667,
+   "rank": 181
+  },
+  {
+   "key": "charcoal:2",
+   "name": "차콜 2진",
+   "gain": 0.14151111111111123,
+   "wins": 3,
+   "seconds": 132.82333333333335,
+   "rank": 182
+  },
+  {
+   "key": "appleblossom:2",
+   "name": "애플 블로섬 2진",
+   "gain": 0.14070000000000005,
+   "wins": 3,
+   "seconds": 133.06666666666666,
+   "rank": 183
+  },
+  {
+   "key": "iridescent:1",
+   "name": "이리드 1진",
+   "gain": 0.13892222222222225,
+   "wins": 3,
+   "seconds": 133.6,
+   "rank": 184
+  },
+  {
+   "key": "hotpink:2",
+   "name": "핫 핑크 2진",
+   "gain": 0.13658888888888895,
+   "wins": 3,
+   "seconds": 134.29999999999998,
+   "rank": 185
+  },
+  {
+   "key": "raspberry:1",
+   "name": "라즈베리 1진",
+   "gain": 0.1365222222222222,
+   "wins": 3,
+   "seconds": 134.32000000000002,
+   "rank": 186
+  },
+  {
+   "key": "cheerdandelion:1",
+   "name": "응원단 민들레 1진",
+   "gain": 0.1352555555555556,
+   "wins": 3,
+   "seconds": 134.70000000000002,
+   "rank": 187
+  },
+  {
+   "key": "indigo:2",
+   "name": "인디고 2진",
+   "gain": 0.13432222222222223,
+   "wins": 3,
+   "seconds": 134.98,
+   "rank": 188
+  },
+  {
+   "key": "brown:3:talents",
+   "name": "브라운 3진 (풀본능 기준)",
+   "gain": 0.1309222222222223,
+   "wins": 3,
+   "seconds": 136,
+   "rank": 189
+  },
+  {
+   "key": "sea:1",
+   "name": "씨 1진",
+   "gain": 0.1305222222222223,
+   "wins": 3,
+   "seconds": 136.12,
+   "rank": 190
+  },
+  {
+   "key": "ribbonchart:2",
+   "name": "리본 샤트 2진",
+   "gain": 0.12992222222222227,
+   "wins": 3,
+   "seconds": 136.3,
+   "rank": 191
+  },
+  {
+   "key": "plum:3",
+   "name": "플럼 3진",
+   "gain": 0.12888888888888883,
+   "wins": 3,
+   "seconds": 136.61,
+   "rank": 192
+  },
+  {
+   "key": "silver:2",
+   "name": "실버 2진",
+   "gain": 0.12822222222222224,
+   "wins": 3,
+   "seconds": 136.81,
+   "rank": 193
+  },
+  {
+   "key": "fern:1",
+   "name": "펀 1진",
+   "gain": 0.12636666666666665,
+   "wins": 3,
+   "seconds": 137.36666666666667,
+   "rank": 194
+  },
+  {
+   "key": "iridescent:2",
+   "name": "이리드 2진",
+   "gain": 0.12566666666666673,
+   "wins": 3,
+   "seconds": 137.57666666666668,
+   "rank": 195
+  },
+  {
+   "key": "lime:2",
+   "name": "라임 2진",
+   "gain": 0.12128888888888893,
+   "wins": 3,
+   "seconds": 138.89000000000001,
+   "rank": 196
+  },
+  {
+   "key": "clover:1",
+   "name": "클로버 1진",
+   "gain": 0.12076666666666669,
+   "wins": 3,
+   "seconds": 139.04666666666665,
+   "rank": 197
+  },
+  {
+   "key": "forest:3",
+   "name": "포레스트 3진",
+   "gain": 0.11840000000000006,
+   "wins": 3,
+   "seconds": 139.75666666666666,
+   "rank": 198
+  },
+  {
+   "key": "peach:3",
+   "name": "피치 3진",
+   "gain": 0.1176222222222223,
+   "wins": 3,
+   "seconds": 139.98999999999998,
+   "rank": 199
+  },
+  {
+   "key": "plum:2",
+   "name": "플럼 2진",
+   "gain": 0.11644444444444442,
+   "wins": 3,
+   "seconds": 140.34333333333333,
+   "rank": 200
+  },
+  {
+   "key": "midnight:1",
+   "name": "미드나잇 1진",
+   "gain": 0.11552222222222223,
+   "wins": 3,
+   "seconds": 140.62,
+   "rank": 201
+  },
+  {
+   "key": "maroon:1",
+   "name": "마룬 1진",
+   "gain": 0.1153777777777778,
+   "wins": 3,
+   "seconds": 140.66333333333333,
+   "rank": 202
+  },
+  {
+   "key": "forest:3:talents",
+   "name": "포레스트 3진 (풀본능)",
+   "gain": 0.11517777777777789,
+   "wins": 3,
+   "seconds": 140.72333333333333,
+   "rank": 203
+  },
+  {
+   "key": "indigo:1",
+   "name": "인디고 1진",
+   "gain": 0.11476666666666675,
+   "wins": 3,
+   "seconds": 140.84666666666666,
+   "rank": 204
+  },
+  {
+   "key": "beige:3:talents",
+   "name": "베이지 3진 (풀본능 기준)",
+   "gain": 0.11406666666666669,
+   "wins": 3,
+   "seconds": 141.05666666666664,
+   "rank": 205
+  },
+  {
+   "key": "green:2",
+   "name": "그린 2진",
+   "gain": 0.113888888888889,
+   "wins": 3,
+   "seconds": 141.10999999999999,
+   "rank": 206
+  },
+  {
+   "key": "black:3",
+   "name": "블랙 3진",
+   "gain": 0.11352222222222223,
+   "wins": 3,
+   "seconds": 141.22,
+   "rank": 207
+  },
+  {
+   "key": "babypink:1",
+   "name": "베이비 핑크 1진",
+   "gain": 0.11195555555555559,
+   "wins": 3,
+   "seconds": 141.69,
+   "rank": 208
+  },
+  {
+   "key": "kendonavy:3",
+   "name": "검도 네이비 3진",
+   "gain": 0.10955555555555556,
+   "wins": 3,
+   "seconds": 142.41,
+   "rank": 209
+  },
+  {
+   "key": "shadow:1",
+   "name": "섀도 1진",
+   "gain": 0.10858888888888892,
+   "wins": 3,
+   "seconds": 142.70000000000002,
+   "rank": 210
+  },
+  {
+   "key": "ruby:3:talents",
+   "name": "루비 3진 (풀본능)",
+   "gain": 0.10837777777777784,
+   "wins": 3,
+   "seconds": 142.76333333333332,
+   "rank": 211
+  },
+  {
+   "key": "moonstone:1",
+   "name": "문스 1진",
+   "gain": 0.10836666666666672,
+   "wins": 3,
+   "seconds": 142.76666666666668,
+   "rank": 212
+  },
+  {
+   "key": "midnight:2",
+   "name": "미드나잇 2진",
+   "gain": 0.10711111111111123,
+   "wins": 3,
+   "seconds": 143.14333333333332,
+   "rank": 213
+  },
+  {
+   "key": "navy:3",
+   "name": "네이비 3진",
+   "gain": 0.10699999999999998,
+   "wins": 3,
+   "seconds": 143.17666666666665,
+   "rank": 214
+  },
+  {
+   "key": "saffron:1",
+   "name": "사프 1진",
+   "gain": 0.10358888888888895,
+   "wins": 3,
+   "seconds": 144.20000000000002,
+   "rank": 215
+  },
+  {
+   "key": "lava:2",
+   "name": "라바 2진",
+   "gain": 0.10233333333333339,
+   "wins": 3,
+   "seconds": 144.57666666666668,
+   "rank": 216
+  },
+  {
+   "key": "plum:1",
+   "name": "플럼 1진",
+   "gain": 0.1009222222222222,
+   "wins": 3,
+   "seconds": 145,
+   "rank": 217
+  },
+  {
+   "key": "hotpink:1",
+   "name": "핫 핑크 1진",
+   "gain": 0.09762222222222235,
+   "wins": 3,
+   "seconds": 145.99,
+   "rank": 218
+  },
+  {
+   "key": "aqua:3:talents",
+   "name": "아쿠아 3진 (풀본능 기준)",
+   "gain": 0.09692222222222235,
+   "wins": 3,
+   "seconds": 146.20000000000002,
+   "rank": 219
+  },
+  {
+   "key": "cobalt:3:talents",
+   "name": "코발트 3진 (풀본능 기준)",
+   "gain": 0.09596666666666669,
+   "wins": 3,
+   "seconds": 146.48666666666668,
+   "rank": 220
+  },
+  {
+   "key": "coral:1",
+   "name": "코랄 1진",
+   "gain": 0.09233333333333345,
+   "wins": 3,
+   "seconds": 147.57666666666665,
+   "rank": 221
+  },
+  {
+   "key": "tan:3",
+   "name": "탄 3진",
+   "gain": 0.08914444444444454,
+   "wins": 3,
+   "seconds": 148.53333333333333,
+   "rank": 222
+  },
+  {
+   "key": "platinum:2",
+   "name": "플래티넘 2진",
+   "gain": 0.08740000000000014,
+   "wins": 3,
+   "seconds": 149.05666666666664,
+   "rank": 223
+  },
+  {
+   "key": "jade:2",
+   "name": "제이드 2진",
+   "gain": 0.0851444444444444,
+   "wins": 3,
+   "seconds": 149.73333333333332,
+   "rank": 224
+  },
+  {
+   "key": "carmine:1",
+   "name": "카민 1진",
+   "gain": 0.08454444444444453,
+   "wins": 3,
+   "seconds": 149.91333333333333,
+   "rank": 225
+  },
+  {
+   "key": "sage:2",
+   "name": "세이지 2진",
+   "gain": 0.08351111111111116,
+   "wins": 3,
+   "seconds": 150.22333333333333,
+   "rank": 226
+  },
+  {
+   "key": "acid:2",
+   "name": "애시드 2진",
+   "gain": 0.08266666666666667,
+   "wins": 3,
+   "seconds": 150.47666666666666,
+   "rank": 227
+  },
+  {
+   "key": "garnet:1",
+   "name": "가넷 1진",
+   "gain": 0.08121111111111119,
+   "wins": 3,
+   "seconds": 150.91333333333333,
+   "rank": 228
+  },
+  {
+   "key": "coral:2",
+   "name": "코랄 2진",
+   "gain": 0.08121111111111112,
+   "wins": 3,
+   "seconds": 150.91333333333333,
+   "rank": 228
+  },
+  {
+   "key": "cerulean:1",
+   "name": "세룰 1진",
+   "gain": 0.08095555555555552,
+   "wins": 3,
+   "seconds": 150.99,
+   "rank": 230
+  },
+  {
+   "key": "blue:1",
+   "name": "블루 1진",
+   "gain": 0.08051111111111113,
+   "wins": 3,
+   "seconds": 151.12333333333333,
+   "rank": 231
+  },
+  {
+   "key": "hacienda:3:talents",
+   "name": "하시엔다 3진 (풀본능 기준)",
+   "gain": 0.0781444444444445,
+   "wins": 3,
+   "seconds": 151.83333333333331,
+   "rank": 232
+  },
+  {
+   "key": "rose:2",
+   "name": "로즈 2진",
+   "gain": 0.07730000000000008,
+   "wins": 3,
+   "seconds": 152.08666666666667,
+   "rank": 233
+  },
+  {
+   "key": "sage:1",
+   "name": "세이지 1진",
+   "gain": 0.07040000000000009,
+   "wins": 3,
+   "seconds": 154.15666666666667,
+   "rank": 234
+  },
+  {
+   "key": "beige:3",
+   "name": "베이지 3진",
+   "gain": 0.06984444444444445,
+   "wins": 3,
+   "seconds": 154.32333333333335,
+   "rank": 235
+  },
+  {
+   "key": "darklilac:1",
+   "name": "다크 라일락 1진",
+   "gain": 0.06836666666666669,
+   "wins": 3,
+   "seconds": 154.76666666666665,
+   "rank": 236
+  },
+  {
+   "key": "yellow:1",
+   "name": "옐로우 1진",
+   "gain": 0.06758888888888892,
+   "wins": 3,
+   "seconds": 155,
+   "rank": 237
+  },
+  {
+   "key": "aquamarine:2",
+   "name": "아쿠아마린 2진",
+   "gain": 0.06628888888888891,
+   "wins": 3,
+   "seconds": 155.39,
+   "rank": 238
+  },
+  {
+   "key": "lime:1",
+   "name": "라임 1진",
+   "gain": 0.06288888888888892,
+   "wins": 3,
+   "seconds": 156.41,
+   "rank": 239
+  },
+  {
+   "key": "silver:1",
+   "name": "실버 1진",
+   "gain": 0.06025555555555551,
+   "wins": 3,
+   "seconds": 157.20000000000002,
+   "rank": 240
+  },
+  {
+   "key": "crisp:1",
+   "name": "크리스프 1진",
+   "gain": 0.05755555555555566,
+   "wins": 3,
+   "seconds": 158.01,
+   "rank": 241
+  },
+  {
+   "key": "verdigris:3",
+   "name": "베르디그리 3진",
+   "gain": 0.05707777777777778,
+   "wins": 3,
+   "seconds": 158.15333333333334,
+   "rank": 242
+  },
+  {
+   "key": "ribbonchart:1",
+   "name": "리본 샤트 1진",
+   "gain": 0.05688888888888891,
+   "wins": 3,
+   "seconds": 158.21,
+   "rank": 243
+  },
+  {
+   "key": "olive:3",
+   "name": "올리브 3진",
+   "gain": 0.056588888888888945,
+   "wins": 3,
+   "seconds": 158.30000000000004,
+   "rank": 244
+  },
+  {
+   "key": "darklilac:2",
+   "name": "다크 라일락 2진",
+   "gain": 0.05539999999999997,
+   "wins": 3,
+   "seconds": 158.65666666666667,
+   "rank": 245
+  },
+  {
+   "key": "maple:1",
+   "name": "메이플 1진",
+   "gain": 0.05487777777777788,
+   "wins": 3,
+   "seconds": 158.8133333333333,
+   "rank": 246
+  },
+  {
+   "key": "candy:2",
+   "name": "캔디 2진",
+   "gain": 0.05466666666666679,
+   "wins": 3,
+   "seconds": 158.87666666666667,
+   "rank": 247
+  },
+  {
+   "key": "forest:2",
+   "name": "포레스트 2진",
+   "gain": 0.054044444444444416,
+   "wins": 3,
+   "seconds": 159.06333333333336,
+   "rank": 248
+  },
+  {
+   "key": "crisp:2",
+   "name": "크리스프 2진",
+   "gain": 0.05402222222222234,
+   "wins": 3,
+   "seconds": 159.07000000000002,
+   "rank": 249
+  },
+  {
+   "key": "royalblue:2",
+   "name": "로열 블루 2진",
+   "gain": 0.05387777777777784,
+   "wins": 3,
+   "seconds": 159.11333333333332,
+   "rank": 250
+  },
+  {
+   "key": "magenta:1",
+   "name": "마젠타 1진",
+   "gain": 0.052922222222222315,
+   "wins": 3,
+   "seconds": 159.4,
+   "rank": 251
+  },
+  {
+   "key": "mintcyan:3",
+   "name": "민트시안 3진",
+   "gain": 0.052922222222222315,
+   "wins": 3,
+   "seconds": 159.4,
+   "rank": 251
+  },
+  {
+   "key": "crimson:2",
+   "name": "크림슨 2진",
+   "gain": 0.05176666666666674,
+   "wins": 3,
+   "seconds": 159.74666666666667,
+   "rank": 253
+  },
+  {
+   "key": "acid:1",
+   "name": "애시드 1진",
+   "gain": 0.04962222222222231,
+   "wins": 3,
+   "seconds": 160.39,
+   "rank": 254
+  },
+  {
+   "key": "cobalt:3",
+   "name": "코발트 3진",
+   "gain": 0.045955555555555604,
+   "wins": 3,
+   "seconds": 161.49,
+   "rank": 255
+  },
+  {
+   "key": "scarlet:3",
+   "name": "스칼렛 3진",
+   "gain": 0.04525555555555546,
+   "wins": 3,
+   "seconds": 161.70000000000002,
+   "rank": 256
+  },
+  {
+   "key": "navy:2",
+   "name": "네이비 2진",
+   "gain": 0.044966666666666745,
+   "wins": 3,
+   "seconds": 161.78666666666666,
+   "rank": 257
+  },
+  {
+   "key": "babyblue:2",
+   "name": "베이비 블루 2진",
+   "gain": 0.04444444444444443,
+   "wins": 3,
+   "seconds": 161.94333333333333,
+   "rank": 258
+  },
+  {
+   "key": "aqua:3",
+   "name": "아쿠아 3진",
+   "gain": 0.04362222222222223,
+   "wins": 3,
+   "seconds": 162.19,
+   "rank": 259
+  },
+  {
+   "key": "yellow:2",
+   "name": "옐로우 2진",
+   "gain": 0.043400000000000105,
+   "wins": 3,
+   "seconds": 162.25666666666666,
+   "rank": 260
+  },
+  {
+   "key": "platinum:1",
+   "name": "플래티넘 1진",
+   "gain": 0.04258888888888901,
+   "wins": 3,
+   "seconds": 162.5,
+   "rank": 261
+  },
+  {
+   "key": "maple:2",
+   "name": "메이플 2진",
+   "gain": 0.04184444444444443,
+   "wins": 3,
+   "seconds": 162.72333333333336,
+   "rank": 262
+  },
+  {
+   "key": "expressblue:1",
+   "name": "특급 블루 1진",
+   "gain": 0.040733333333333434,
+   "wins": 3,
+   "seconds": 163.05666666666664,
+   "rank": 263
+  },
+  {
+   "key": "cherry:3",
+   "name": "체리 3진",
+   "gain": 0.04058888888888893,
+   "wins": 3,
+   "seconds": 163.1,
+   "rank": 264
+  },
+  {
+   "key": "ruby:3",
+   "name": "루비 3진",
+   "gain": 0.040444444444444505,
+   "wins": 3,
+   "seconds": 163.14333333333335,
+   "rank": 265
+  },
+  {
+   "key": "cooper:3",
+   "name": "쿠퍼 3진",
+   "gain": 0.0404333333333334,
+   "wins": 3,
+   "seconds": 163.14666666666665,
+   "rank": 266
+  },
+  {
+   "key": "fusioncream:2",
+   "name": "퓨전 크림 2진",
+   "gain": 0.0404111111111111,
+   "wins": 3,
+   "seconds": 163.15333333333334,
+   "rank": 267
+  },
+  {
+   "key": "red:3",
+   "name": "레드 3진",
+   "gain": 0.04036666666666674,
+   "wins": 3,
+   "seconds": 163.16666666666666,
+   "rank": 268
+  },
+  {
+   "key": "pearl:2",
+   "name": "펄 2진",
+   "gain": 0.04036666666666674,
+   "wins": 3,
+   "seconds": 163.16666666666666,
+   "rank": 268
+  },
+  {
+   "key": "green:1",
+   "name": "그린 1진",
+   "gain": 0.04017777777777787,
+   "wins": 3,
+   "seconds": 163.22333333333333,
+   "rank": 270
+  },
+  {
+   "key": "verdigris:3:talents",
+   "name": "베르디그리 3진 (풀본능)",
+   "gain": 0.03958888888888882,
+   "wins": 3,
+   "seconds": 163.4,
+   "rank": 271
+  },
+  {
+   "key": "hacienda:3",
+   "name": "하시엔다 3진",
+   "gain": 0.0394777777777778,
+   "wins": 3,
+   "seconds": 163.43333333333334,
+   "rank": 272
+  },
+  {
+   "key": "crimson:1",
+   "name": "크림슨 1진",
+   "gain": 0.03914444444444457,
+   "wins": 3,
+   "seconds": 163.53333333333333,
+   "rank": 273
+  },
+  {
+   "key": "expressblue:2",
+   "name": "특급 블루 2진",
+   "gain": 0.03891111111111112,
+   "wins": 3,
+   "seconds": 163.60333333333332,
+   "rank": 274
+  },
+  {
+   "key": "aquamarine:1",
+   "name": "아쿠아마린 1진",
+   "gain": 0.03837777777777792,
+   "wins": 3,
+   "seconds": 163.76333333333332,
+   "rank": 275
+  },
+  {
+   "key": "rose:1",
+   "name": "로즈 1진",
+   "gain": 0.03832222222222237,
+   "wins": 3,
+   "seconds": 163.78,
+   "rank": 276
+  },
+  {
+   "key": "peach:2",
+   "name": "피치 2진",
+   "gain": 0.038177777777777866,
+   "wins": 3,
+   "seconds": 163.82333333333335,
+   "rank": 277
+  },
+  {
+   "key": "turquoise:2",
+   "name": "터콰이즈 2진",
+   "gain": 0.036777777777777874,
+   "wins": 3,
+   "seconds": 164.24333333333334,
+   "rank": 278
+  },
+  {
+   "key": "hacienda:1",
+   "name": "하시엔다 1진",
+   "gain": 0.0356222222222223,
+   "wins": 3,
+   "seconds": 164.59,
+   "rank": 279
+  },
+  {
+   "key": "denim:1",
+   "name": "데님 1진",
+   "gain": 0.0354000000000001,
+   "wins": 3,
+   "seconds": 164.65666666666667,
+   "rank": 280
+  },
+  {
+   "key": "purple:2",
+   "name": "퍼플 2진",
+   "gain": 0.03492222222222222,
+   "wins": 3,
+   "seconds": 164.79999999999998,
+   "rank": 281
+  },
+  {
+   "key": "lapis:1",
+   "name": "라피스 1진",
+   "gain": 0.0337666666666668,
+   "wins": 3,
+   "seconds": 165.14666666666665,
+   "rank": 282
+  },
+  {
+   "key": "lightcream:3:talents",
+   "name": "라이트 크림 3진 (풀본능)",
+   "gain": 0.0337444444444445,
+   "wins": 3,
+   "seconds": 165.15333333333334,
+   "rank": 283
+  },
+  {
+   "key": "lapis:2",
+   "name": "라피스 2진",
+   "gain": 0.03358888888888889,
+   "wins": 3,
+   "seconds": 165.2,
+   "rank": 284
+  },
+  {
+   "key": "periwinkle:1",
+   "name": "페리 1진",
+   "gain": 0.03346666666666668,
+   "wins": 3,
+   "seconds": 165.23666666666668,
+   "rank": 285
+  },
+  {
+   "key": "onyx:3",
+   "name": "오닉스 3진",
+   "gain": 0.03339999999999995,
+   "wins": 3,
+   "seconds": 165.25666666666666,
+   "rank": 286
+  },
+  {
+   "key": "beige:2",
+   "name": "베이지 2진",
+   "gain": 0.0327000000000001,
+   "wins": 3,
+   "seconds": 165.46666666666667,
+   "rank": 287
+  },
+  {
+   "key": "azure:2",
+   "name": "애저 2진",
+   "gain": 0.03125555555555567,
+   "wins": 3,
+   "seconds": 165.9,
+   "rank": 288
+  },
+  {
+   "key": "teal:1",
+   "name": "틸 1진",
+   "gain": 0.029777777777777754,
+   "wins": 3,
+   "seconds": 166.34333333333333,
+   "rank": 289
+  },
+  {
+   "key": "denim:2",
+   "name": "데님 2진",
+   "gain": 0.029588888888888887,
+   "wins": 3,
+   "seconds": 166.4,
+   "rank": 290
+  },
+  {
+   "key": "hacienda:2",
+   "name": "하시엔다 2진",
+   "gain": 0.02917777777777782,
+   "wins": 3,
+   "seconds": 166.52333333333334,
+   "rank": 291
+  },
+  {
+   "key": "flame:3",
+   "name": "플레임 3진",
+   "gain": 0.028955555555555623,
+   "wins": 3,
+   "seconds": 166.59,
+   "rank": 292
+  },
+  {
+   "key": "ruby:2",
+   "name": "루비 2진",
+   "gain": 0.028522222222222265,
+   "wins": 3,
+   "seconds": 166.72,
+   "rank": 293
+  },
+  {
+   "key": "slate:3:talents",
+   "name": "슬레이트 3진 (풀본능 기준)",
+   "gain": 0.0283666666666668,
+   "wins": 3,
+   "seconds": 166.76666666666665,
+   "rank": 294
+  },
+  {
+   "key": "bittersweet:2",
+   "name": "그레이프프루트 펄프 2진",
+   "gain": 0.028111111111111125,
+   "wins": 3,
+   "seconds": 166.84333333333333,
+   "rank": 295
+  },
+  {
+   "key": "babyblue:1",
+   "name": "베이비 블루 1진",
+   "gain": 0.02795555555555551,
+   "wins": 3,
+   "seconds": 166.89,
+   "rank": 296
+  },
+  {
+   "key": "tangerine:2",
+   "name": "탠저린 2진",
+   "gain": 0.027099999999999975,
+   "wins": 3,
+   "seconds": 167.14666666666668,
+   "rank": 297
+  },
+  {
+   "key": "marchyellow:1",
+   "name": "행진 옐로 1진",
+   "gain": 0.027000000000000135,
+   "wins": 3,
+   "seconds": 167.17666666666665,
+   "rank": 298
+  },
+  {
+   "key": "forest:1",
+   "name": "포레스트 1진",
+   "gain": 0.02670000000000002,
+   "wins": 3,
+   "seconds": 167.26666666666668,
+   "rank": 299
+  },
+  {
+   "key": "anchorgrey:2",
+   "name": "앵커 그레이 2진",
+   "gain": 0.026577777777777884,
+   "wins": 3,
+   "seconds": 167.3033333333333,
+   "rank": 300
+  },
+  {
+   "key": "alchemypurple:3",
+   "name": "연금 퍼플 3진",
+   "gain": 0.026555555555555665,
+   "wins": 3,
+   "seconds": 167.31,
+   "rank": 301
+  },
+  {
+   "key": "lava:1",
+   "name": "라바 1진",
+   "gain": 0.02643333333333338,
+   "wins": 3,
+   "seconds": 167.34666666666666,
+   "rank": 302
+  },
+  {
+   "key": "kendonavy:2",
+   "name": "검도 네이비 2진",
+   "gain": 0.02628888888888888,
+   "wins": 3,
+   "seconds": 167.39000000000001,
+   "rank": 303
+  },
+  {
+   "key": "ruby:1",
+   "name": "루비 1진",
+   "gain": 0.025288888888888843,
+   "wins": 3,
+   "seconds": 167.69,
+   "rank": 304
+  },
+  {
+   "key": "olive:2",
+   "name": "올리브 2진",
+   "gain": 0.024488888888888855,
+   "wins": 3,
+   "seconds": 167.93,
+   "rank": 305
+  },
+  {
+   "key": "royalblue:1",
+   "name": "로열 블루 1진",
+   "gain": 0.02440000000000005,
+   "wins": 3,
+   "seconds": 167.95666666666668,
+   "rank": 306
+  },
+  {
+   "key": "cream:1",
+   "name": "크림 1진",
+   "gain": 0.02414444444444445,
+   "wins": 3,
+   "seconds": 168.03333333333333,
+   "rank": 307
+  },
+  {
+   "key": "jade:1",
+   "name": "제이드 1진",
+   "gain": 0.02373333333333331,
+   "wins": 3,
+   "seconds": 168.15666666666667,
+   "rank": 308
+  },
+  {
+   "key": "azure:1",
+   "name": "애저 1진",
+   "gain": 0.022733333333333345,
+   "wins": 3,
+   "seconds": 168.45666666666668,
+   "rank": 309
+  },
+  {
+   "key": "black:2",
+   "name": "블랙 2진",
+   "gain": 0.022555555555555662,
+   "wins": 3,
+   "seconds": 168.51,
+   "rank": 310
+  },
+  {
+   "key": "verdigris:2",
+   "name": "베르디그리 2진",
+   "gain": 0.02211111111111112,
+   "wins": 3,
+   "seconds": 168.64333333333332,
+   "rank": 311
+  },
+  {
+   "key": "brown:3",
+   "name": "브라운 3진",
+   "gain": 0.021544444444444588,
+   "wins": 3,
+   "seconds": 168.81333333333336,
+   "rank": 312
+  },
+  {
+   "key": "burgundy:2",
+   "name": "버건디 2진",
+   "gain": 0.02151111111111126,
+   "wins": 3,
+   "seconds": 168.82333333333332,
+   "rank": 313
+  },
+  {
+   "key": "butter:1",
+   "name": "버터 1진",
+   "gain": 0.020411111111111158,
+   "wins": 3,
+   "seconds": 169.15333333333334,
+   "rank": 314
+  },
+  {
+   "key": "cobalt:1",
+   "name": "코발트 1진",
+   "gain": 0.020399999999999974,
+   "wins": 3,
+   "seconds": 169.15666666666667,
+   "rank": 315
+  },
+  {
+   "key": "herbmint:3",
+   "name": "허브 민트 3진",
+   "gain": 0.019577777777777767,
+   "wins": 3,
+   "seconds": 169.40333333333334,
+   "rank": 316
+  },
+  {
+   "key": "cream:2",
+   "name": "크림 2진",
+   "gain": 0.018855555555555552,
+   "wins": 3,
+   "seconds": 169.61999999999998,
+   "rank": 317
+  },
+  {
+   "key": "onyx:1",
+   "name": "오닉스 1진",
+   "gain": 0.018822222222222223,
+   "wins": 3,
+   "seconds": 169.63000000000002,
+   "rank": 318
+  },
+  {
+   "key": "anchorgrey:1",
+   "name": "앵커 그레이 1진",
+   "gain": 0.01877777777777771,
+   "wins": 3,
+   "seconds": 169.64333333333335,
+   "rank": 319
+  },
+  {
+   "key": "white:2",
+   "name": "화이트 2진",
+   "gain": 0.018700000000000088,
+   "wins": 3,
+   "seconds": 169.66666666666666,
+   "rank": 320
+  },
+  {
+   "key": "white:1",
+   "name": "화이트 1진",
+   "gain": 0.018588888888888915,
+   "wins": 3,
+   "seconds": 169.7,
+   "rank": 321
+  },
+  {
+   "key": "smoke:3",
+   "name": "스모크 3진",
+   "gain": 0.018366666666666642,
+   "wins": 3,
+   "seconds": 169.76666666666665,
+   "rank": 322
+  },
+  {
+   "key": "slate:3",
+   "name": "슬레이트 3진",
+   "gain": 0.018211111111111178,
+   "wins": 3,
+   "seconds": 169.81333333333333,
+   "rank": 323
+  },
+  {
+   "key": "purple:1",
+   "name": "퍼플 1진",
+   "gain": 0.01762222222222228,
+   "wins": 3,
+   "seconds": 169.98999999999998,
+   "rank": 324
+  },
+  {
+   "key": "pink:1",
+   "name": "핑크 1진",
+   "gain": 0.016877777777777842,
+   "wins": 3,
+   "seconds": 170.21333333333334,
+   "rank": 325
+  },
+  {
+   "key": "aqua:1",
+   "name": "아쿠아 1진",
+   "gain": 0.01618888888888888,
+   "wins": 3,
+   "seconds": 170.42,
+   "rank": 326
+  },
+  {
+   "key": "navy:1",
+   "name": "네이비 1진",
+   "gain": 0.015922222222222244,
+   "wins": 3,
+   "seconds": 170.5,
+   "rank": 327
+  },
+  {
+   "key": "appleblossom:1",
+   "name": "애플 블로섬 1진",
+   "gain": 0.015622222222222351,
+   "wins": 3,
+   "seconds": 170.59,
+   "rank": 328
+  },
+  {
+   "key": "slate:2",
+   "name": "슬레이트 2진",
+   "gain": 0.014777777777777853,
+   "wins": 3,
+   "seconds": 170.84333333333333,
+   "rank": 329
+  },
+  {
+   "key": "iron:2",
+   "name": "아이언 2진",
+   "gain": 0.01458888888888891,
+   "wins": 3,
+   "seconds": 170.9,
+   "rank": 330
+  },
+  {
+   "key": "bittersweet:1",
+   "name": "그레이프프루트 펄프 1진",
+   "gain": 0.014477777777777737,
+   "wins": 3,
+   "seconds": 170.9333333333333,
+   "rank": 331
+  },
+  {
+   "key": "mustard:2",
+   "name": "머스터드 2진",
+   "gain": 0.01411111111111111,
+   "wins": 3,
+   "seconds": 171.04333333333332,
+   "rank": 332
+  },
+  {
+   "key": "celadon:2",
+   "name": "셀라 2진",
+   "gain": 0.013188888888888917,
+   "wins": 3,
+   "seconds": 171.32000000000002,
+   "rank": 333
+  },
+  {
+   "key": "cooper:1",
+   "name": "쿠퍼 1진",
+   "gain": 0.013077777777777891,
+   "wins": 3,
+   "seconds": 171.35333333333332,
+   "rank": 334
+  },
+  {
+   "key": "spintoprainbow:3",
+   "name": "팽이 레인보우 3진",
+   "gain": 0.01292222222222228,
+   "wins": 3,
+   "seconds": 171.4,
+   "rank": 335
+  },
+  {
+   "key": "batamber:2",
+   "name": "야구 앰버 2진",
+   "gain": 0.012811111111111106,
+   "wins": 3,
+   "seconds": 171.4333333333333,
+   "rank": 336
+  },
+  {
+   "key": "batamber:1",
+   "name": "야구 앰버 1진",
+   "gain": 0.012811111111111106,
+   "wins": 3,
+   "seconds": 171.4333333333333,
+   "rank": 336
+  },
+  {
+   "key": "aqua:2",
+   "name": "아쿠아 2진",
+   "gain": 0.01200000000000001,
+   "wins": 3,
+   "seconds": 171.67666666666665,
+   "rank": 338
+  },
+  {
+   "key": "butter:2",
+   "name": "버터 2진",
+   "gain": 0.01177777777777774,
+   "wins": 3,
+   "seconds": 171.74333333333334,
+   "rank": 339
+  },
+  {
+   "key": "dandelion:1",
+   "name": "민들레 1진",
+   "gain": 0.011666666666666714,
+   "wins": 3,
+   "seconds": 171.77666666666664,
+   "rank": 340
+  },
+  {
+   "key": "peach:1",
+   "name": "피치 1진",
+   "gain": 0.011366666666666672,
+   "wins": 3,
+   "seconds": 171.86666666666667,
+   "rank": 341
+  },
+  {
+   "key": "tangerine:1",
+   "name": "탠저린 1진",
+   "gain": 0.011255555555555649,
+   "wins": 3,
+   "seconds": 171.9,
+   "rank": 342
+  },
+  {
+   "key": "celadon:3",
+   "name": "셀라 3진",
+   "gain": 0.011155555555555585,
+   "wins": 3,
+   "seconds": 171.92999999999998,
+   "rank": 343
+  },
+  {
+   "key": "fusioncream:1",
+   "name": "퓨전 크림 1진",
+   "gain": 0.011111111111111146,
+   "wins": 3,
+   "seconds": 171.9433333333333,
+   "rank": 344
+  },
+  {
+   "key": "smoke:1",
+   "name": "스모크 1진",
+   "gain": 0.010477777777777883,
+   "wins": 3,
+   "seconds": 172.13333333333333,
+   "rank": 345
+  },
+  {
+   "key": "smoke:2",
+   "name": "스모크 2진",
+   "gain": 0.010477777777777883,
+   "wins": 3,
+   "seconds": 172.13333333333333,
+   "rank": 345
+  },
+  {
+   "key": "violet:3:talents",
+   "name": "바이올 3진 (풀본능 기준)",
+   "gain": 0.010222222222222355,
+   "wins": 3,
+   "seconds": 172.21000000000004,
+   "rank": 347
+  },
+  {
+   "key": "pink:2",
+   "name": "핑크 2진",
+   "gain": 0.009177777777777877,
+   "wins": 3,
+   "seconds": 172.5233333333333,
+   "rank": 348
+  },
+  {
+   "key": "brick:1",
+   "name": "브릭 1진",
+   "gain": 0.008033333333333411,
+   "wins": 3,
+   "seconds": 172.86666666666667,
+   "rank": 349
+  },
+  {
+   "key": "violet:3",
+   "name": "바이올 3진",
+   "gain": 0.007844444444444468,
+   "wins": 3,
+   "seconds": 172.92333333333332,
+   "rank": 350
+  },
+  {
+   "key": "herbmint:1",
+   "name": "허브 민트 1진",
+   "gain": 0.006766666666666661,
+   "wins": 3,
+   "seconds": 173.24666666666667,
+   "rank": 351
+  },
+  {
+   "key": "drumscarlet:2",
+   "name": "군악 스칼렛 2진",
+   "gain": 0.0062555555555555325,
+   "wins": 3,
+   "seconds": 173.4,
+   "rank": 352
+  },
+  {
+   "key": "mintcyan:2",
+   "name": "민트시안 2진",
+   "gain": 0.005888888888888906,
+   "wins": 3,
+   "seconds": 173.51,
+   "rank": 353
+  },
+  {
+   "key": "slate:1",
+   "name": "슬레이트 1진",
+   "gain": 0.005400000000000071,
+   "wins": 3,
+   "seconds": 173.65666666666667,
+   "rank": 354
+  },
+  {
+   "key": "shotguntan:2",
+   "name": "샷건 탄 2진",
+   "gain": 0.004888888888888869,
+   "wins": 3,
+   "seconds": 173.80999999999997,
+   "rank": 355
+  },
+  {
+   "key": "celadon:1",
+   "name": "셀라 1진",
+   "gain": 0.0033999999999999955,
+   "wins": 3,
+   "seconds": 174.25666666666666,
+   "rank": 356
+  },
+  {
+   "key": "ash:1",
+   "name": "애쉬 1진",
+   "gain": 0.0032888888888888967,
+   "wins": 3,
+   "seconds": 174.29,
+   "rank": 357
+  },
+  {
+   "key": "ash:2",
+   "name": "애쉬 2진",
+   "gain": 0.0032888888888888967,
+   "wins": 3,
+   "seconds": 174.29,
+   "rank": 357
+  },
+  {
+   "key": "shotguntan:1",
+   "name": "샷건 탄 1진",
+   "gain": 0.0030222222222222594,
+   "wins": 3,
+   "seconds": 174.37,
+   "rank": 359
+  },
+  {
+   "key": "scarlet:2",
+   "name": "스칼렛 2진",
+   "gain": 0.0030000000000001137,
+   "wins": 3,
+   "seconds": 174.3766666666667,
+   "rank": 360
+  },
+  {
+   "key": "rhythmpink:2",
+   "name": "리듬 핑크 2진",
+   "gain": 0.002666666666666743,
+   "wins": 3,
+   "seconds": 174.4766666666667,
+   "rank": 361
+  },
+  {
+   "key": "drumscarlet:1",
+   "name": "군악 스칼렛 1진",
+   "gain": 0.001888888888888977,
+   "wins": 3,
+   "seconds": 174.71,
+   "rank": 362
+  },
+  {
+   "key": "stonebrown:1",
+   "name": "스톤 브라운 1진",
+   "gain": 0.0005555555555556424,
+   "wins": 3,
+   "seconds": 175.11,
+   "rank": 363
+  },
+  {
+   "key": "iron:1",
+   "name": "아이언 1진",
+   "gain": 0.00003333333333332966,
+   "wins": 3,
+   "seconds": 175.26666666666668,
+   "rank": 364
+  },
+  {
+   "key": "scarlet:1",
+   "name": "스칼렛 1진",
+   "gain": 0,
+   "wins": 3,
+   "seconds": 175.27666666666664,
+   "rank": 365
+  },
+  {
+   "key": "lilac:1",
+   "name": "라일락 1진",
+   "gain": -0.0002666666666665633,
+   "wins": 3,
+   "seconds": 175.35666666666665,
+   "rank": 366
+  },
+  {
+   "key": "beige:1",
+   "name": "베이지 1진",
+   "gain": -0.00041111111111106585,
+   "wins": 3,
+   "seconds": 175.39999999999998,
+   "rank": 367
+  },
+  {
+   "key": "ash:3:talents",
+   "name": "애쉬 3진 (풀본능)",
+   "gain": -0.0008111111111110217,
+   "wins": 3,
+   "seconds": 175.51999999999998,
+   "rank": 368
+  },
+  {
+   "key": "lightcream:3",
+   "name": "라이트 크림 3진",
+   "gain": -0.0011555555555555024,
+   "wins": 3,
+   "seconds": 175.62333333333333,
+   "rank": 369
+  },
+  {
+   "key": "canary:1",
+   "name": "카나리 1진",
+   "gain": -0.0017444444444444003,
+   "wins": 3,
+   "seconds": 175.79999999999998,
+   "rank": 370
+  },
+  {
+   "key": "violet:1",
+   "name": "바이올 1진",
+   "gain": -0.0021222222222222844,
+   "wins": 3,
+   "seconds": 175.91333333333333,
+   "rank": 371
+  },
+  {
+   "key": "violet:2",
+   "name": "바이올 2진",
+   "gain": -0.002377777777777738,
+   "wins": 3,
+   "seconds": 175.99,
+   "rank": 372
+  },
+  {
+   "key": "burgundy:1",
+   "name": "버건디 1진",
+   "gain": -0.0027888888888888777,
+   "wins": 3,
+   "seconds": 176.11333333333334,
+   "rank": 373
+  },
+  {
+   "key": "explorermintcyan:3",
+   "name": "탐사 민트시안 3진",
+   "gain": -0.0028444444444445014,
+   "wins": 3,
+   "seconds": 176.13,
+   "rank": 374
+  },
+  {
+   "key": "candy:1",
+   "name": "캔디 1진",
+   "gain": -0.002966666666666636,
+   "wins": 3,
+   "seconds": 176.16666666666666,
+   "rank": 375
+  },
+  {
+   "key": "flame:1",
+   "name": "플레임 1진",
+   "gain": -0.0036000000000000476,
+   "wins": 3,
+   "seconds": 176.35666666666665,
+   "rank": 376
+  },
+  {
+   "key": "brown:1",
+   "name": "브라운 1진",
+   "gain": -0.0039777777777777095,
+   "wins": 3,
+   "seconds": 176.47,
+   "rank": 377
+  },
+  {
+   "key": "herbmint:2",
+   "name": "허브 민트 2진",
+   "gain": -0.00471111111111111,
+   "wins": 3,
+   "seconds": 176.68999999999997,
+   "rank": 378
+  },
+  {
+   "key": "olive:1",
+   "name": "올리브 1진",
+   "gain": -0.005955555555555492,
+   "wins": 3,
+   "seconds": 177.0633333333333,
+   "rank": 379
+  },
+  {
+   "key": "red:1",
+   "name": "레드 1진",
+   "gain": -0.0064444444444443265,
+   "wins": 3,
+   "seconds": 177.21,
+   "rank": 380
+  },
+  {
+   "key": "alchemypurple:2",
+   "name": "연금 퍼플 2진",
+   "gain": -0.008777777777777699,
+   "wins": 3,
+   "seconds": 177.91,
+   "rank": 381
+  },
+  {
+   "key": "brick:2",
+   "name": "브릭 2진",
+   "gain": -0.008999999999999897,
+   "wins": 3,
+   "seconds": 177.9766666666667,
+   "rank": 382
+  },
+  {
+   "key": "spintoprainbow:1",
+   "name": "팽이 레인보우 1진",
+   "gain": -0.010599999999999943,
+   "wins": 3,
+   "seconds": 178.45666666666668,
+   "rank": 383
+  },
+  {
+   "key": "lightcream:2",
+   "name": "라이트 크림 2진",
+   "gain": -0.010866666666666728,
+   "wins": 3,
+   "seconds": 178.53666666666666,
+   "rank": 384
+  },
+  {
+   "key": "mustard:1",
+   "name": "머스터드 1진",
+   "gain": -0.011333333333333343,
+   "wins": 3,
+   "seconds": 178.67666666666665,
+   "rank": 385
+  },
+  {
+   "key": "brick:3",
+   "name": "브릭 3진",
+   "gain": -0.01163333333333331,
+   "wins": 3,
+   "seconds": 178.76666666666668,
+   "rank": 386
+  },
+  {
+   "key": "mintcyan:1",
+   "name": "민트시안 1진",
+   "gain": -0.011922222222222242,
+   "wins": 3,
+   "seconds": 178.85333333333332,
+   "rank": 387
+  },
+  {
+   "key": "kendonavy:1",
+   "name": "검도 네이비 1진",
+   "gain": -0.0137333333333333,
+   "wins": 3,
+   "seconds": 179.39666666666668,
+   "rank": 388
+  },
+  {
+   "key": "cherry:1",
+   "name": "체리 1진",
+   "gain": -0.014155555555555477,
+   "wins": 3,
+   "seconds": 179.5233333333333,
+   "rank": 389
+  },
+  {
+   "key": "onyx:2",
+   "name": "오닉스 2진",
+   "gain": -0.01455555555555558,
+   "wins": 3,
+   "seconds": 179.64333333333335,
+   "rank": 390
+  },
+  {
+   "key": "verdigris:1",
+   "name": "베르디그리 1진",
+   "gain": -0.014899999999999913,
+   "wins": 3,
+   "seconds": 179.74666666666667,
+   "rank": 391
+  },
+  {
+   "key": "hulasilver:1",
+   "name": "훌라 실버 1진",
+   "gain": -0.014966666666666647,
+   "wins": 3,
+   "seconds": 179.76666666666665,
+   "rank": 392
+  },
+  {
+   "key": "cobalt:2",
+   "name": "코발트 2진",
+   "gain": -0.015411111111111042,
+   "wins": 3,
+   "seconds": 179.9,
+   "rank": 393
+  },
+  {
+   "key": "alchemypurple:1",
+   "name": "연금 퍼플 1진",
+   "gain": -0.015488888888888885,
+   "wins": 3,
+   "seconds": 179.92333333333332,
+   "rank": 394
+  },
+  {
+   "key": "flame:2",
+   "name": "플레임 2진",
+   "gain": -0.015966666666666685,
+   "wins": 3,
+   "seconds": 180.0666666666667,
+   "rank": 395
+  },
+  {
+   "key": "cherry:2",
+   "name": "체리 2진",
+   "gain": -0.01667777777777772,
+   "wins": 3,
+   "seconds": 180.28,
+   "rank": 396
+  },
+  {
+   "key": "cooper:2",
+   "name": "쿠퍼 2진",
+   "gain": -0.016777777777777707,
+   "wins": 3,
+   "seconds": 180.30999999999997,
+   "rank": 397
+  },
+  {
+   "key": "vermilion:2",
+   "name": "버밀리언 2진",
+   "gain": -0.01718888888888892,
+   "wins": 3,
+   "seconds": 180.4333333333333,
+   "rank": 398
+  },
+  {
+   "key": "bronze:1",
+   "name": "브론즈 1진",
+   "gain": -0.017488888888888814,
+   "wins": 3,
+   "seconds": 180.52333333333334,
+   "rank": 399
+  },
+  {
+   "key": "marchyellow:2",
+   "name": "행진 옐로 2진",
+   "gain": -0.017555555555555474,
+   "wins": 3,
+   "seconds": 180.54333333333332,
+   "rank": 400
+  },
+  {
+   "key": "tan:2",
+   "name": "탄 2진",
+   "gain": -0.01767777777777768,
+   "wins": 3,
+   "seconds": 180.58,
+   "rank": 401
+  },
+  {
+   "key": "bronze:2",
+   "name": "브론즈 2진",
+   "gain": -0.018222222222222213,
+   "wins": 3,
+   "seconds": 180.74333333333334,
+   "rank": 402
+  },
+  {
+   "key": "black:1",
+   "name": "블랙 1진",
+   "gain": -0.019711111111111086,
+   "wins": 3,
+   "seconds": 181.18999999999997,
+   "rank": 403
+  },
+  {
+   "key": "marchyellow:3",
+   "name": "행진 옐로 3진",
+   "gain": -0.02007777777777764,
+   "wins": 3,
+   "seconds": 181.29999999999998,
+   "rank": 404
+  },
+  {
+   "key": "spintoprainbow:2",
+   "name": "팽이 레인보우 2진",
+   "gain": -0.02307777777777768,
+   "wins": 3,
+   "seconds": 182.19999999999996,
+   "rank": 405
+  },
+  {
+   "key": "stonebrown:2",
+   "name": "스톤 브라운 2진",
+   "gain": -0.02396666666666669,
+   "wins": 3,
+   "seconds": 182.46666666666667,
+   "rank": 406
+  },
+  {
+   "key": "monochromerainbow:1",
+   "name": "모노크롬 레인보우 1진",
+   "gain": -0.025333333333333357,
+   "wins": 3,
+   "seconds": 182.87666666666667,
+   "rank": 407
+  },
+  {
+   "key": "red:2",
+   "name": "레드 2진",
+   "gain": -0.025566666666666665,
+   "wins": 3,
+   "seconds": 182.94666666666663,
+   "rank": 408
+  },
+  {
+   "key": "wheat:1",
+   "name": "위트 1진",
+   "gain": -0.025899999999999812,
+   "wins": 3,
+   "seconds": 183.04666666666665,
+   "rank": 409
+  },
+  {
+   "key": "hulasilver:2",
+   "name": "훌라 실버 2진",
+   "gain": -0.026044444444444387,
+   "wins": 3,
+   "seconds": 183.09,
+   "rank": 410
+  },
+  {
+   "key": "tan:1",
+   "name": "탄 1진",
+   "gain": -0.027266666666666623,
+   "wins": 3,
+   "seconds": 183.45666666666668,
+   "rank": 411
+  },
+  {
+   "key": "vermilion:1",
+   "name": "버밀리언 1진",
+   "gain": -0.027411111111111053,
+   "wins": 3,
+   "seconds": 183.5,
+   "rank": 412
+  },
+  {
+   "key": "strollerlime:2",
+   "name": "음료 카트 라임 2진",
+   "gain": -0.03097777777777777,
+   "wins": 3,
+   "seconds": 184.57000000000002,
+   "rank": 413
+  },
+  {
+   "key": "rhythmpink:1",
+   "name": "리듬 핑크 1진",
+   "gain": -0.03114444444444442,
+   "wins": 3,
+   "seconds": 184.62,
+   "rank": 414
+  },
+  {
+   "key": "brown:2",
+   "name": "브라운 2진",
+   "gain": -0.03239999999999991,
+   "wins": 3,
+   "seconds": 184.99666666666667,
+   "rank": 415
+  },
+  {
+   "key": "lightcream:1",
+   "name": "라이트 크림 1진",
+   "gain": -0.03426666666666659,
+   "wins": 3,
+   "seconds": 185.55666666666664,
+   "rank": 416
+  },
+  {
+   "key": "ash:3",
+   "name": "애쉬 3진",
+   "gain": -0.03433333333333318,
+   "wins": 3,
+   "seconds": 185.57666666666668,
+   "rank": 417
+  },
+  {
+   "key": "explorermintcyan:1",
+   "name": "탐사 민트시안 1진",
+   "gain": -0.036855555555555496,
+   "wins": 3,
+   "seconds": 186.33333333333334,
+   "rank": 418
+  },
+  {
+   "key": "monochromerainbow:2",
+   "name": "모노크롬 레인보우 2진",
+   "gain": -0.037266666666666635,
+   "wins": 3,
+   "seconds": 186.45666666666668,
+   "rank": 419
+  },
+  {
+   "key": "pearl:1",
+   "name": "펄 1진",
+   "gain": -0.04517777777777776,
+   "wins": 3,
+   "seconds": 188.83,
+   "rank": 420
+  },
+  {
+   "key": "strollerlime:1",
+   "name": "유모차 라임 1진",
+   "gain": -0.04656666666666657,
+   "wins": 3,
+   "seconds": 189.24666666666667,
+   "rank": 421
+  },
+  {
+   "key": "explorermintcyan:2",
+   "name": "탐사 민트시안 2진",
+   "gain": -0.055744444444444374,
+   "wins": 3,
+   "seconds": 192,
+   "rank": 422
+  },
+  {
+   "key": "turquoise:1",
+   "name": "터콰이즈 1진",
+   "gain": -0.06711111111111105,
+   "wins": 3,
+   "seconds": 195.41,
+   "rank": 423
+  },
+  {
+   "key": "wheat:2",
+   "name": "위트 2진",
+   "gain": -0.08366666666666656,
+   "wins": 3,
+   "seconds": 200.37666666666667,
+   "rank": 424
+  }
+ ]
+}
