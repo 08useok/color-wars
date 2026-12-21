@@ -58,7 +58,7 @@ Object.assign(TALENT81_SPEC,TALENTS101);
   const hit=sg.countered??=new Set();
   if(hit.has(v))continue;
   hit.add(v);
-  launchSurge(v,{...s,surge:{start:0,end:SURGE_COUNTER101.reach,dur:sg.dur,tick:sg.tick,mult:SURGE_COUNTER101.mult}});
+  launchSurge(v,{...s,surge:{start:0,end:SURGE_COUNTER101.reach,dur:sg.dur,tick:sg.tick,mult:SURGE_COUNTER101.mult,counter:true}});
  }
  return before.call(this,v,amount*(1-(s.surgeResist||0)),from);
 };}
