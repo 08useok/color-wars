@@ -1,7 +1,7 @@
 // 마계편 49맵: 원작 출현표(따로 읽어 대조), 기존 내용 유지, 열림·저장, 제단 레벨 제한.
 const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs');
-const before=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='aku-stages-100.js')}),n0=before.stageList.length,bs=JSON.stringify(before.stageList),bu=JSON.stringify(before.units);
-const e=make({extraSetup:`globalThis.__k={S:AKU100_START,E:AKU100_END,I:AKU100_INVASION,iopen:akuInvasionOpen100,free:v=>{akuFreed100=v},c3e:COSMOS3_END,A:AKU100,spawns:STAGE_SPAWNS,unl:isUnlocked,story:isStoryStage,chain:isChainEnd,tag:chapterTag,cat:codexCatOf,clear:i=>{cleared.push(i)},wipe:()=>{cleared=cleared.filter(i=>!inAku100(i))},save:saveProgress,names:UNIT_NAMES,stats:unitStats,cap:akuLevelCap100,seal:v=>{akuSeal100=v},add:addUnit,sel:i=>{selectedStage=i},ls:localStorage,xp:stageXP};`}),h=globalThis.__k;
+const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!['aku-stages-100.js','true-legend101.js'].includes(f))}),n0=before.stageList.length,bs=JSON.stringify(before.stageList),bu=JSON.stringify(before.units);
+const e=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='true-legend101.js'),extraSetup:`globalThis.__k={S:AKU100_START,E:AKU100_END,I:AKU100_INVASION,iopen:akuInvasionOpen100,free:v=>{akuFreed100=v},c3e:COSMOS3_END,A:AKU100,spawns:STAGE_SPAWNS,unl:isUnlocked,story:isStoryStage,chain:isChainEnd,tag:chapterTag,cat:codexCatOf,clear:i=>{cleared.push(i)},wipe:()=>{cleared=cleared.filter(i=>!inAku100(i))},save:saveProgress,names:UNIT_NAMES,stats:unitStats,cap:akuLevelCap100,seal:v=>{akuSeal100=v},add:addUnit,sel:i=>{selectedStage=i},ls:localStorage,xp:stageXP};`}),h=globalThis.__k;
 assert.equal(h.S,n0);assert.equal(h.I,h.E);assert.equal(e.stageList.length,h.E+1);assert.equal(h.E-h.S,49);assert.equal(JSON.stringify(e.stageList.slice(0,n0)),bs);assert.equal(JSON.stringify(e.units),bu);
 // 원작 표를 줄 단위 글자로 다시 읽어 대조(생성기와 다른 방식)
 let rules=0;for(const s of [...h.A,{n:50,file:'stage-004-042-001.html'}]){
