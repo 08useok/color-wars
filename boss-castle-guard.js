@@ -7,7 +7,9 @@
  Object.defineProperty(base,'hp',{configurable:true,enumerable:true,get(){return hp},set(v){
   hp=v;
   if(hp>=1||!game||game.ended)return;
-  const waiting=(game.spawnRules||[]).filter(r=>r.boss&&(r.spawned||0)<1);// 아직 소환되지 않은 보스 규칙
+  let waiting=(game.spawnRules||[]).filter(r=>r.boss&&(r.spawned||0)<1);// 아직 소환되지 않은 보스 규칙
+  // 좀비 습격: 이미 나온 보스를 모두 쓰러뜨렸다면, 한참 뒤에 나올 다음 보스를 기다리지 않는다(세계편 3장 달).
+  if(STAGES[selectedStage]?.outbreakSource&&(game.spawnRules||[]).some(r=>r.boss&&r.spawned>0)&&!game.units.some(u=>!u.ally&&u.boss&&u.hp>0))waiting=[];
   const cyclone=!!cycloneBoss()&&!game.cyBossDown;
   if(!waiting.length&&!cyclone)return;
   hp=1;
@@ -17,6 +19,7 @@
   for(const r of waiting){r.triggered=true;r.clock=0}// 다음 프레임에 바로 소환(등장 지연·간격 무시)
   if(!waiting.length&&!game.cyHint){game.cyHint=true;$('#battleNotice').textContent='사이클론 보스를 쓰러뜨려야 성이 무너져요!';game.noticeTime=3}
  }});
+ // 부활하는 좀비 보스도 한 번 쓰러뜨리면 쓰러뜨린 것으로 센다. 무한 부활하는 좀비 사이클론은 좀비 킬러가 없으면 성이 영영 1에서 멈췄다.
  const guardHitbackBefore=startHitback;
- startHitback=function(u,...rest){if(u&&!u.ally&&u.hp<=0&&game&&u.type===cycloneBoss())game.cyBossDown=u.reviveAt===undefined;return guardHitbackBefore.call(this,u,...rest)};
+ startHitback=function(u,...rest){if(u&&!u.ally&&u.hp<=0&&game&&u.type===cycloneBoss())game.cyBossDown=true;return guardHitbackBefore.call(this,u,...rest)};
 }
