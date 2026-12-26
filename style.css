@@ -397,6 +397,15 @@ body { overflow:auto; }
 .third100-bronze{bottom:calc(15% - 8px);height:44px;border-radius:50%;background:radial-gradient(ellipse,#fff8e0f2 0 16%,#ffb04ab8 42%,#d9731f00 72%)}
 .third100-turquoise{bottom:calc(15% + 18px);height:52px;background:radial-gradient(ellipse at 0 50%,#ffffffe6 0 12%,#6ff0e0a6 34%,#40e0d000 70%)}
 .third100-butter{bottom:calc(15% + 10px);height:44px;border-radius:60% 20% 20% 60%;background:radial-gradient(ellipse at 20% 50%,#fffbe0f2 0 14%,#ffe06ac4 40%,#ffd23c00 72%)}
+.third100-white{bottom:calc(15% + 26px);height:26px;background:radial-gradient(circle at 13px 50%,#fff 0 9px,#a9d4ff 10px 12px,#fff0 13px),linear-gradient(to right,#e8f5ffcc,#fff0 80%)}
+.third100-burgundy{bottom:calc(15% + 28px);height:14px;background:linear-gradient(to left,#fff0,#fff 40%,#ffd86a);clip-path:polygon(0 50%,100% 0,86% 50%,100% 100%)}
+.third100-mustard{bottom:calc(15% - 6px);height:40px;border-radius:50%;background:radial-gradient(ellipse,#fffbe0f2 0 14%,#ffc83cb8 40%,#c98a1f00 72%)}
+.third100-tangerine{bottom:calc(15% + 20px);height:40px;background:linear-gradient(to left,#f2fbffe6,#6cc8ff99);clip-path:polygon(100% 40%,100% 60%,0 100%,14% 50%,0 0);filter:drop-shadow(0 0 4px #7fd0ff)}
+.third100-teal{bottom:calc(15% + 22px);height:46px;background:radial-gradient(circle at 20% 40%,#d8fffae6 0 10%,#3fd6c6a6 30%,#1fa99b00 62%),linear-gradient(to left,#8ff0e4b3,#8ff0e400)}
+.third100-royalblue{bottom:calc(15% + 4px);height:58px;border-radius:60% 20% 20% 60%;background:radial-gradient(ellipse at 24% 50%,#fffffff2 0 12%,#6f9bffc4 40%,#4169e100 72%)}
+.ally102-terracotta{bottom:calc(15% + 8px);width:180px;height:70px;margin-left:-90px;border:4px solid #ffcf8ae6;border-radius:50%;box-shadow:0 0 0 14px #e58a4a59,inset 0 0 0 12px #e58a4a59}
+.ally102-rust{bottom:calc(15% + 14px);height:40px;border-radius:50%;background:radial-gradient(circle,#fff6d8f2 0 14%,#ffa23cb8 38%,#b7410e00 70%)}
+.ally102-indiaink{bottom:calc(15% + 16px);height:44px;background:radial-gradient(circle at 16% 40%,#1c2030f2 0 12%,#1c203000 13%),radial-gradient(circle at 30% 74%,#1c2030e6 0 7%,#1c203000 8%),linear-gradient(to left,#1c203000,#1c2030d9);clip-path:polygon(100% 44%,100% 56%,0 100%,8% 50%,0 4%)}
 /* 원작 열파 */
 .surge101{position:absolute;bottom:15%;height:0;z-index:5;pointer-events:none}.surge101 b{position:absolute;left:0;right:0;bottom:-9px;height:18px;border-radius:50%;background:radial-gradient(ellipse,#fffc 0,#ff4ff599 45%,#ff4ff500 72%)}.surge101-enemy b{background:radial-gradient(ellipse,#fffc 0,#12b0ff99 45%,#12b0ff00 72%)}
 .surge101 i{position:absolute;bottom:-6px;width:96px;height:200px;margin-left:-48px;background-repeat:no-repeat;image-rendering:pixelated}

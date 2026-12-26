@@ -2,7 +2,7 @@
 const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),isNew=f=>/-102|true-legend102/.test(f),R='reference-sheets/content102/';
 const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!isNew(f)),extraSetup:'globalThis.__b=JSON.stringify(STAGE_SPAWNS);'}),b={n:before.stageList.length,stages:JSON.stringify(before.stageList),units:JSON.parse(JSON.stringify(before.units)),spawns:JSON.parse(globalThis.__b)};
 const e=make({extraSetup:'globalThis.__t={maps:TRUELEGEND102_DATA,subs:LEGEND_SUBS,spawns:STAGE_SPAWNS,atlases:NEW_ATLASES,progress:legendProgress,open:legendSubOpen,names:UNIT_NAMES,adv:ADVENTS102,advOpen:cycloneStageOpen,cleared,aku:[AKU100_START,AKU100_END],clears:cycloneClears,ch1:CHAPTER1_LEN,badges:codexTraitBadges,order:ENEMY_ORDER};'}),h=globalThis.__t;
-assert.equal(e.stageList.length,b.n+8);assert.equal(JSON.stringify(e.stageList.slice(0,b.n)),b.stages,'기존 맵');for(const k in b.spawns)assert.equal(JSON.stringify(h.spawns[k]),JSON.stringify(b.spawns[k]),'출현표 '+k);for(const id in b.units)assert.deepEqual(JSON.parse(JSON.stringify(e.units[id])),b.units[id],id);
+assert.equal(e.stageList.length,b.n+8);{const was=JSON.parse(b.stages),now=JSON.parse(JSON.stringify(e.stageList.slice(0,b.n))),i=e.legendIdx(534);assert.equal(now[i].exReward88,'terracotta');delete now[i].exReward88;assert(now[i].desc.startsWith(was[i].desc));now[i].desc=was[i].desc;assert.deepEqual(now,was,'기존 맵(35장 보상 설명만 추가)');};for(const k in b.spawns)assert.equal(JSON.stringify(h.spawns[k]),JSON.stringify(b.spawns[k]),'출현표 '+k);for(const id in b.units)assert.deepEqual(JSON.parse(JSON.stringify(e.units[id])),b.units[id],id);
 // 적 수치
 const num=x=>Number(x.replace(/,/g,'')),near=(a,x,m)=>assert(Math.abs(a-x)<.006,m+' '+a+' '+x),clean=t=>t.replace(/<(script|style)[\s\S]*?<\/\1>/g,'').replace(/<[^>]+>/g,'|').replace(/\s+/g,' ').replace(/(\| ?)+/g,'|');
 for(const [id,no]of Object.entries({devilcyclone:562,catqueen:575,madew:585,sisterdevil:586,devilkatsuya:589})){
@@ -31,7 +31,7 @@ for(const [n,file]of [['megasatan','stage-001-259-001'],['temptation','stage-001
  const T=t.slice(t.lastIndexOf('再出現間隔')),rows=[...T.matchAll(/(\d{4}) \S+ (BOSS )?\S+ ([\d,]+)％ [\d,]+％ (無制限|\d+体) (戦闘開始|城体力 (\d+)％) ([\d.]+)秒(?= (－|([\d.]+)(?:～([\d.]+))?秒|\d{4} |にゃんこ))/g)].filter(m=>m[1]!=='0576');
  assert.equal(rows.length,ev.rules.length,n+' '+rows.length);
  for(const [i,m]of rows.entries()){rules++;const q=ev.rules[i],w=n+' '+i;assert.equal(q.type,advKeys[m[1]],w);assert.equal(!!q.boss,!!m[2],w);assert.equal(q.mag,num(m[3]),w);assert.equal(q.count,m[4]==='無制限'?undefined:parseInt(m[4]),w);if(m[6]){assert.equal(q.at.hp,+m[6],w);near(q.firstDelay,+m[7],w);}else near(q.at.t,+m[7],w);near(q.delay[0],+(m[9]||0),w);near(q.delay[1],+(m[10]||m[9]||0),w);}
- assert(!s.special?.item,'보상 아군이 없을 때 획득 없음');assert(s.noContinue);assert(!h.advOpen(ev));
+ {const id={megasatan:'rust',temptation:'indiaink'}[n];assert.equal(ev.reward,id);assert.equal(s.special.item,id);assert.equal(s.special.chance,.3);assert.equal(s.special.xp,17860);}assert(s.noContinue);assert(!h.advOpen(ev));
 }
 const ev=id=>h.adv.find(x=>x.id===id);h.cleared.push(h.ch1*3-1);assert(h.advOpen(ev('megasatan'))&&!h.advOpen(ev('temptation')));for(let i=h.aku[0];i<h.aku[1];i++)if(!h.cleared.includes(i))h.cleared.push(i);assert(h.advOpen(ev('temptation')));
 console.log(Object.keys({devilcyclone:1,catqueen:1,madew:1,sisterdevil:1,devilkatsuya:1}).map(id=>h.names[id]+': '+h.badges(e.units[id]).join(' · ')).join('\n'));
