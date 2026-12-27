@@ -18,7 +18,8 @@ function load(){
   g.units.push(b);D.draw(b);a.x=30;a.emerging=false;let f=0;
   // 쓰러진 좀비가 부활을 기다리는 동안은 끝난 게 아니다
   const alive=u=>u.hp>0||u.reviveAt!==undefined;while(f<30*MAX&&alive(a)&&alive(b)){e.update(1/30);f++;}
-  const x=alive(a),y=alive(b);return {r:x&&!y?-1:y&&!x?1:0,sec:+(f/30).toFixed(1),foeHp:Math.max(0,a.hp)/a.max,myHp:Math.max(0,b.hp)/b.max};};
+  // 한 번 공격하고 사라지는 적은 버텨 낸 아군이 이긴 것이다(사용자 2026-12-28). 남은 열파까지 버텨야 하므로 사라진 뒤에도 시간을 끝까지 돌린다. 아군이 사라진 판은 그대로 무승부.
+  const gone=u=>u.hp>0&&!g.units.includes(u)&&!u.burrowing,x=alive(a)&&!(gone(a)&&!gone(b)&&alive(b)),y=alive(b);return {r:x&&!y?-1:y&&!x?1:0,sec:+(f/30).toFixed(1),foeHp:Math.max(0,a.hp)/a.max,myHp:Math.max(0,b.hp)/b.max};};
  return {e,D,enemies,allies,fight,metal,metalWhy};
 }
 if(!isMainThread){const g=load();parentPort.on('message',jobs=>parentPort.postMessage(jobs.map(([n,a,b])=>{try{return [n,g.fight(a,b,n)];}catch(x){return [n,{error:a+' vs '+b+' '+String(x.stack||x).slice(0,400)}];}})));}
