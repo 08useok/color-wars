@@ -1,7 +1,7 @@
 // 신레전드 DB 37·38장(키 541~547, 7맵): 원작 출현표·성 체력과 1:1인지, 기존 맵이 그대로인지, 열림·저장·왕관을 검사한다.
 const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),K0=541,N=7;
-const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!/true-legend10[12]|-102/.test(f)),extraSetup:'globalThis.__b=JSON.stringify(STAGE_SPAWNS);'}),b={n:before.stageList.length,stages:JSON.stringify(before.stageList),spawns:JSON.parse(globalThis.__b)};
-const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-102|true-legend102/.test(f)),extraSetup:'globalThis.__t={maps:TRUELEGEND101_DATA,subs:LEGEND_SUBS,spawns:STAGE_SPAWNS,atlases:NEW_ATLASES,progress:legendProgress,open:legendSubOpen,names:UNIT_NAMES,stars:LEGEND_STAR_RANGES};'}),h=globalThis.__t;
+const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!/true-legend10[123]|-10[23]/.test(f)),extraSetup:'globalThis.__b=JSON.stringify(STAGE_SPAWNS);'}),b={n:before.stageList.length,stages:JSON.stringify(before.stageList),spawns:JSON.parse(globalThis.__b)};
+const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-10[23]|true-legend10[23]/.test(f)),extraSetup:'globalThis.__t={maps:TRUELEGEND101_DATA,subs:LEGEND_SUBS,spawns:STAGE_SPAWNS,atlases:NEW_ATLASES,progress:legendProgress,open:legendSubOpen,names:UNIT_NAMES,stars:LEGEND_STAR_RANGES};'}),h=globalThis.__t;
 const raw=require('../reference-sheets/true-legend/stages.json').slice(37,39),flat=raw.flatMap((c,i)=>c.stages.map(s=>({...s,sub:i}))),keys={...require('../reference-sheets/content89/enemy-map.json'),554:'devilwan'},skip=['023','576'];
 assert.equal(flat.length,N);assert.equal(e.stageList.length,b.n+N);assert.equal(JSON.stringify(e.stageList.slice(0,b.n)),b.stages,'기존 맵 그대로');for(const k in b.spawns)assert.equal(JSON.stringify(h.spawns[k]),JSON.stringify(b.spawns[k]),'출현표 '+k);
 let rules=0;for(const [j,r]of flat.entries()){

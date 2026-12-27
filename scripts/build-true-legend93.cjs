@@ -1,7 +1,7 @@
-// 신레전드 DB 31~33장(키 505~522) → true-legend92.js, 34~36장(키 523~540) → true-legend93.js, 37~38장(키 541~547) → true-legend101.js, 39장(키 548~553) → true-legend102.js. 8.9 변환기의 규칙을 그대로 쓴다(원작 출현표 1:1).
-// 장·맵 이름은 나무위키의 한국판 이름. 왕관 배율도 나무위키 표(★3은 36장 1.6, 37~39장 1.5).
+// 신레전드 DB 31~33장(키 505~522) → true-legend92.js, 34~36장(키 523~540) → true-legend93.js, 37~38장(키 541~547) → true-legend101.js, 39장(키 548~553) → true-legend102.js, 40장(키 554~559) → true-legend103.js. 8.9 변환기의 규칙을 그대로 쓴다(원작 출현표 1:1).
+// 장·맵 이름은 나무위키의 한국판 이름. 왕관 배율도 나무위키 표(★3은 36장 1.6, 37~40장 1.5).
 const fs=require('fs'),path=require('path'),dir='reference-sheets/content93';fs.mkdirSync(dir,{recursive:true});
-fs.writeFileSync(dir+'/crowns.json',JSON.stringify({31:[1,1.3,1.7,1],32:[1,1.3,1.7,1],33:[1,1.3,1.7,1],34:[1,1.3,1.7,1],35:[1,1.3,1.7,1],36:[1,1.3,1.6,1],37:[1,1.3,1.5,1],38:[1,1.3,1.5,1],39:[1,1.3,1.5,1]},null,2));
+fs.writeFileSync(dir+'/crowns.json',JSON.stringify({31:[1,1.3,1.7,1],32:[1,1.3,1.7,1],33:[1,1.3,1.7,1],34:[1,1.3,1.7,1],35:[1,1.3,1.7,1],36:[1,1.3,1.6,1],37:[1,1.3,1.5,1],38:[1,1.3,1.5,1],39:[1,1.3,1.5,1],40:[1,1.3,1.5,1]},null,2));
 const SETS=[
 {tag:'92',from:31,key:505,sky:['#544e70','#708d9b','#719782'],land:['#6f5964','#6b8088','#a18961'],ko:[
  ['공포 극장','Horror Theater',['스파이럴 링','13일의 월급날','고양이 전기톱 연쇄침략사건','극성','냉정 스크림','세븐 센스']],
@@ -19,13 +19,16 @@ const SETS=[
 ]},
 {tag:'102',from:39,key:548,sky:['#4d6076'],land:['#6b6a78'],ko:[
  ['마해역의 빅쿠라항','마해역의 빅쿠라항',['퐁퐁배의 묘지','장렬한 파도','싱싱한 수산시장','방파제의 혈전','어업조합의 반란','그물에 걸린 해마']]
+]},
+{tag:'103',from:40,key:554,sky:['#7a3f35'],land:['#8a4a33'],ko:[
+ ['데드 히트 랜드','Dead Heat Land',['마그마 샤프트','불타는 붉은 흙','뒤끓는 피의 연못','지옥의 크레이터','불의 나라 다이 = 너마이트','황혼에 불타는 언덕']]
 ]}
 ];
 const swap=(s,a,b)=>{if(!s.includes(a))throw Error('치환 대상 없음: '+a);return s.replaceAll(a,b)};
 for(const {tag,from,key,sky,land,ko}of SETS){
 let s=fs.readFileSync(path.join(__dirname,'build-true-legend89.cjs'),'utf8');
 s=swap(s,'reference-sheets/content89',dir);
-s=swap(s,'const chapters=',"Object.assign(map,{'523':'johnleon','524':'cursecastle','526':'surgecastle','529':'zbrollow','540':'borejr','543':'raynard','549':'mrmer','551':'ragingory','553':'elderdoron','554':'devilwan','555':'infernyoro','556':'cerberose','557':'guiltypeng','558':'hellgorilla','559':'akubehemoth','560':'akkuma','585':'madew','586':'sisterdevil','589':'devilkatsuya'});\nconst chapters=");
+s=swap(s,'const chapters=',"Object.assign(map,{'523':'johnleon','524':'cursecastle','526':'surgecastle','529':'zbrollow','540':'borejr','543':'raynard','549':'mrmer','551':'ragingory','553':'elderdoron','554':'devilwan','555':'infernyoro','556':'cerberose','557':'guiltypeng','558':'hellgorilla','559':'akubehemoth','560':'akkuma','585':'madew','586':'sisterdevil','589':'devilkatsuya','561':'magaou','588':'midnightdeer','590':'deathkory','594':'redenerg'});\nconst chapters=");
 s=swap(s,'.slice(22,25)',`.slice(${from},${from+ko.length})`).replace(/const ko=\[[\s\S]*?\n\];/,()=>'const ko='+JSON.stringify(ko)+';');
 s=swap(s,"if(db==='023')return [];","if(db==='023'||db==='576')return [];");// 576은 마계 성 유닛(성 체력과 같음): 게임의 성이 대신한다
 s=swap(s,'let key=451','let key='+key);s=swap(s,'crowns[j+22]',`crowns[j+${from}]`);

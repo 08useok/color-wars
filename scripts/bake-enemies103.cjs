@@ -1,0 +1,2 @@
+// 10.3 신규 적 3종 원작 모션 굽기(DB 588·590·594, 모션 번호는 -2).
+const fs=require('fs'),path=require('path'),source=fs.readFileSync(path.join(__dirname,'bake-enemies86.cjs'),'utf8').replaceAll('reference-sheets/true-legend86','reference-sheets/content103').replace('const specs={fenrirurs:496,waninator:497,gobble:498};','const specs={midnightdeer:586,deathkory:588,redenerg:592};').replaceAll('/影|かげ/','/影|かげ|shadow/');new Function('require','__dirname',source)(require,__dirname);
