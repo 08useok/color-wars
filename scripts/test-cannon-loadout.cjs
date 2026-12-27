@@ -36,6 +36,6 @@ for(let i=0;i<10;i++){m1.kbTime=0;g.cannonCharge=h.charge();h.fire();}assert(m1.
 // 야옹컴: 메탈이 없으면 물 대포를 아낀다
 prepare('water');const lone=enemy('dog');lone.x=data_x();h.auto();assert(h.ready(),'메탈이 없으면 쏘지 않음');const mt=enemy('metaldoge',1000);mt.x=lone.x;h.auto();assert.equal(mt.hp,550);
 function data_x(){return e.units&&h.front()-2;}
-// 충전 시간: 보물을 다 모은 하네스에서 Lv.1 68초, Lv.10 50초(원작 최대 강화). 다크 라일락+실버 콤보 -15초, 아무리 줄여도 31.7초
-e.reset();e.getGame().running=false;h.deck([]);assert.equal(h.charge(1),68);assert.equal(h.charge(10),50);h.deck(['darklilac','silver']);assert.equal(h.charge(10),35);assert.equal(h.charge(1),53);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=99;assert.equal(h.charge(10),31.7);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=15;h.deck(['red','red','red','red','red','darklilac','silver']);assert.equal(h.charge(10),50,'둘째 줄은 콤보가 안 된다');
+// 충전 시간: 보물을 다 모은 하네스에서 Lv.1 55.5초, Lv.10 50초(원작 최대 강화). 다크 라일락+실버 콤보 -15초, 아무리 줄여도 31.7초
+e.reset();e.getGame().running=false;h.deck([]);assert.equal(h.charge(1),55.5);assert.equal(h.charge(10),50);h.deck(['darklilac','silver']);assert.equal(h.charge(10),35);assert.equal(h.charge(1),40.5);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=99;assert.equal(h.charge(10),31.7);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=15;h.deck(['red','red','red','red','red','darklilac','silver']);assert.equal(h.charge(10),50,'둘째 줄은 콤보가 안 된다');
 console.log('PASS six cannons at original max level: selection/save, battle lock, charge, ranges, immunity, barrier, zombies, corpses, metal percentage and auto-fire');process.exit(0);

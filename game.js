@@ -2918,7 +2918,7 @@ function upgradeCharacter(t){if(!ALLIES.includes(t)||!allyUnlocked(t)||training.
 function studyMult(){return (1+STUDY_STEP*training.studyLevel)*(1+CHAPTER_BONUS.xp*chapterBonusCount()+.25*cosmosTreasureCount())}
 function studyXP(n){return Math.round(n*studyMult())}
 // 세계편 달 클리어 = 해당 장 최고급 보물 완성. 장별 보물 효과는 합산, XP 강화와는 곱연산.
-const CHAPTER_FINALS=[CHAPTER1_LEN-1,CHAPTER1_LEN*2-1,MAIN_STAGE_COUNT-1],CHAPTER_BONUS={wallet:1000,rate:1,gold:.5,hp:.5,atk:.5,research:1,xp:.5,baseHp:7000,cannonPower:500,cannonCharge:5};
+const CHAPTER_FINALS=[CHAPTER1_LEN-1,CHAPTER1_LEN*2-1,MAIN_STAGE_COUNT-1],CHAPTER_BONUS={wallet:1000,rate:1,gold:.5,hp:.5,atk:.5,research:1,xp:.5,baseHp:7000,cannonPower:500,cannonCharge:.5};
 function chapterBonusCount(){return CHAPTER_FINALS.filter(i=>cleared.includes(i)).length}
 // Complete each available story chapter to auto-complete that chapter's treasure sets.
 function futureTreasureFinals(){return [FUTURE_END-1,FUTURE2_END-1,FUTURE3_END-1]}
@@ -2930,9 +2930,9 @@ function cosmos2MaskComplete(){return cleared.includes(COSMOS2_END-1)||[42,44,46
 function fruitTreasurePower(other,targets=traitsOf(other)){return Math.max(0,...traitsOf(other).filter(t=>targets.includes(t)).map(t=>['red','black','floating','angel'].includes(t)?Math.min(1,futureTreasureCount()/3):['metal','zombie','alien'].includes(t)?Math.min(1,cosmosTreasureCount()/3):0))}
 function fruitStatusMultiplier(from,v){return 1+.2*(from?.ally?fruitTreasurePower(data.units[v.type],from.stats?.statusVs||traitsOf(data.units[v.type])):0)}
 function fruitPushMultiplier(from,v){return 1+.3*(from?.ally?fruitTreasurePower(data.units[v.type]):0)}
-function futureTreasureSummary(n=futureTreasureCount()){return `성 체력 +${(7000*n).toLocaleString()} · 대포 위력 +${500*n} · 대포 충전 −${10*n}초 · 빨강·검정·천사·떠있는 적 대상 능력 강화 ${n}/3장 · 일반 에일 억제기 자동 완성`}
+function futureTreasureSummary(n=futureTreasureCount()){return `성 체력 +${(7000*n).toLocaleString()} · 대포 위력 +${500*n} · 대포 충전 −${n}초 · 빨강·검정·천사·떠있는 적 대상 능력 강화 ${n}/3장 · 일반 에일 억제기 자동 완성`}
 function cosmosTreasureSummary(n=cosmosTreasureCount()){return `클리어 XP +${25*n}% · 메탈·좀비·에일 대상 능력 강화 ${n}/3장 · 별 에일 보물 ${5*n}세트 완성 · 신님 가면 1장 ${cosmosMaskComplete()?'완성':'미완성'} · 2장 ${cosmos2MaskComplete()?'완성':'미완성'}`}
-function chapterBonusSummary(n=chapterBonusCount()){return `아군 공체 +${50*n}% · 자연 수입 +${100*n}% · 지갑 +${(1000*n).toLocaleString()}원 · 처치 수입·XP +${50*n}% · 생산 대기시간 −${n}초 · 성 체력 +${(7000*n).toLocaleString()} · 대포 위력 +${500*n} · 대포 충전 −${5*n}초`}
+function chapterBonusSummary(n=chapterBonusCount()){return `아군 공체 +${50*n}% · 자연 수입 +${100*n}% · 지갑 +${(1000*n).toLocaleString()}원 · 처치 수입·XP +${50*n}% · 생산 대기시간 −${n}초 · 성 체력 +${(7000*n).toLocaleString()} · 대포 위력 +${500*n} · 대포 충전 −${.5*n}초`}
 
 function accMult(){return (1+ACC_STEP*training.accLevel)*(1+CHAPTER_BONUS.gold*chapterBonusCount())}
 function walletMax(lv=game.level){return data.income[lv].max+WALLET_STEP*training.walletLevel+CHAPTER_BONUS.wallet*chapterBonusCount()}

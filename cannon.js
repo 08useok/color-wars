@@ -3,7 +3,7 @@
 // 맞은 적은 정해진 피해(스테이지 배율과 무관)를 받고 뒤로 밀려난다. 기지 강화에서 위력·충전 속도를 올린다.
 const CANNON={
  maxLevel:10,
- chargeBase:113,chargeStep:2,chargeMin:950/30,// 충전 시간(초): Lv.1 113초 → Lv.10 95초, 세계편·미래편 보물까지 모두 모으면 원작 최대 강화와 같은 50초. 콤보로 줄여도 원작 최소 31.67초
+ chargeBase:60,chargeStep:5.5/9,chargeMin:950/30,// 충전 시간(초): Lv.1 60초 → Lv.10 54.5초, 세계편(장마다 0.5초)·미래편(장마다 1초) 보물까지 모두 모으면 원작 최대 강화와 같은 50초. 콤보로 줄여도 원작 최소 31.67초
  powerBase:6000,powerStep:3000,// 피해: Lv.1 6,000 → Lv.10 33,000
  reach:55,// 아군 성 앞에서 이만큼(필드 %)까지 닿는다
  push:16,// 맞은 적이 밀려나는 거리
@@ -16,7 +16,7 @@ function cannonComboCut(){
  if(typeof game!=='undefined'&&game?.running)return game.cannonComboCut??=comboSum(activeAllyCombos(),'cannonChargeCut');
  return comboSum(activeAllyCombos(),'cannonChargeCut');
 }
-function cannonChargeTime(l=training.cannonCharge){return Math.round(10*Math.max(CANNON.chargeMin,CANNON.chargeBase-CANNON.chargeStep*(l-1)-CHAPTER_BONUS.cannonCharge*chapterBonusCount()-10*futureTreasureCount()-cannonComboCut()))/10}
+function cannonChargeTime(l=training.cannonCharge){return Math.round(10*Math.max(CANNON.chargeMin,CANNON.chargeBase-CANNON.chargeStep*(l-1)-CHAPTER_BONUS.cannonCharge*chapterBonusCount()-futureTreasureCount()-cannonComboCut()))/10}
 for(const k of ['cannonPower','cannonCharge']){
  const v=SUBSPECIES_SAVED_TRAINING?.[k];// 저장된 강화 단계 복원 (game.js가 모르는 키라 따로 읽는다)
  training[k]=Number.isInteger(v)?Math.max(1,Math.min(CANNON.maxLevel,v)):1;
