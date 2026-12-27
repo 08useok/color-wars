@@ -11,4 +11,5 @@ for(const kind of ['basic','thunder','slow','breaker','holy']){
 assert.equal(h.images('breaker').length,2);assert(h.images('breaker').some(u=>u.includes('breakerExtra')));
 assert.deepEqual(h.images('thunder'),['assets/cannon-effects/thunder.webp?v=1']);
 const g=e.getGame();g.cannonCharge=h.charge();assert(h.fire());assert(g.cannonVisuals.length);g.ended=true;assert(h.equip('basic'));assert.equal(g.cannonVisuals.length,0,'swapping removes old effects');
+e.reset();{const w=e.getGame();w.assetsLoading=false;h.equip('water');w.running=true;w.tutorial=99;h.ready();w.cannonCharge=h.charge();assert(h.fire());assert.equal(w.cannonVisuals.length,1);for(let i=0;i<200;i++)h.tick(1/30);assert.equal(w.cannonVisuals.length,0,'water effect removed');}
 console.log('PASS five original cannon effects: spawn only on fire, matching sheet, pause, frame update, cleanup, selected preload URLs and swap cleanup');process.exit(0);
