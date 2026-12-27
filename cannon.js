@@ -8,7 +8,8 @@ const CANNON={
  reach:55,// 아군 성 앞에서 이만큼(필드 %)까지 닿는다
  push:16,// 맞은 적이 밀려나는 거리
  beamSpeed:140,// 파동이 퍼지는 속도(필드 %/초)
- upgradeCost:[1000,2000,4000,8000,16000,32000,43000,58000,78000]// XP, Lv.1→2 … Lv.9→10
+ upgradeCost:[1000,2000,4000,8000,16000,32000,43000,58000,78000],// XP, Lv.1→2 … Lv.9→10
+ chargeCostRate:.5// 대포 충전 강화는 절반(줄어드는 시간이 짧아져서)
 };
 function cannonPower(l=training.cannonPower){return CANNON.powerBase+CANNON.powerStep*(l-1)+CHAPTER_BONUS.cannonPower*(chapterBonusCount()+futureTreasureCount())}
 // 대포 충전 속도 업 콤보(원작: 소 10초 · 중 15초 · 대 20초). 전투 중에는 첫 줄이 바뀌지 않으므로 한 번만 센다.
@@ -87,7 +88,7 @@ renderBaseUpgrade=function(){
  _cannonBaseUpgrade.apply(this,arguments);
  const grid=$('#baseGrid');if(!grid)return;
  for(const [k,title,desc,fmt] of [['cannonPower','대포 위력','냥코 대포가 주는 피해',l=>cannonPower(l).toLocaleString()],['cannonCharge','대포 충전','발사 뒤 다시 충전되는 시간',l=>cannonChargeTime(l)+'초']]){
-  const lv=training[k],max=CANNON.maxLevel,cost=CANNON.upgradeCost[lv-1],c=document.createElement('article');
+  const lv=training[k],max=CANNON.maxLevel,cost=CANNON.upgradeCost[lv-1]*(k==='cannonCharge'?CANNON.chargeCostRate:1),c=document.createElement('article');
   c.className='training-card';
   c.innerHTML=`<h3>${title} <small>Lv.${lv} / ${max}</small></h3><p>${desc}<br>${fmt(lv)}${lv<max?' → '+fmt(lv+1):''}</p>`;
   const b=document.createElement('button');
