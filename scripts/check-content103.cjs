@@ -1,5 +1,5 @@
 // 10.3: 신규 적 3종 원작 수치, 신레전드 40장 6맵(키 554~559) 출현표가 원작과 1:1인지, 기존 맵·적이 그대로인지, 열림을 검사한다.
-const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),isNew=f=>/-103|true-legend103/.test(f),R='reference-sheets/content103/';
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),isNew=f=>/enemies-103|true-legend103/.test(f),R='reference-sheets/content103/';
 const before=make({addons:make.DEFAULT_ADDONS.filter(f=>!isNew(f)),extraSetup:'globalThis.__b=JSON.stringify(STAGE_SPAWNS);'}),b={n:before.stageList.length,stages:JSON.stringify(before.stageList),units:JSON.parse(JSON.stringify(before.units)),spawns:JSON.parse(globalThis.__b)};
 const e=make({extraSetup:'globalThis.__t={maps:TRUELEGEND103_DATA,subs:LEGEND_SUBS,spawns:STAGE_SPAWNS,atlases:NEW_ATLASES,progress:legendProgress,open:legendSubOpen,names:UNIT_NAMES,badges:codexTraitBadges,order:ENEMY_ORDER};'}),h=globalThis.__t;
 assert.equal(e.stageList.length,b.n+6);assert.deepEqual(JSON.parse(JSON.stringify(e.stageList.slice(0,b.n))),JSON.parse(b.stages),'기존 맵');
