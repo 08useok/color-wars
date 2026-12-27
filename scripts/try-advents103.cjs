@@ -1,0 +1,8 @@
+// 10.3 강림 5맵 전투 시험. 인자: 강림 id. 동료 레벨 30, 다시 도전 3진 포함.
+const id=process.argv[2],e=require('./full-harness.cjs')({extraSetup:'globalThis.__t={adv:ADVENTS103,cleared,clears:cycloneClears,ok:allyStageAllowed};'}),t=globalThis.__t,ev=t.adv.find(x=>x.id===id);
+for(let i=0;i<ev.index;i++)if(!t.cleared.includes(i))t.cleared.push(i);t.clears.push('hannya','daboo','queenbee');
+const D={countchi:{기본울슈레:['red','yellow','blue','green','wheat','iridescent','opal','aquamarine','iron','grey'],밀치기무효:['red','yellow','blue','purple','wheat','iron','royalblue','turquoise','grey','iridescent']},
+ 일반:{중간:['red','brown','peach','slate','ivory','navy','denim','wheat','opal','iridescent'],후반:['red','yellow','blue','cherry','periwinkle','pistachio','iridescent','opal','wheat','cerulean'],고대방어:['red','brown','smoke','slate','shadow','navy','bronze','iridescent','opal','wheat'],만능:['peach','mintcyan','black','maple','fusioncream','darklilac','obsidian','babyblue','magenta','babypink']}},o=[];
+for(const [d,list]of Object.entries(D[id]||D.일반)){const L=list.filter(x=>e.roster.includes(x)&&t.ok(x,ev.index));if(L.length<8)throw Error(d+' 동료 부족 '+list.filter(x=>!L.includes(x)));
+ for(const seed of [1,2]){e.setProfile({level:30,trueForms:e.roster,readvents:true});const r=e.simulate(ev.index,1,L,seed,420,'smart2'),g=e.getGame();if(g.spawnRules.length!==ev.rules.length)throw Error('다른 맵 '+g.spawnRules.length);const boss=g.units.find(u=>u.type===ev.boss);o.push(d+' '+(r.win?'승':r.timeout?'시간':'패')+' '+Math.round(r.seconds)+'초'+(r.win?'':' 성'+Math.round(r.enemyHp/ev.hp*100)+'%'+(boss?' 보스'+Math.round(boss.hp/boss.max*100)+'%':'')));}}
+console.log(ev.stage,o.join(' | '));process.exit(0);

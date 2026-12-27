@@ -1,0 +1,12 @@
+// 10.3 강림 5종의 보스: DB 259·481·493·494·495. 원작 모션·수치, 사거리 ×.034, 프레임 /30, 이동 ×.5367.
+const ENEMIES103B={
+ countchi:{name:'치와와 백작',stats:{hp:1000000,atk:24000,knockbacks:25,interval:269/30,speed:5*.5367,range:600*.034,zoneMin:0,zoneMax:1000*.034,backRange:500*.034,area:true,reward:9999,windup:39/30,hits:[{at:39/30,share:1/3},{at:69/30,share:1/3},{at:98/30,share:1/3}],blowChance:1,blowDistance:14},text:'무속성 보스. 앞 1,000, 뒤 500까지 닿는 공격을 세 번 이어서 하고, 맞은 아군을 반드시 날려버린다. 체력 100만을 25번에 나눠 밀려난다. 밀치기 무효 아군이나 공격이 빠른 딜러로 밀어붙이자.'},
+ tesser:{name:'초신성 텟사',stats:{trait:'alien',hp:900000,atk:40000,knockbacks:400,interval:301/30,speed:40*.5367,range:200*.034,zoneMin:0,zoneMax:500*.034,backRange:500*.034,area:true,reward:4500,windup:4/30,blowChance:1,blowDistance:14},text:'에이리언 보스. 아주 빠르게 굴러와 앞뒤 500까지 아군을 모두 날려버린다. 400번이나 밀려나서 조금만 맞아도 물러난다. 공격 간격이 10초라, 공격을 버틴 뒤에 한꺼번에 때리자.'},
+ okame:{name:'오카메왕',stats:{traits:['red','black'],hp:2600000,atk:24000,knockbacks:1,interval:63/30,speed:3*.5367,range:320*.034,zoneMin:0,zoneMax:800*.034,backRange:200*.034,area:true,reward:4500,windup:24/30,blowChance:1,blowDistance:14,immune:{freeze:true}},text:'빨간 적·검은 적 보스. 체력 260만에 2.1초마다 앞 800, 뒤 200까지 공격해 아군을 반드시 날려버린다. 정지는 통하지 않는다. 밀치기 무효와 빨간 적·검은 적에게 강한 아군이 좋다.'},
+ saintpopo:{name:'성자 뚱땡이',stats:{trait:'angel',hp:2500000,atk:4000,knockbacks:1,interval:220/30,speed:8*.5367,range:250*.034,zoneMin:0,zoneMax:1300*.034,backRange:3700*.034,area:true,reward:4444,windup:91/30,poisonChance:1,poisonPct:.4,strengthen:{at:.3,mult:3},waveImmune:true,knockbackImmune:true,immune:{freeze:true,slow:true,weaken:true}},text:'천사 보스. 전장 거의 전체에 닿는 공격에 최대 체력의 40%를 깎는 독이 있어, 세 번이면 누구든 쓰러진다. 체력이 30% 아래로 내려가면 공격력이 3배가 된다. 방해 효과가 대부분 통하지 않으니 독 무효나 빠른 딜러로 쓰러뜨리자.'},
+ ancientbee:{name:'태고의 왕비',stats:{traits:['floating','ancient'],hp:1555555,atk:18888,knockbacks:8,interval:123/30,speed:4*.5367,range:999*.034,zoneMin:888*.034,zoneMax:1332*.034,area:true,reward:6666,windup:36/30,curseChance:1,curseDuration:3333/30},text:'떠 있는 적·고대종 보스. 888~1,332 거리의 아군을 반드시 저주해 약 111초 동안 특수 능력을 막는다. 888보다 가까우면 맞지 않으니, 저주 무효 아군이나 빠른 아군으로 품 안에 파고들자.'}
+};
+for(const [id,s]of Object.entries(ENEMIES103B)){
+ const a=ENEMIES103B_ATLASES[id];data.units[id]={...s.stats,attackDuration:Math.max(s.stats.windup,s.stats.hits?.at(-1).at||0,Math.min(s.stats.interval,a.attack.length*a.attackStep/30))};
+ UNIT_NAMES[id]=s.name;ENEMY_TEXT[id]=s.text;ENEMY_ORDER.push(id);NEW_ATLASES[id]=a;
+}
