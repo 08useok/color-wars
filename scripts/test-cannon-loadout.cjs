@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict'),make=require('./full-harness.cjs');
-const e=make({extraSetup:'globalThis.__cannon={equip:equipCannon,kind:()=>equippedCannon,fire:fireCannon,ready:cannonReady,charge:cannonChargeTime,power:cannonPower,tick:updateCannon,auto:cannonAuto,front:()=>data.bases.ally.frontX,saved:()=>localStorage.getItem(CANNON_LOADOUT_KEY)};'}),h=globalThis.__cannon;delete globalThis.__cannon;
+const e=make({extraSetup:'globalThis.__cannon={equip:equipCannon,kind:()=>equippedCannon,fire:fireCannon,ready:cannonReady,charge:cannonChargeTime,power:cannonPower,tick:updateCannon,deck:d=>{deck=d;allyUnlocked=()=>true;allyStageAllowed=()=>true;},combos:()=>ALLY_COMBOS,auto:cannonAuto,front:()=>data.bases.ally.frontX,saved:()=>localStorage.getItem(CANNON_LOADOUT_KEY)};'}),h=globalThis.__cannon;delete globalThis.__cannon;
 e.reset();let g=e.getGame();assert.equal(h.kind(),'basic');
-const basicCharge=h.charge();assert(h.equip('thunder'));assert.equal(h.kind(),'thunder');assert.equal(h.saved(),'thunder');assert.equal(h.charge(),Math.max(10,basicCharge+10));assert(!h.equip('unknown'));
+const basicCharge=h.charge();assert(h.equip('thunder'));assert.equal(h.kind(),'thunder');assert.equal(h.saved(),'thunder');assert.equal(h.charge(),basicCharge,'원작처럼 모든 대포의 충전 시간이 같다');assert(!h.equip('unknown'));
 g.running=true;g.paused=false;g.tutorial=99;g.money=1e9;g.spawnRules=[];
 assert(!h.equip('basic'));g.paused=true;assert(!h.equip('basic'));g.paused=false;
 for(const type of ['dog','metaldoge','zoge','pigge','red'])e.addUnit(type);
@@ -36,4 +36,6 @@ for(let i=0;i<10;i++){m1.kbTime=0;g.cannonCharge=h.charge();h.fire();}assert(m1.
 // 야옹컴: 메탈이 없으면 물 대포를 아낀다
 prepare('water');const lone=enemy('dog');lone.x=data_x();h.auto();assert(h.ready(),'메탈이 없으면 쏘지 않음');const mt=enemy('metaldoge',1000);mt.x=lone.x;h.auto();assert.equal(mt.hp,550);
 function data_x(){return e.units&&h.front()-2;}
+// 충전 시간: 보물을 다 모은 하네스에서 Lv.1 68초, Lv.10 50초(원작 최대 강화). 다크 라일락+실버 콤보 -15초, 아무리 줄여도 31.7초
+e.reset();e.getGame().running=false;h.deck([]);assert.equal(h.charge(1),68);assert.equal(h.charge(10),50);h.deck(['darklilac','silver']);assert.equal(h.charge(10),35);assert.equal(h.charge(1),53);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=99;assert.equal(h.charge(10),31.7);h.combos().find(c=>c.id==='metal-reload-103').cannonChargeCut=15;h.deck(['red','red','red','red','red','darklilac','silver']);assert.equal(h.charge(10),50,'둘째 줄은 콤보가 안 된다');
 console.log('PASS six cannons at original max level: selection/save, battle lock, charge, ranges, immunity, barrier, zombies, corpses, metal percentage and auto-fire');process.exit(0);

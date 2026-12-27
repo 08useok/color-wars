@@ -32,7 +32,7 @@ function equipCannon(id){
  if(typeof prepareBattleImages==='function')prepareBattleImages();
  return true;
 }
-{const before=cannonChargeTime;cannonChargeTime=function(...args){const sec=before(...args);return equippedCannon==='basic'?sec:Math.max(10,sec+10);};}
+// 충전 시간은 원작처럼 모든 대포가 같다(cannon.js).
 {const before=fireCannon;fireCannon=function(){
  if(equippedCannon==='basic')return before.apply(this,arguments);
  if(!cannonUsable()||!cannonReady())return false;

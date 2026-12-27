@@ -1,7 +1,7 @@
 const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs');
 const e=make({extraSetup:`globalThis.__combos810={all:ALLY_COMBOS,added:ALLY_COMBOS810,active:activeAllyCombos,apply:applyAllyComboStats,form:setForm,config(i,c,d){selectedStage=i;legendCrown=c;deck=d;}};`}),h=globalThis.__combos810;
 e.setProfile({level:30,readvents:true,maxIncome:true,trueFormsAll:true});
-assert.equal(h.added.length,4);assert.equal(new Set(h.all.map(c=>c.id)).size,h.all.length);
+assert.equal(h.added.length,5);assert.equal(new Set(h.all.map(c=>c.id)).size,h.all.length);
 for(const c of h.added)for(const id of c.members)assert(['rare','ex'].includes(e.gradeOf(id)),id+' 4star');
 const byId=id=>h.all.find(c=>c.id===id),research=byId('steady-relief-810'),fire=byId('covering-fire-810'),wall=byId('hold-the-line-810'),breath=byId('deep-sea-breath-810');
 const stage=e.stageList.findIndex(s=>s.legend),deck=['mintcyan','slate','magenta','obsidian','topaz','white','peach','indigo','lapis','darklilac'];
