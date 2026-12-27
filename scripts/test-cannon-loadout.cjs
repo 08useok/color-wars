@@ -41,4 +41,9 @@ e.reset();e.getGame().running=false;h.deck([]);assert.equal(h.charge(1),55.5);as
 // 강화 XP: 대포 위력은 그대로 242,000, 대포 충전은 절반 121,000. 실제 강화 버튼을 눌러 확인한다.
 {const T=e.training,buy=(title,key)=>{T.xp=1e6;T[key]=1;for(let i=0;i<9;i++){const card=h.cards().find(c=>String(c.innerHTML).includes('<h3>'+title+' '));card.children.at(-1).onclick();}assert.equal(T[key],10);return 1e6-T.xp;};
  assert.equal(buy('대포 위력','cannonPower'),242000);assert.equal(buy('대포 충전','cannonCharge'),121000);}
+// 충전 강화 반값 환급: 예전에 올린 만큼의 절반을 한 번만, 다른 저장값은 그대로.
+{const KEY='red-battle-training-v1',load=s=>{const store=s===undefined?{}:{[KEY]:s};const e=require('./full-harness.cjs')({savedStorage:store,extraSetup:'globalThis.__r={T:training,refund:chargeRefund,save:()=>{saveTraining();return localStorage.getItem("red-battle-training-v1")}};'});const r=globalThis.__r;delete globalThis.__r;return r;};
+ for(const [lv,want] of [[1,0],[2,500],[5,7500],[10,121000]]){const a=load(JSON.stringify({xp:1000,cannonCharge:lv,cannonPower:7}));assert.equal(a.refund,want);const kept=a.save();assert.equal(JSON.parse(kept).chargeRefunded,1);const b=load(kept);assert.equal(b.refund,0);assert.equal(b.T.cannonCharge,lv);assert.equal(b.T.cannonPower,7);}
+ for(const bad of [undefined,'null','{}',JSON.stringify({xp:5,cannonCharge:'x'})])assert.equal(load(bad).refund,0);
+ const full=load(JSON.stringify({xp:1000,cannonCharge:10})),done=load(JSON.stringify({xp:1000,cannonCharge:10,chargeRefunded:1}));assert.equal(full.T.xp-done.T.xp,121000);}
 console.log('PASS six cannons at original max level: selection/save, battle lock, charge, ranges, immunity, barrier, zombies, corpses, metal percentage and auto-fire');process.exit(0);

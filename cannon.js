@@ -22,6 +22,14 @@ for(const k of ['cannonPower','cannonCharge']){
  const v=SUBSPECIES_SAVED_TRAINING?.[k];// 저장된 강화 단계 복원 (game.js가 모르는 키라 따로 읽는다)
  training[k]=Number.isInteger(v)?Math.max(1,Math.min(CANNON.maxLevel,v)):1;
 }
+// 충전 강화가 반값이 되기 전에 올린 사람에게 더 낸 XP를 한 번 돌려준다. XP와 표시가 같은 저장 칸에 함께 저장되므로,
+// 저장 전에 창을 닫으면 다음 접속 때 다시 계산될 뿐 두 번 받지 않는다.
+let chargeRefund=0;
+if(SUBSPECIES_SAVED_TRAINING?.chargeRefunded!==1){
+ chargeRefund=CANNON.upgradeCost.slice(0,training.cannonCharge-1).reduce((s,c)=>s+c*(1-CANNON.chargeCostRate),0);
+ training.xp+=chargeRefund;
+}
+training.chargeRefunded=1;
 function cannonState(){if(game.cannonCharge===undefined){game.cannonCharge=0;game.cannonWaves=[]}}
 function cannonReady(){cannonState();return game.cannonCharge>=cannonChargeTime()}
 function cannonUsable(){return !!game.running&&!game.ended&&!game.paused&&!game.assetsLoading&&game.tutorial>=6}
@@ -90,7 +98,7 @@ renderBaseUpgrade=function(){
  for(const [k,title,desc,fmt] of [['cannonPower','대포 위력','냥코 대포가 주는 피해',l=>cannonPower(l).toLocaleString()],['cannonCharge','대포 충전','발사 뒤 다시 충전되는 시간',l=>cannonChargeTime(l)+'초']]){
   const lv=training[k],max=CANNON.maxLevel,cost=CANNON.upgradeCost[lv-1]*(k==='cannonCharge'?CANNON.chargeCostRate:1),c=document.createElement('article');
   c.className='training-card';
-  c.innerHTML=`<h3>${title} <small>Lv.${lv} / ${max}</small></h3><p>${desc}<br>${fmt(lv)}${lv<max?' → '+fmt(lv+1):''}</p>`;
+  c.innerHTML=`<h3>${title} <small>Lv.${lv} / ${max}</small></h3><p>${desc}<br>${fmt(lv)}${lv<max?' → '+fmt(lv+1):''}${k==='cannonCharge'&&chargeRefund?`<br>강화 비용이 절반이 되어 더 낸 ${chargeRefund.toLocaleString()} XP를 돌려받았어요.`:''}</p>`;
   const b=document.createElement('button');
   b.textContent=lv>=max?'최대 레벨':cost.toLocaleString()+' XP · 강화';
   b.disabled=lv>=max||training.xp<cost;
