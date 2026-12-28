@@ -21,8 +21,8 @@ const ZOMBIES={
  // 위키 좀비 33종 중 이 게임에 짝 적이 있는 것 (수치는 위키 100% 기준, 속도·사거리는 짝 적의 이 게임 값에 맞춤)
  zbore:{base:'bore',name:'레게 보어',hp:400000,atk:4500,interval:.367,speed:11,range:4.4,reward:1800,knockbacks:2,area:true,reviveDelay:5},// Dread Bore: 샤이 보어보다 훨씬 빠르다
  zcapy:{base:'capy',name:'토로린초',hp:390000,atk:38000,interval:1.1,speed:3.5,range:16.75,reward:550,knockbacks:2,reviveDelay:6.67},// Zapy
- zbrollow:{base:'brollow',name:'좀비 제비',traits:['zombie','floating'],hp:4500,atk:10000,interval:4.57,speed:49.5,range:7.5,reward:150,knockbacks:1,area:true,reviveHp:1,reviveDelay:6.67},// Zollow: 100% 체력으로 부활
- zcamelle:{base:'camelle',name:'좀비 낙타',hp:120000,atk:5937,interval:3,speed:4.29,range:18.7,reward:1500,knockbacks:1,area:true,reviveCount:99,reviveHp:1,reviveDelay:8},// Zamelle: 무한 부활
+ zbrollow:{base:'brollow',name:'좀비 제비',traits:['zombie','floating'],hp:4500,atk:10000,interval:137/30,speed:55*.5367,range:100*.034,zoneMin:0,zoneMax:222*.034,backRange:200*.034,windup:1/30,attackDuration:137/30,poisonChance:1,poisonPct:.8,reward:150,knockbacks:1,area:true,reviveHp:1,reviveDelay:200/30},// Zollow: 100% 체력으로 부활
+ zcamelle:{base:'camelle',name:'좀비 낙타',hp:120000,atk:5937,interval:3,speed:6*.5367,range:18.7,castleMult:4,windup:11/30,attackDuration:47/30,reward:1500,knockbacks:1,area:true,reviveCount:99,reviveHp:1,reviveDelay:8},// Zamelle: 무한 부활
  zostrich:{base:'ostrich',name:'언데드 타조',hp:1600000,atk:23000,interval:.57,speed:8.58,range:8.8,reward:1080,knockbacks:4,area:true,reviveCount:99,reviveDelay:6},// Oldstrich: 무한 부활
  zdagshund:{base:'dagshund',name:'데스도그',hp:800000,atk:30000,interval:6.4,speed:4,range:14.7,reward:800,knockbacks:1,area:true,freezeChance:1,freezeDuration:2,reviveHp:1,reviveDelay:8},// Deathshund: 움직임을 멈춘다 100%
  zduche:{base:'duche',name:'좀비 오리룰루',hp:17500,atk:17000,interval:.87,speed:8,range:4,reward:300,knockbacks:1,area:true,reviveHp:1,reviveDelay:20},// Zuche: 20초 뒤 100%로 부활
@@ -161,7 +161,7 @@ renderStageMenu();
   zseal:'좀비가 된 바다레오파드. 넓게 할퀸다.',zcroco:'뼈만 남은 좀비 아거. 약하지만 재빠르다.',zkangaroo:'좀비가 된 캥거류. 빠르게 달려와 세게 친다.',
   zbear:'좀비가 된 곰선생. 멀리까지 닿는 범위 공격을 한다.',zbore:'좀비가 된 샤이 보어. 엄청나게 빠르게 달려와 범위로 몰아친다.',zthrillerz:'좀비가 된 놈놈놈 3인조. 공격력이 매우 높다.',
   zdagshund:'좀비가 된 핫도그. 먼 거리에 범위 공격을 하고, 맞은 아군을 반드시 2초간 멈추게 한다.',zduche:'좀비가 된 오리룰루. 공격력이 매우 높다.',
-  zcamelle:'좀비가 된 혹부리 낙타. 아주 먼 거리에 범위 공격을 한다.'
+  zcamelle:'좀비가 된 혹부리 낙타. 아주 먼 거리에 범위 공격을 하고, 성에는 피해를 4배로 준다.'
  };
  const times=n=>n>=99?'끝없이':n===1?'한 번':n+'번';
  for(const [id,flavor] of Object.entries(Z_FLAVOR)){

@@ -9,7 +9,7 @@ ZOMBIE_CHAPTERS[9]={final:COSMOS2_END-1,strength:1,chapMag:1,label:'우주편 2�
  }
 }
 // 제비족은 이제 침공에도 나오므로 도감에 올린다.
-if(!ENEMY_TEXT.zbrollow)ENEMY_TEXT.zbrollow='좀비·떠 있는 적. 체력은 적지만 아주 빠르게 날아와 1만 피해의 범위 공격을 한다. 쓰러져도 6.7초 뒤 체력 100%로 한 번 되살아나니 좀비 킬러로 마무리하자.';
+if(!ENEMY_TEXT.zbrollow)ENEMY_TEXT.zbrollow='좀비·떠 있는 적. 체력은 적지만 아주 빠르게 날아와 앞뒤로 공격하고, 맞은 아군의 최대 체력 80%를 깎는 독을 쓴다. 독 무효가 없으면 두 번을 못 버틴다. 쓰러져도 6.7초 뒤 체력 100%로 한 번 되살아나니 좀비 킬러로 마무리하자.';
 if(!ENEMY_ORDER.includes('zbrollow'))ENEMY_ORDER.push('zbrollow');
 zombieCodexIndex=null;
 renderStageMenu();
