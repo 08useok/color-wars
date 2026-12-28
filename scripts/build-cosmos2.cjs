@@ -13,7 +13,7 @@ const byDb={};for(const o of map)byDb[o.db]=o.isNew?NEW[o.db]:o.game;
 const byEn={};for(const o of map)byEn[norm(o.en)]=byDb[o.db];
 const sec=f=>Math.round(f/30*100)/100;
 const pct=s=>parseInt(String(s).replace(/[^\d]/g,''),10);
-const kor=id=>({ultrabaabaa:'울트라 메에메에',kidtappa:'마나부 군',ribbo:'게콕',kamisamaserious:'신님(진심)'}[id]||D.UNIT_NAMES[id]||id);
+const kor=id=>({ultrabaabaa:'울트라 메에메에',kidtappa:'배움군',ribbo:'개구링',kamisamaserious:'신 (진심)'}[id]||D.UNIT_NAMES[id]||id);
 function rule(row){// DB 표 한 줄: [BOSS, '', 이름#번호, 배율, 출현수, 성연동, 첫등장F, 재등장F]
  const db=(row[2].split('#')[1])||'',jp=row[2].split('#')[0];
  if(db==='023')return null;// 표지판 아가씨: 900초 제한 적, 이전 장처럼 구현하지 않음

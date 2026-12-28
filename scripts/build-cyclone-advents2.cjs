@@ -4,20 +4,20 @@ const fs=require('fs'),path=require('path');
 const root=path.resolve(__dirname,'..');
 const atlas=id=>{const a=JSON.parse(fs.readFileSync(path.join(root,'reference-sheets/cyclone-71/atlas',id+'.atlas.json'),'utf8')),f=x=>JSON.stringify(x);
  return `{scale:0.68,left:21,sheet:'assets/anim_${id}.webp',walkStep:8/30,attackStep:2,walk:${f(a.walk)},attack:${f(a.attack)},hurt:${f(a.hurt)}}`};
-const code=`// 7.1: 사이클론 강림 5·6번째 — 메탈 사이클론("진격의 철부스러기")과 에이리언 코스믹 사이클론("진격의 블랙홀"), 보상 아군 실버 아종·스칼렛 아종.
+const code=`// 7.1: 사이클론 강림 5·6번째 — 메탈 사이클론("진격의 철부스러기")과 에이리언 스페이스 사이클론("진격의 블랙홀"), 보상 아군 실버 아종·스칼렛 아종.
 // scripts/build-cyclone-advents2.cjs 로 만든다. 원작 자료: battlecats-db 메탈사이클론 073·스페이스사이클론 181, miraheze Attack on Titanium (Insane)·Black Hole Rising (Insane).
 // cyclone-advents.js의 등록 함수(registerCycloneAlly/Boss/Event)를 쓰고, 저장된 클리어 번호가 밀리지 않도록 스테이지 목록 맨 끝(cosmos2.js 뒤)에 붙인다.
 (function(){
  if(typeof registerCycloneEvent!=='function')return;
  // ── 보스 (HP·공격력·간격·넉백은 원작 100%, 사거리 ×0.034, 이동 ×0.67, 공격 간격은 사이클론 공통 5프레임)
  CYCLONE_BOSSES.metalcyclone={name:'메탈 사이클론',hp:777777,atk:77000,range:65,speed:2,knockbacks:10,traits:['metal']};
- CYCLONE_BOSSES.cosmiccyclone={name:'코스믹 사이클론',hp:1499999,atk:9999,range:240,speed:4,knockbacks:3,traits:['alien','floating'],atkDownChance:.1,atkDownPct:.9,atkDownDuration:10,strengthen:{at:.3,mult:2}};
+ CYCLONE_BOSSES.cosmiccyclone={name:'스페이스 사이클론',hp:1499999,atk:9999,range:240,speed:4,knockbacks:3,traits:['alien','floating'],atkDownChance:.1,atkDownPct:.9,atkDownDuration:10,strengthen:{at:.3,mult:2}};
  registerCycloneBoss('metalcyclone',CYCLONE_BOSSES.metalcyclone);registerCycloneBoss('cosmiccyclone',CYCLONE_BOSSES.cosmiccyclone);
  data.units.cosmiccyclone.reward=999;// 원작 처치 수입(메탈 사이클론 3,000, 코스믹 999)
  NEW_ATLASES.metalcyclone=${atlas('metalcyclone')};
  NEW_ATLASES.cosmiccyclone=${atlas('cosmiccyclone')};
  ENEMY_TEXT.metalcyclone='메탈 사이클론. 쉬지 않고 범위 공격을 퍼붓는 메탈 속성이다. 크리티컬이 아니면 피해를 1밖에 받지 않고 체력이 777,777이지만 넉백이 10번이라, 멀리 밀어 놓고 크리티컬로 잡아야 한다.';
- ENEMY_TEXT.cosmiccyclone='코스믹 사이클론. 에이리언·떠 있는 적. 사거리가 사이클론 중 긴 편이고, 10% 확률로 맞은 아군의 공격력을 10초간 10%로 낮추며 체력 30% 이하에서는 공격력이 2배가 된다. 에이리언·떠 있는 적 대응 아군과 멀리서 멈추게 하는 아군이 필요하다.';
+ ENEMY_TEXT.cosmiccyclone='스페이스 사이클론. 에이리언·떠 있는 적. 사거리가 사이클론 중 긴 편이고, 10% 확률로 맞은 아군의 공격력을 10초간 10%로 낮추며 체력 30% 이하에서는 공격력이 2배가 된다. 에이리언·떠 있는 적 대응 아군과 멀리서 멈추게 하는 아군이 필요하다.';
  // ── 보상 아군(레어, 기존 사이클론 아군과 같은 형식). 그림은 부모 색 아군(실버·스칼렛)을 색만 바꾼 임시 그림이다.
  CYCLONE_ALLIES.hulasilver={name:'훌라 실버',evolved:'훌라 마스터 실버',color:'#c4cbd6',hp:21000,atk:1500,interval:3,range:8,cost:700,cooldown:12,role:'메탈 정지 지원',extra:{statusVs:['metal'],freezeChance:.6,freezeDuration:1.5},profile:'실버의 독립 아종. 몸에 훌라후프를 돌리다 보면 철부스러기가 따라 돈다고 믿는 운동 마니아. 메탈 적을 후프로 휘감아 잠시 멈추게 한다.'};
  CYCLONE_ALLIES.drumscarlet={name:'군악 스칼렛',evolved:'군악대장 스칼렛',color:'#d6402f',hp:18000,atk:1400,interval:2.8,range:10,cost:650,cooldown:10,role:'메탈 약화 지원',extra:{statusVs:['metal'],atkDownChance:.4,atkDownPct:.5,atkDownDuration:6},profile:'스칼렛의 독립 아종. 박자를 한 치도 틀리지 않는 군악대 북잡이. 힘찬 북소리로 메탈 적의 공격력을 반으로 떨어뜨린다.'};

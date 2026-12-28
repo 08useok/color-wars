@@ -42,7 +42,7 @@ const ADVENT_MID={
  earphonered:[
   [{type:'pigge',at:{t:15},delay:[10,16],mag:300},{type:'seal',at:{t:35},delay:[18,26],mag:300},{type:'kangaroo',at:{hp:75},count:2,delay:[2,4],mag:400}],
   [{type:'pigge',at:{t:12},delay:[8,14],mag:400},{type:'seal',at:{t:25},delay:[14,20],mag:400},{type:'rhino',at:{t:40},delay:[20,30],mag:400},{type:'kangaroo',at:{hp:70},count:3,delay:[2,4],mag:500},{type:'bear',at:{hp:50},count:1,mag:500}]],
- // 탄(사냥): 천사 — 빠른 가브리엘 떼와 천사 하마양(천사 초데미지가 빛나는 곳) + 캥거류, 고난도는 곰선생
+ // 탄(사냥): 천사 — 빠른 천사 가브리엘 떼와 천사 하마양(천사 초데미지가 빛나는 곳) + 캥거류, 고난도는 곰선생
  shotguntan:[
   [{type:'gabriel',at:{t:10},delay:[3,6],mag:300},{type:'heavenlyhippoe',at:{t:30},delay:[20,28],mag:300},{type:'kangaroo',at:{hp:70},count:2,delay:[2,4],mag:400}],
   [{type:'gabriel',at:{t:8},delay:[2,5],mag:400},{type:'heavenlyhippoe',at:{t:25},delay:[14,20],mag:400},{type:'kangaroo',at:{hp:55},count:3,delay:[2,4],mag:500},{type:'bear',at:{hp:75},count:1,mag:500}]]};

@@ -436,15 +436,15 @@ const LEGEND_STAGES5=[
   {name:'황제의 야옹이',flag:'🐫',hp:550000,max:10,xp:1900,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 대갈이군 · 대디·쉐도우 복서·놈놈놈 (최대 1600%)'},
   {name:'몽키매직',flag:'🐫',hp:250000,max:10,xp:1805,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 쿠로사와 감독 · 벽 멍뭉이·블랙 고릴라저씨·악의제왕 야옹마 (최대 1600%)',drop:{speed:0.01}},
   {name:'이국의 문',flag:'🐫',hp:300000,max:10,xp:1900,sky:'#f3d9a6',land:'#c49a5a',desc:'스승·부엉이 눈썹·다람G (최대 800%)',drop:{nyan:0.01}},
-  {name:'마르코폴로드',flag:'🐫',hp:3000000,max:10,xp:1900,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 맴매 선생 · 살의의 멍뭉이·가브리엘·멍뭉이 (최대 3000%)',drop:{speed:0.01}},
+  {name:'마르코폴로드',flag:'🐫',hp:3000000,max:10,xp:1900,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 맴매 선생 · 살의의 멍뭉이·천사 가브리엘·멍뭉이 (최대 3000%)',drop:{speed:0.01}},
   {name:'돼지 잔반',flag:'🐫',hp:700000,max:10,xp:1805,sky:'#f3d9a6',land:'#c49a5a',desc:'벽 멍뭉이·샤이 보어·빨간 털의 낼름이 (최대 200%)'},
-  {name:'물귀신의 식은땀',flag:'🐫',hp:500000,max:10,xp:2280,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 천사 개복치 · 빨간 털의 낼름이·천사 곤잘레스·가브리엘 (최대 1400%)',drop:{nyan:0.01}},
+  {name:'물귀신의 식은땀',flag:'🐫',hp:500000,max:10,xp:2280,sky:'#f3d9a6',land:'#c49a5a',desc:'보스 천사 개복치 · 빨간 털의 낼름이·천사 곤잘레스·천사 가브리엘 (최대 1400%)',drop:{nyan:0.01}},
   {name:'유비무환',flag:'🕯️',hp:480000,max:12,xp:1615,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 타조동호회 · 다람G·구구·나나나난나방 (최대 2400%)'},
   {name:'폐쇄공포증',flag:'🕯️',hp:380000,max:12,xp:1710,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 대갈이군 · 벽 멍뭉이·하이 에너지·살의의 멍뭉이 (최대 1000%)',drop:{speed:0.01}},
   {name:'적색경보',flag:'🕯️',hp:255000,max:7,xp:1710,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 악의제왕 야옹마 · 엘리트래빗·빨간 털의 낼름이·투뿔소 (최대 2200%)',drop:{nyan:0.01}},
   {name:'인생의 함정',flag:'🕯️',hp:500000,max:10,xp:1805,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 천사 개복치 · 다람G·샤이 보어 (최대 1800%)',drop:{speed:0.01}},
-  {name:'희미한 만종',flag:'🕯️',hp:400000,max:10,xp:1900,sky:'#3e3a4a',land:'#5a4e44',desc:'핫도그·구구·가브리엘 (최대 1200%)'},
-  {name:'언더월드',flag:'🕯️',hp:330000,max:6,xp:2375,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 블랙 맴매 · 쉐도우 복서·빨간 털의 낼름이·가브리엘 (최대 1200%)',drop:{xp:27000,xpChance:0.05}},
+  {name:'희미한 만종',flag:'🕯️',hp:400000,max:10,xp:1900,sky:'#3e3a4a',land:'#5a4e44',desc:'핫도그·구구·천사 가브리엘 (최대 1200%)'},
+  {name:'언더월드',flag:'🕯️',hp:330000,max:6,xp:2375,sky:'#3e3a4a',land:'#5a4e44',desc:'보스 블랙 맴매 · 쉐도우 복서·빨간 털의 낼름이·천사 가브리엘 (최대 1200%)',drop:{xp:27000,xpChance:0.05}},
   {name:'억만장자의 현관',flag:'🏰',hp:490000,max:15,xp:1615,sky:'#5a3f5e',land:'#7a5a4a',desc:'보스 늘보보 · 다람G·놈 1·된장 푸들 (최대 6000%)'},
   {name:'욕실',flag:'🏰',hp:480000,max:12,xp:1710,sky:'#5a3f5e',land:'#7a5a4a',desc:'타조동호회·스승·놈 1 (최대 400%)',drop:{speed:0.01}},
   {name:'멋쟁이 VIP룸',flag:'🏰',hp:755000,max:7,xp:1710,sky:'#5a3f5e',land:'#7a5a4a',desc:'보스 대디 · 메탈 멍뭉이·핫도그·된장 푸들 (최대 2400%)',drop:{nyan:0.01}},
@@ -454,7 +454,7 @@ const LEGEND_STAGES5=[
   {name:'배신의 연회',flag:'🌘',hp:490000,max:15,xp:1520,sky:'#2a2d48',land:'#4a4560',desc:'벽 멍뭉이·메탈 멍뭉이·하이 에너지 (최대 200%)',drop:{xp:152000,xpChance:0.1}},
   {name:'종연의 카타르시스',flag:'🌘',hp:500000,max:20,xp:1615,sky:'#2a2d48',land:'#4a4560',desc:'보스 놈놈놈 · 놈 1 (최대 1400%)',drop:{xp:161500,xpChance:0.1}},
   {name:'검은 예감',flag:'🌘',hp:696000,max:11,xp:1710,sky:'#2a2d48',land:'#4a4560',desc:'보스 블랙 맴매 · 살의의 멍뭉이·블랙 두드리·블랙 고릴라저씨 (최대 800%)',drop:{xp:171000,xpChance:0.1}},
-  {name:'부서진 가면',flag:'🌘',hp:750000,max:10,xp:1805,sky:'#2a2d48',land:'#4a4560',desc:'보스 천사 개복치 · 천사 하마양·천사 곤잘레스·가브리엘 (최대 150%)',drop:{xp:180500,xpChance:0.1}},
+  {name:'부서진 가면',flag:'🌘',hp:750000,max:10,xp:1805,sky:'#2a2d48',land:'#4a4560',desc:'보스 천사 개복치 · 천사 하마양·천사 곤잘레스·천사 가브리엘 (최대 150%)',drop:{xp:180500,xpChance:0.1}},
   {name:'아가페의 우리',flag:'🌘',hp:800000,max:10,xp:1900,sky:'#2a2d48',land:'#4a4560',desc:'구구·대갈이군·코알락교 (최대 600%)',drop:{xp:190000,xpChance:0.1}},
   {name:'적여우의 성자',flag:'🌘',hp:560000,max:12,xp:2850,sky:'#2a2d48',land:'#4a4560',desc:'보스 꼬맹이 야옹마 · 맴매 선생·메탈 멍뭉이·천사 하마양 (최대 800%)'},
   {name:'로얄 밀크티',flag:'⚔️',hp:520000,max:12,xp:1520,sky:'#c9b8a0',land:'#8a6f52',desc:'보스 코알락교 · 천사 뼝아리젤·엘리트래빗·살의의 멍뭉이 (최대 2500%)',drop:{xp:152000,xpChance:0.1}},
@@ -498,7 +498,7 @@ const LEGEND6_START=STAGES.length;
 LEGEND_STAGES6.forEach((t,j)=>STAGES.push({...t,gap:4,wave:0,chapter:4,legend:{k:180+j},maxEnemies:t.max}));
 LEGEND_STAGES.push(...LEGEND_STAGES6);
 // Into the Future chapter 3 (미래편 3장): the same 48 places with the original chapter-3 line-ups (battlecats-db), chapter 7
-// in the code. Its own two 억제기 (심해의 소용돌이 / 달); the Moon boss is 폭주의 냥코무트.
+// in the code. Its own two 억제기 (심해의 소용돌이 / 달); the Moon boss is 폭주한 고양이무트.
 const FUTURE3_STAGES=[
  {name:'일본',flag:'🇯🇵',hp:8000,max:8,xp:1000,bg:'day',desc:'보스 멍뭉이 · 최대 800%'},
  {name:'한국',flag:'🇰🇷',hp:8000,max:8,xp:1300,bg:'day',desc:'최대 800%'},
@@ -523,7 +523,7 @@ const FUTURE3_STAGES=[
  {name:'필리핀',flag:'🇵🇭',hp:130000,max:10,xp:7000,bg:'day',desc:'최대 1200%'},
  {name:'싱가포르',flag:'🇸🇬',hp:160000,max:10,xp:7300,bg:'day',desc:'보스 놈놈놈 · 최대 1200%'},
  {name:'호주',flag:'🇦🇺',hp:150000,max:9,xp:7600,bg:'day',desc:'최대 1200%'},
- {name:'심연의 소용돌이',flag:'🌀',hp:400000,max:10,xp:7900,bg:'abyss',desc:'보스 에일리언 맴매 · 최대 1500%'},
+ {name:'심연의 소용돌이',flag:'🌀',hp:400000,max:10,xp:7900,bg:'abyss',desc:'보스 패러사이트 맴매 · 최대 1500%'},
  {name:'마다가스카르',flag:'🇲🇬',hp:200000,max:10,xp:8200,bg:'dusk',desc:'최대 600%'},
  {name:'케냐',flag:'🇰🇪',hp:240000,max:10,xp:8500,bg:'dusk',desc:'보스 아거 · 최대 1500%'},
  {name:'사우디아라비아',flag:'🇸🇦',hp:180000,max:9,xp:8800,bg:'dusk',desc:'최대 1500%'},
@@ -533,7 +533,7 @@ const FUTURE3_STAGES=[
  {name:'남아프리카',flag:'🇿🇦',hp:320000,max:8,xp:10000,bg:'dusk',desc:'신규 적 찡찡어 · 최대 1500%'},
  {name:'아르헨티나',flag:'🇦🇷',hp:300000,max:12,xp:10300,bg:'dusk',desc:'보스 멍뭉이 · 최대 1500%'},
  {name:'이스터섬',flag:'🗿',hp:350000,max:9,xp:10600,bg:'dusk',desc:'보스 대갈이군 · 최대 1500%'},
- {name:'마추픽추',flag:'🇵🇪',hp:320000,max:9,xp:10900,bg:'dusk',desc:'보스 거장 · 최대 1500%'},
+ {name:'마추픽추',flag:'🇵🇪',hp:320000,max:9,xp:10900,bg:'dusk',desc:'보스 할배 늘보보 · 최대 1500%'},
  {name:'콜롬비아',flag:'🇨🇴',hp:330000,max:8,xp:11200,bg:'dusk',desc:'보스 블랙 두드리 · 최대 400%'},
  {name:'자메이카',flag:'🇯🇲',hp:300000,max:8,xp:11500,bg:'night',desc:'최대 1500%'},
  {name:'멕시코',flag:'🇲🇽',hp:350000,max:8,xp:11800,bg:'night',desc:'보스 샤이 보어 · 최대 1500%'},
@@ -545,9 +545,9 @@ const FUTURE3_STAGES=[
  {name:'뉴욕',flag:'🇺🇸',hp:500000,max:8,xp:13600,bg:'night',desc:'보스 엘리자베스 56세 · 최대 1800%'},
  {name:'NASA',flag:'🚀',hp:510000,max:7,xp:13900,bg:'night',desc:'보스 대머리군 · 최대 600%'},
  {name:'버뮤다',flag:'🇧🇲',hp:530000,max:8,xp:13900,bg:'night',desc:'보스 찡찡어 · 최대 1800%'},
- {name:'브라질',flag:'🇧🇷',hp:480000,max:8,xp:13900,bg:'night',desc:'신규 적 거장 · 최대 1800%'},
+ {name:'브라질',flag:'🇧🇷',hp:480000,max:8,xp:13900,bg:'night',desc:'신규 적 할배 늘보보 · 최대 1800%'},
  {name:'부유 대륙',flag:'☁️',hp:750000,max:9,xp:14200,bg:'sky',desc:'보스 놈놈놈 · 최대 1800%'},
- {name:'달',flag:'🌕',hp:600000,max:9,xp:14500,bg:'moon',desc:'보스 폭주의 냥코무트 · 신규 적 알파카 · 최대 1000%'}
+ {name:'달',flag:'🌕',hp:600000,max:9,xp:14500,bg:'moon',desc:'보스 폭주한 고양이무트 · 신규 적 알파카 · 최대 1000%'}
 ];
 const FUTURE3_START=STAGES.length;
 FUTURE3_STAGES.forEach((t,k)=>STAGES.push({name:FUTURE_STAGES[k].name,flag:FUTURE_STAGES[k].flag,hp:t.hp,gap:4,wave:0,...FUTURE_BG[t.bg],desc:t.desc,chapter:7,future:true,maxEnemies:t.max,xp:t.xp*FUTURE_XP_SCALE}));
@@ -566,46 +566,46 @@ const COSMOS_STAGES=[
  {name:'수성',flag:'⚪',hp:90000,max:15,xp:2500,bg:'star',desc:'최대 800%'},
  {name:'태양',flag:'☀️',hp:100000,max:12,xp:2800,bg:'star',desc:'보스 대머리군 · 최대 800%'},
  {name:'우라노스',flag:'🔵',hp:100000,max:10,xp:3100,bg:'star',desc:'보스 불칸 보어 · 최대 600%'},
- {name:'넵튠',flag:'🔷',hp:120000,max:12,xp:3400,bg:'star',desc:'보스 그레고리 장군 · 최대 800%'},
+ {name:'넵튠',flag:'🔷',hp:120000,max:12,xp:3400,bg:'star',desc:'보스 고릴 장군 · 최대 800%'},
  {name:'트리톤',flag:'🧊',hp:90000,max:10,xp:3700,bg:'star',desc:'최대 250%'},
  {name:'플루토',flag:'🌑',hp:110000,max:10,xp:4000,bg:'star',desc:'보스 멍뭉이 · 최대 1000%'},
  {name:'붉은 직사각형 성운',flag:'🟥',hp:120000,max:13,xp:4300,bg:'nebula',desc:'최대 1000%'},
- {name:'에스키모 성운',flag:'🌀',hp:140000,max:12,xp:4600,bg:'nebula',desc:'보스 엄마빠옹 · 최대 1000%'},
+ {name:'에스키모 성운',flag:'🌀',hp:140000,max:12,xp:4600,bg:'nebula',desc:'보스 하하빠옹 · 최대 1000%'},
  {name:'고양이눈 성운',flag:'👁️',hp:125000,max:13,xp:4900,bg:'nebula',desc:'최대 1000%'},
  {name:'알 성운',flag:'🥚',hp:145000,max:10,xp:5200,bg:'nebula',desc:'보스 쿠만츄 · 최대 1000%'},
  {name:'호리병박 성운',flag:'🫙',hp:130000,max:10,xp:5500,bg:'nebula',desc:'최대 200%'},
  {name:'알타이르',flag:'⭐',hp:150000,max:15,xp:5800,bg:'deep',desc:'최대 1000%'},
- {name:'시리우스',flag:'⭐',hp:175000,max:10,xp:6100,bg:'deep',desc:'보스 화백 · 최대 1000%'},
+ {name:'시리우스',flag:'⭐',hp:175000,max:10,xp:6100,bg:'deep',desc:'보스 거장 · 최대 1000%'},
  {name:'카노푸스',flag:'⭐',hp:125000,max:10,xp:6400,bg:'deep',desc:'최대 250%'},
  {name:'베가',flag:'⭐',hp:150000,max:10,xp:6700,bg:'deep',desc:'보스 살의의 멍뭉이 · 최대 250%'},
  {name:'알데바란',flag:'⭐',hp:180000,max:10,xp:7000,bg:'deep',desc:'최대 1000%'},
  {name:'베텔게우스',flag:'⭐',hp:160000,max:10,xp:7300,bg:'deep',desc:'보스 천사 하마양 · 최대 150%'},
- {name:'데네브',flag:'⭐',hp:200000,max:8,xp:7600,bg:'deep',desc:'보스 캡틴 모구 · 최대 1200%'},
+ {name:'데네브',flag:'⭐',hp:200000,max:8,xp:7600,bg:'deep',desc:'보스 캡틴 두더더지 · 최대 1200%'},
  {name:'과자 행성',flag:'🍪',hp:175000,max:10,xp:7900,bg:'deep',desc:'최대 1200%'},
  {name:'사이타 별',flag:'🌟',hp:205000,max:15,xp:8200,bg:'alien',desc:'최대 1200%'},
  {name:'괴황성',flag:'🌟',hp:225000,max:4,xp:8500,bg:'alien',desc:'최대 100%'},
  {name:'대마젤란 성운',flag:'🌌',hp:200000,max:10,xp:8800,bg:'alien',desc:'최대 1200%'},
  {name:'부타라 별',flag:'🐷',hp:220000,max:12,xp:9100,bg:'alien',desc:'최대 500%'},
  {name:'모스칸다그',flag:'🌟',hp:240000,max:10,xp:9400,bg:'alien',desc:'최대 250%'},
- {name:'콜론 별',flag:'🌟',hp:275000,max:12,xp:9700,bg:'alien',desc:'보스 스페이스맨 보그 · 최대 500%'},
+ {name:'콜론 별',flag:'🌟',hp:275000,max:12,xp:9700,bg:'alien',desc:'보스 스페이스 개복치 · 최대 500%'},
  {name:'야키소판',flag:'🍜',hp:240000,max:15,xp:10000,bg:'alien',desc:'최대 1200%'},
  {name:'매실 별',flag:'🍑',hp:300000,max:9,xp:10300,bg:'alien',desc:'보스 샤이 보어 · 최대 1200%'},
  {name:'다라라라',flag:'🌟',hp:280000,max:10,xp:10600,bg:'alien',desc:'최대 1200%'},
  {name:'마이도무리',flag:'🌟',hp:250000,max:10,xp:10900,bg:'alien',desc:'보스 쿠만츄 · 최대 500%'},
  {name:'멜토즈',flag:'🌟',hp:300000,max:15,xp:11200,bg:'alien',desc:'최대 100%'},
  {name:'우랄루',flag:'🌟',hp:325000,max:10,xp:11500,bg:'alien',desc:'보스 불칸 보어 · 최대 500%'},
- {name:'아구하무무',flag:'🌟',hp:350000,max:10,xp:11800,bg:'alien',desc:'보스 엄마빠옹 · 최대 250%'},
- {name:'소모론',flag:'🌟',hp:320000,max:10,xp:12100,bg:'alien',desc:'보스 캡틴 모구 · 최대 1500%'},
- {name:'아바 부아',flag:'🌟',hp:360000,max:20,xp:12400,bg:'alien',desc:'보스 스페이스맨 보그 · 최대 500%'},
+ {name:'아구하무무',flag:'🌟',hp:350000,max:10,xp:11800,bg:'alien',desc:'보스 하하빠옹 · 최대 250%'},
+ {name:'소모론',flag:'🌟',hp:320000,max:10,xp:12100,bg:'alien',desc:'보스 캡틴 두더더지 · 최대 1500%'},
+ {name:'아바 부아',flag:'🌟',hp:360000,max:20,xp:12400,bg:'alien',desc:'보스 스페이스 개복치 · 최대 500%'},
  {name:'티탄',flag:'🛰️',hp:300000,max:20,xp:12700,bg:'alien',desc:'보스 샤이 보어 · 최대 1500%'},
  {name:'데스스탄',flag:'💀',hp:330000,max:10,xp:13000,bg:'void',desc:'보스 대머리군 · 최대 600%'},
  {name:'고릴라의 행성',flag:'🦍',hp:400000,max:10,xp:13300,bg:'void',desc:'최대 1800%'},
  {name:'초이바트론 별',flag:'🤖',hp:320000,max:50,xp:13600,bg:'void',desc:'최대 1800%'},
  {name:'크림슨 별',flag:'❤️',hp:360000,max:10,xp:13900,bg:'void',desc:'최대 1500%'},
- {name:'N77 성운',flag:'🌌',hp:350000,max:20,xp:13900,bg:'void',desc:'보스 화백 · 최대 1800%'},
+ {name:'N77 성운',flag:'🌌',hp:350000,max:20,xp:13900,bg:'void',desc:'보스 거장 · 최대 1800%'},
  {name:'안드로메다',flag:'🌌',hp:400000,max:10,xp:13900,bg:'void',desc:'보스 불칸 보어 · 최대 1800%'},
- {name:'블랙홀',flag:'⚫',hp:450000,max:9,xp:14200,bg:'void',desc:'보스 스페이스맨 보그 · 최대 600%'},
- {name:'빅뱅',flag:'💥',hp:600000,max:30,xp:14500,bg:'void',desc:'보스 신님 · 최대 100%'}
+ {name:'블랙홀',flag:'⚫',hp:450000,max:9,xp:14200,bg:'void',desc:'보스 스페이스 개복치 · 최대 600%'},
+ {name:'빅뱅',flag:'💥',hp:600000,max:30,xp:14500,bg:'void',desc:'보스 신 · 최대 100%'}
 ];
 const COSMOS_START=STAGES.length;
 COSMOS_STAGES.forEach(t=>STAGES.push({name:t.name,flag:t.flag,hp:t.hp,gap:4,wave:0,...COSMOS_BG[t.bg],desc:t.desc,chapter:8,future:true,maxEnemies:t.max,xp:t.xp*FUTURE_XP_SCALE}));
@@ -618,56 +618,56 @@ const LEGEND_STAGES7=[
   {name:'최소한 고양이답게',flag:'🧪',hp:800000,max:50,xp:1900,sky:'#d9e8d2',land:'#7f9a72',desc:'메탈 사이보그·캥거류·사순록 (최대 1200%)',drop:{xp:47500,xpChance:0.1}},
   {name:'원탁의 기사',flag:'🧪',hp:900000,max:3,xp:1995,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 대갈이군 ·  (최대 1600%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
   {name:'냥코 카타르시스',flag:'🧪',hp:900000,max:20,xp:1995,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 갤럭시 야옹마 · 악의제왕 야옹마·쿠로사와 감독·코알락교 (최대 700%)',drop:{xp:49875,xpChance:0.1,nyan:0.01}},
-  {name:'아름다운 끝',flag:'🧪',hp:700000,max:7,xp:2090,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 천사 개복치 · 구구·가브리엘·빅글래숭이 (최대 800%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
-  {name:'악몽에서의 각성',flag:'🧪',hp:1500000,max:8,xp:2185,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 놈놈놈 · 에일리언 맴매·다람G·블랙 맴매 (최대 1200%)',drop:{xp:54625,xpChance:0.1}},
-  {name:'갓 배운 사랑',flag:'🧪',hp:600000,max:15,xp:2660,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 멍뭉두건 미냐 · 다람G·하이 에너지·놈 1 (최대 2000%)',drop:{xp:66500,xpChance:0.01}},
+  {name:'아름다운 끝',flag:'🧪',hp:700000,max:7,xp:2090,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 천사 개복치 · 구구·천사 가브리엘·빅글래숭이 (최대 800%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
+  {name:'악몽에서의 각성',flag:'🧪',hp:1500000,max:8,xp:2185,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 놈놈놈 · 패러사이트 맴매·다람G·블랙 맴매 (최대 1200%)',drop:{xp:54625,xpChance:0.1}},
+  {name:'갓 배운 사랑',flag:'🧪',hp:600000,max:15,xp:2660,sky:'#d9e8d2',land:'#7f9a72',desc:'보스 멍뭉이 냥미 · 다람G·하이 에너지·놈 1 (최대 2000%)',drop:{xp:66500,xpChance:0.01}},
   {name:'새로운 싸움',flag:'🧭',hp:700000,max:40,xp:1900,sky:'#e6dcc0',land:'#9a8458',desc:'보스 대머리군 · 미스터 엔젤·놈 1 (최대 1000%)',drop:{xp:47500,xpChance:0.1,nyan:0.01}},
   {name:'미스터리 서클',flag:'🧭',hp:800000,max:8,xp:1995,sky:'#e6dcc0',land:'#9a8458',desc:'푸들 귀부인·날랄라라라방·찡찡어 (최대 1800%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
   {name:'들새 관찰',flag:'🧭',hp:500000,max:4,xp:1710,sky:'#e6dcc0',land:'#9a8458',desc:'오리룰루·타조동호회 (최대 300%)',drop:{xp:42750,xpChance:0.1}},
-  {name:'말끝의 가시',flag:'🧭',hp:720000,max:10,xp:2185,sky:'#e6dcc0',land:'#9a8458',desc:'벽 멍뭉이·탓짱·다람G (최대 2400%)',drop:{xp:54625,xpChance:0.1}},
+  {name:'말끝의 가시',flag:'🧭',hp:720000,max:10,xp:2185,sky:'#e6dcc0',land:'#9a8458',desc:'벽 멍뭉이·블랙 해마·다람G (최대 2400%)',drop:{xp:54625,xpChance:0.1}},
   {name:'블랙 웨이브',flag:'🧭',hp:990000,max:8,xp:2375,sky:'#e6dcc0',land:'#9a8458',desc:'블랙 고릴라저씨·두드리·미스터 엔젤 (최대 300%)',drop:{xp:59375,xpChance:0.1}},
-  {name:'헝그리 포레스트',flag:'🌃',hp:660000,max:12,xp:1995,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 거장 · 사순록·고릴라저씨·타조동호회 (최대 2800%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
+  {name:'헝그리 포레스트',flag:'🌃',hp:660000,max:12,xp:1995,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 할배 늘보보 · 사순록·고릴라저씨·타조동호회 (최대 2800%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
   {name:'분수를 모르는 둥지',flag:'🌃',hp:1000000,max:15,xp:2090,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 살의의 멍뭉이 · 부엉이 눈썹·고릴라저씨·셰익스피망 (최대 2800%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
   {name:'출근 러시',flag:'🌃',hp:180000,max:40,xp:1710,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 천사 개복치 · 까르삔초·바다레오파드 (최대 2800%)',drop:{xp:42750,xpChance:0.1}},
-  {name:'도킹 제노사이더',flag:'🌃',hp:840000,max:5,xp:2090,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 에일리언 맴매 · 살의의 멍뭉이·배틀 코알락교 (최대 800%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
-  {name:'지하 제국의 자객',flag:'🌃',hp:600000,max:12,xp:2185,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 제비족 · 구구·탓짱·두더더지 (최대 200%)',drop:{xp:54625,xpChance:0.1}},
-  {name:'암흑가의 지배자',flag:'🌃',hp:1000000,max:7,xp:2470,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 샤이 보어 · 하마양·미스터 엔젤·가브리엘 (최대 2800%)',drop:{xp:61750,xpChance:0.1}},
-  {name:'DNA와 DHA',flag:'🐢',hp:880000,max:8,xp:2090,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 블랙 맴매 · 투캔·탓짱·블랙 빠옹 (최대 200%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
+  {name:'도킹 제노사이더',flag:'🌃',hp:840000,max:5,xp:2090,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 패러사이트 맴매 · 살의의 멍뭉이·배틀 코알락교 (최대 800%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
+  {name:'지하 제국의 자객',flag:'🌃',hp:600000,max:12,xp:2185,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 제비족 · 구구·블랙 해마·두더더지 (최대 200%)',drop:{xp:54625,xpChance:0.1}},
+  {name:'암흑가의 지배자',flag:'🌃',hp:1000000,max:7,xp:2470,sky:'#2d2f4a',land:'#4e4a63',desc:'보스 샤이 보어 · 하마양·미스터 엔젤·천사 가브리엘 (최대 2800%)',drop:{xp:61750,xpChance:0.1}},
+  {name:'DNA와 DHA',flag:'🐢',hp:880000,max:8,xp:2090,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 블랙 맴매 · 왕부리 새·블랙 해마·블랙 빠옹 (최대 200%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
   {name:'노을의 밀렵꾼',flag:'🐢',hp:200000,max:5,xp:1710,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 대디 · 블랙쿠마 (최대 150%)',drop:{xp:42750,xpChance:0.1,speed:0.01}},
   {name:'조난자 무리',flag:'🐢',hp:750000,max:12,xp:1995,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 혹부리 낙타 · 빨간 털의 낼름이·제비족·놈 1 (최대 2800%)',drop:{xp:49875,xpChance:0.1}},
   {name:'외계 생태 조사단',flag:'🐢',hp:600000,max:12,xp:2090,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 갤럭시 야옹마 · 메탈 하마양·하앜마양·아거리언 (최대 1600%)',drop:{xp:52250,xpChance:0.1}},
-  {name:'낙원의 생물들',flag:'🐢',hp:700000,max:3,xp:2185,sky:'#bfe3d0',land:'#6f9a76',desc:'가브리엘·천사 멧돼지 (최대 200%)',drop:{xp:54625,xpChance:0.1,speed:0.01}},
-  {name:'환경 보호 단체',flag:'🐢',hp:1200000,max:6,xp:2470,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 히카루 · 까르삔초·빨간 털의 낼름이·블랙 두드리 (최대 300%)',drop:{xp:61750,xpChance:0.1}},
+  {name:'낙원의 생물들',flag:'🐢',hp:700000,max:3,xp:2185,sky:'#bfe3d0',land:'#6f9a76',desc:'천사 가브리엘·엔젤 보어 (최대 200%)',drop:{xp:54625,xpChance:0.1,speed:0.01}},
+  {name:'환경 보호 단체',flag:'🐢',hp:1200000,max:6,xp:2470,sky:'#bfe3d0',land:'#6f9a76',desc:'보스 초롱아귀 · 까르삔초·빨간 털의 낼름이·블랙 두드리 (최대 300%)',drop:{xp:61750,xpChance:0.1}},
   {name:'링링 방풍림',flag:'🪨',hp:1250000,max:8,xp:1995,sky:'#cfd6dc',land:'#5f6a6f',desc:'천사 곤잘레스·메탈 멍뭉이 (최대 200%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
   {name:'이베리코 평야',flag:'🪨',hp:1111111,max:3,xp:1805,sky:'#cfd6dc',land:'#5f6a6f',desc:'보스 찡찡어 · 엘리자베스 56세 (최대 1000%)',drop:{xp:45125,xpChance:0.1,nyan:0.01}},
-  {name:'우는 모래 해안',flag:'🪨',hp:900000,max:10,xp:2090,sky:'#cfd6dc',land:'#5f6a6f',desc:'히카루·탓짱',drop:{xp:52250,xpChance:0.1}},
+  {name:'우는 모래 해안',flag:'🪨',hp:900000,max:10,xp:2090,sky:'#cfd6dc',land:'#5f6a6f',desc:'초롱아귀·블랙 해마',drop:{xp:52250,xpChance:0.1}},
   {name:'골든 거리',flag:'🪨',hp:1000000,max:9,xp:1995,sky:'#cfd6dc',land:'#5f6a6f',desc:'보스 놈놈놈 · 놈 1·캥거류·코알락교 (최대 8000%)',drop:{xp:49875,xpChance:0.1,speed:0.01}},
   {name:'느림보 드라이브웨이',flag:'🪨',hp:900000,max:15,xp:2185,sky:'#cfd6dc',land:'#5f6a6f',desc:'블랙 빠옹·천사 뼝아리젤 (최대 200%)',drop:{xp:54625,xpChance:0.1}},
-  {name:'무가 저택 집안 소동',flag:'🪨',hp:990000,max:12,xp:2565,sky:'#cfd6dc',land:'#5f6a6f',desc:'보스 거장 · 제비족·꼬맹이 맴매·다람G (최대 3000%)',drop:{xp:64125,xpChance:0.1}},
-  {name:'크림슨 광장',flag:'🏛️',hp:880000,max:8,xp:2090,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 교수 · 제비족·천사 곤잘레스 (최대 200%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
+  {name:'무가 저택 집안 소동',flag:'🪨',hp:990000,max:12,xp:2565,sky:'#cfd6dc',land:'#5f6a6f',desc:'보스 할배 늘보보 · 제비족·꼬마 맴매·다람G (최대 3000%)',drop:{xp:64125,xpChance:0.1}},
+  {name:'크림슨 광장',flag:'🏛️',hp:880000,max:8,xp:2090,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 교수님 · 제비족·천사 곤잘레스 (최대 200%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
   {name:'인텔리겐차',flag:'🏛️',hp:650000,max:10,xp:2185,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 쿠로사와 감독 · 대머리군·엘리트래빗·캥가위 맨 (최대 3000%)',drop:{xp:54625,xpChance:0.1}},
   {name:'구구 영토',flag:'🏛️',hp:300000,max:3,xp:1330,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 블랙쿠마 · 투뿔소 (최대 4000%)',drop:{xp:33250,xpChance:0.1,speed:0.01}},
-  {name:'배틀 해의 결전',flag:'🏛️',hp:300000,max:20,xp:2090,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 빠옹 · 가브리엘·멍뭉이·놈놈놈 (최대 10000%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
-  {name:'우주 개발국',flag:'🏛️',hp:990000,max:8,xp:2280,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 파괴생물 쿠오리넨 · 히카루·불칸 보어·놈 1 (최대 2000%)',drop:{xp:57000,xpChance:0.1}},
-  {name:'스파이로부터 사랑을 담아',flag:'🏛️',hp:1200000,max:10,xp:2565,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 이노와르 · 미스터 엔젤·두더더지·빨간 털의 낼름이 (최대 1400%)',drop:{xp:64125,xpChance:0.1}},
-  {name:'사령의 저택',flag:'🪦',hp:720000,max:20,xp:2090,sky:'#8c8aa0',land:'#4a4458',desc:'보스 살의의 멍뭉이 · 좀비멍 (최대 2000%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
-  {name:'희생 늪',flag:'🪦',hp:600000,max:10,xp:2185,sky:'#8c8aa0',land:'#4a4458',desc:'보스 늘보보 · 뼈낼름이·재키펭 Z·빨간 털의 낼름이 (최대 400%)',drop:{xp:54625,xpChance:0.1,speed:0.01}},
-  {name:'무르 거리의 악몽',flag:'🪦',hp:770000,max:5,xp:2280,sky:'#8c8aa0',land:'#4a4458',desc:'보스 천사 개복치 · 배틀 코알락교·가브리엘 (최대 400%)',drop:{xp:57000,xpChance:0.1}},
-  {name:'폴터가이스트리트',flag:'🪦',hp:1000000,max:8,xp:2090,sky:'#8c8aa0',land:'#4a4458',desc:'뼈악어·얼룩 바다레오파드·해골돼지 (최대 200%)',drop:{xp:52250,xpChance:0.1}},
+  {name:'배틀 해의 결전',flag:'🏛️',hp:300000,max:20,xp:2090,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 빠옹 · 천사 가브리엘·멍뭉이·놈놈놈 (최대 10000%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
+  {name:'우주 개발국',flag:'🏛️',hp:990000,max:8,xp:2280,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 파괴생물 쿠오리넨 · 초롱아귀·불칸 보어·놈 1 (최대 2000%)',drop:{xp:57000,xpChance:0.1}},
+  {name:'스파이로부터 사랑을 담아',flag:'🏛️',hp:1200000,max:10,xp:2565,sky:'#e3d2d2',land:'#8a5b5b',desc:'보스 와일드 보어 · 미스터 엔젤·두더더지·빨간 털의 낼름이 (최대 1400%)',drop:{xp:64125,xpChance:0.1}},
+  {name:'사령의 저택',flag:'🪦',hp:720000,max:20,xp:2090,sky:'#8c8aa0',land:'#4a4458',desc:'보스 살의의 멍뭉이 · 좀비 멍뭉이 (최대 2000%)',drop:{xp:52250,xpChance:0.1,nyan:0.01}},
+  {name:'희생 늪',flag:'🪦',hp:600000,max:10,xp:2185,sky:'#8c8aa0',land:'#4a4458',desc:'보스 늘보보 · 좀비 낼름이·재키펭 Z·빨간 털의 낼름이 (최대 400%)',drop:{xp:54625,xpChance:0.1,speed:0.01}},
+  {name:'무르 거리의 악몽',flag:'🪦',hp:770000,max:5,xp:2280,sky:'#8c8aa0',land:'#4a4458',desc:'보스 천사 개복치 · 배틀 코알락교·천사 가브리엘 (최대 400%)',drop:{xp:57000,xpChance:0.1}},
+  {name:'폴터가이스트리트',flag:'🪦',hp:1000000,max:8,xp:2090,sky:'#8c8aa0',land:'#4a4458',desc:'좀비 아거·좀・비레오파드·돈비 (최대 200%)',drop:{xp:52250,xpChance:0.1}},
   {name:'화이트 라이트 나이트',flag:'🪦',hp:450000,max:20,xp:2280,sky:'#8c8aa0',land:'#4a4458',desc:'보스 혹부리 낙타 · 메에메에·다람G·고릴라저씨 (최대 2000%)',drop:{xp:57000,xpChance:0.1,speed:0.01}},
-  {name:'고양이들의 침묵',flag:'🪦',hp:1000000,max:8,xp:2660,sky:'#8c8aa0',land:'#4a4458',desc:'보스 묘지기 타로 · 쉐도우 복서·블랙 고릴라저씨·좀비멍 (최대 200%)',drop:{xp:66500,xpChance:0.1}},
-  {name:'감염자 밀항',flag:'🏝️',hp:500000,max:9,xp:2090,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 대갈이군 · 꼬맹이 맴매·재키펭 Z·뼈악어 (최대 1600%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
+  {name:'고양이들의 침묵',flag:'🪦',hp:1000000,max:8,xp:2660,sky:'#8c8aa0',land:'#4a4458',desc:'보스 좀비석 · 쉐도우 복서·블랙 고릴라저씨·좀비 멍뭉이 (최대 200%)',drop:{xp:66500,xpChance:0.1}},
+  {name:'감염자 밀항',flag:'🏝️',hp:500000,max:9,xp:2090,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 대갈이군 · 꼬마 맴매·재키펭 Z·좀비 아거 (최대 1600%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
   {name:'하이테크 다시마잡이',flag:'🏝️',hp:900000,max:6,xp:2280,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 메탈 멍뭉이 · 메탈 사이보그·슈퍼 메탈 하마양·메탈 하마양 (최대 200%)',drop:{xp:57000,xpChance:0.1,nyan:0.01}},
-  {name:'조상의 행진',flag:'🏝️',hp:990000,max:15,xp:1995,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 코알락교 · 좀비멍·뼈낼름이·좀비하마 (최대 400%)',drop:{xp:49875,xpChance:0.1}},
+  {name:'조상의 행진',flag:'🏝️',hp:990000,max:15,xp:1995,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 코알락교 · 좀비 멍뭉이·좀비 낼름이·좀비 하마양 (최대 400%)',drop:{xp:49875,xpChance:0.1}},
   {name:'탈출을 막는 자',flag:'🏝️',hp:660000,max:10,xp:2185,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 갤럭시 야옹마 · 엘리트래빗·다람G·샤이 보어 (최대 2000%)',drop:{xp:54625,xpChance:0.1,speed:0.01}},
   {name:'분노의 참치 전선',flag:'🏝️',hp:1000000,max:7,xp:2375,sky:'#a9c7b8',land:'#5b6f5e',desc:'오리룰루·핫도그·된장 푸들 (최대 800%)',drop:{xp:59375,xpChance:0.1}},
-  {name:'감염, 섬의 주인',flag:'🏝️',hp:2000000,max:9,xp:2660,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 왕도롱뇽 · 혹부리 낙타 (최대 400%)',drop:{xp:66500,xpChance:0.1}},
-  {name:'마중 입장문',flag:'🎢',hp:500000,max:13,xp:2280,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 악의제왕 야옹마 · 관짝 멍뭉이·탓짱·좀비 고릴라 (최대 1600%)',drop:{xp:57000,xpChance:0.1,nyan:0.01}},
-  {name:'무기력 코스터',flag:'🎢',hp:300000,max:8,xp:2090,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 구구 · 투캔·대디·배틀 코알락교 (최대 1000%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
-  {name:'리얼 VR 지옥',flag:'🎢',hp:750000,max:15,xp:2375,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 히카루 · 좀비멍·해골돼지·블랙 고릴라저씨 (최대 200%)',drop:{xp:59375,xpChance:0.1}},
-  {name:'영상 50도의 세계',flag:'🎢',hp:400000,max:30,xp:2185,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 좀비 혹부리 낙타 · 제비족·뼈악어 (최대 200%)',drop:{xp:54625,xpChance:0.1,nyan:0.01}},
-  {name:'유혹의 치킨 룸',flag:'🎢',hp:800000,max:12,xp:2470,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 천사 개복치 · 놈 1·찡찡어·천사 멧돼지 (최대 300%)',drop:{xp:61750,xpChance:0.1}},
-  {name:'본데드 아파트먼트',flag:'🎢',hp:300000,max:10,xp:2755,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 묘지기 하나코 · 고스트 멍뭉이·고스트 낼름이·고스트 메에메에 (최대 6000%)',drop:{xp:68875,xpChance:0.1}}
+  {name:'감염, 섬의 주인',flag:'🏝️',hp:2000000,max:9,xp:2660,sky:'#a9c7b8',land:'#5b6f5e',desc:'보스 아좀씨 · 혹부리 낙타 (최대 400%)',drop:{xp:66500,xpChance:0.1}},
+  {name:'마중 입장문',flag:'🎢',hp:500000,max:13,xp:2280,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 악의제왕 야옹마 · 좀비관·블랙 해마·고릴라쥬 (최대 1600%)',drop:{xp:57000,xpChance:0.1,nyan:0.01}},
+  {name:'무기력 코스터',flag:'🎢',hp:300000,max:8,xp:2090,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 구구 · 왕부리 새·대디·배틀 코알락교 (최대 1000%)',drop:{xp:52250,xpChance:0.1,speed:0.01}},
+  {name:'리얼 VR 지옥',flag:'🎢',hp:750000,max:15,xp:2375,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 초롱아귀 · 좀비 멍뭉이·돈비·블랙 고릴라저씨 (최대 200%)',drop:{xp:59375,xpChance:0.1}},
+  {name:'영상 50도의 세계',flag:'🎢',hp:400000,max:30,xp:2185,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 좀비 낙타 · 제비족·좀비 아거 (최대 200%)',drop:{xp:54625,xpChance:0.1,nyan:0.01}},
+  {name:'유혹의 치킨 룸',flag:'🎢',hp:800000,max:12,xp:2470,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 천사 개복치 · 놈 1·찡찡어·엔젤 보어 (최대 300%)',drop:{xp:61750,xpChance:0.1}},
+  {name:'본데드 아파트먼트',flag:'🎢',hp:300000,max:10,xp:2755,sky:'#f0cfe0',land:'#8a5f7a',desc:'보스 묘비석 · 고스트 멍뭉이·고스트 낼름이·고스트 메에메에 (최대 6000%)',drop:{xp:68875,xpChance:0.1}}
 ];
 const LEGEND7_START=STAGES.length;
 LEGEND_STAGES7.forEach((t,j)=>STAGES.push({...t,gap:4,wave:0,chapter:4,legend:{k:196+j},maxEnemies:t.max}));
@@ -675,24 +675,24 @@ LEGEND_STAGES.push(...LEGEND_STAGES7);
 // Legend Story subchapters 37-39 (할리우드 제국 · 말미잘 해변 · 운니 온천향, 원작 Ver.5.9~6.1; data per battlecats-db s00036-s00038), legend stage k 249..266.
 // 37장 유니버산 스튜디오 has the stationary 멍뭉이 성 (50000%, field-wide wave). XP drops keep the original value.
 const LEGEND_STAGES8=[
-  {name:'파파라치 피버',flag:'🎬',hp:300000,max:50,xp:2375,sky:'#f4dca0',land:'#9a7a4a',desc:'관짝 멍뭉이 (최대 200%)',drop:{xp:59375,xpChance:0.1,speed:0.01}},
-  {name:'악연 가십 스타',flag:'🎬',hp:720000,max:10,xp:2470,sky:'#f4dca0',land:'#9a7a4a',desc:'꼬맹이 맴매·뼈낼름이·재키펭 Z (최대 1000%)',drop:{xp:61750,xpChance:0.1}},
-  {name:'버블리 힐스 백서',flag:'🎬',hp:1200000,max:30,xp:2185,sky:'#f4dca0',land:'#9a7a4a',desc:'아거·다람G·탓짱 (최대 200%)',drop:{xp:54625,xpChance:0.1,nyan:0.01}},
-  {name:'아역 출신',flag:'🎬',hp:300000,max:50,xp:2470,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 좀비 혹부리 낙타 · 두더더지·놈 1·투뿔소 (최대 6000%)',drop:{xp:61750,xpChance:0.1,speed:0.01}},
-  {name:'섹시 스캔들',flag:'🎬',hp:700000,max:9,xp:2280,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 묘지기 타로 · 교수·미스터 엔젤·블랙 두드리 (최대 200%)',drop:{xp:57000,xpChance:0.1}},
-  {name:'유니버산 스튜디오',flag:'🎬',hp:750000,max:10,xp:3040,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 견무사 무사시 · 멍뭉이 성·좀비멍·뼈악어 (최대 50000%)'},
+  {name:'파파라치 피버',flag:'🎬',hp:300000,max:50,xp:2375,sky:'#f4dca0',land:'#9a7a4a',desc:'좀비관 (최대 200%)',drop:{xp:59375,xpChance:0.1,speed:0.01}},
+  {name:'악연 가십 스타',flag:'🎬',hp:720000,max:10,xp:2470,sky:'#f4dca0',land:'#9a7a4a',desc:'꼬마 맴매·좀비 낼름이·재키펭 Z (최대 1000%)',drop:{xp:61750,xpChance:0.1}},
+  {name:'버블리 힐스 백서',flag:'🎬',hp:1200000,max:30,xp:2185,sky:'#f4dca0',land:'#9a7a4a',desc:'아거·다람G·블랙 해마 (최대 200%)',drop:{xp:54625,xpChance:0.1,nyan:0.01}},
+  {name:'아역 출신',flag:'🎬',hp:300000,max:50,xp:2470,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 좀비 낙타 · 두더더지·놈 1·투뿔소 (최대 6000%)',drop:{xp:61750,xpChance:0.1,speed:0.01}},
+  {name:'섹시 스캔들',flag:'🎬',hp:700000,max:9,xp:2280,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 좀비석 · 교수님·미스터 엔젤·블랙 두드리 (최대 200%)',drop:{xp:57000,xpChance:0.1}},
+  {name:'유니버산 스튜디오',flag:'🎬',hp:750000,max:10,xp:3040,sky:'#f4dca0',land:'#9a7a4a',desc:'보스 멍뭉무사 무사시 · 멍뭉이 성·좀비 멍뭉이·좀비 아거 (최대 50000%)'},
   {name:'건달 수영 대회',flag:'🏖️',hp:840000,max:16,xp:2565,sky:'#a8dcef',land:'#d9c48a',desc:'보스 아거리언 · 소라게게·빅글래숭이·쿠만츄 (최대 1600%)',drop:{xp:64125,xpChance:0.1,nyan:0.01}},
-  {name:'헤어 살롱 갯바람',flag:'🏖️',hp:990000,max:7,xp:2660,sky:'#a8dcef',land:'#d9c48a',desc:'보스 천사 멧돼지 · 샤이 보어·불칸 보어 (최대 400%)',drop:{xp:66500,xpChance:0.1,speed:0.01}},
-  {name:'딥 시 결사대',flag:'🏖️',hp:600000,max:10,xp:2280,sky:'#a8dcef',land:'#d9c48a',desc:'보스 셰익스피망 · 투뿔소·엘리트래빗·왕도롱뇽 (최대 2000%)',drop:{xp:57000,xpChance:0.1}},
+  {name:'헤어 살롱 갯바람',flag:'🏖️',hp:990000,max:7,xp:2660,sky:'#a8dcef',land:'#d9c48a',desc:'보스 엔젤 보어 · 샤이 보어·불칸 보어 (최대 400%)',drop:{xp:66500,xpChance:0.1,speed:0.01}},
+  {name:'딥 시 결사대',flag:'🏖️',hp:600000,max:10,xp:2280,sky:'#a8dcef',land:'#d9c48a',desc:'보스 셰익스피망 · 투뿔소·엘리트래빗·아좀씨 (최대 2000%)',drop:{xp:57000,xpChance:0.1}},
   {name:'꼬르륵 퍼레이드',flag:'🏖️',hp:900000,max:6,xp:2565,sky:'#a8dcef',land:'#d9c48a',desc:'보스 혹부리 낙타 · 타조동호회·다람G (최대 200%)',drop:{xp:64125,xpChance:0.1,nyan:0.01}},
-  {name:'거물 대박람회',flag:'🏖️',hp:320000,max:9,xp:2660,sky:'#a8dcef',land:'#d9c48a',desc:'보스 쿠로사와 감독 · 투캔 (최대 300%)',drop:{xp:66500,xpChance:0.1}},
+  {name:'거물 대박람회',flag:'🏖️',hp:320000,max:9,xp:2660,sky:'#a8dcef',land:'#d9c48a',desc:'보스 쿠로사와 감독 · 왕부리 새 (최대 300%)',drop:{xp:66500,xpChance:0.1}},
   {name:'이제 뭍으로는 못 돌아가',flag:'🏖️',hp:1000000,max:15,xp:2850,sky:'#a8dcef',land:'#d9c48a',desc:'보스 스승 · 두드리·아거·사순록 (최대 2000%)',drop:{xp:71250,xpChance:0.1}},
   {name:'자가제 전기탕',flag:'♨️',hp:750000,max:15,xp:2660,sky:'#e8d6cf',land:'#8f7468',desc:'보스 메탈 바다레오파드 · 메탈 멍뭉이·메탈 하마양·메탈 사이보그 (최대 200%)',drop:{xp:66500,xpChance:0.1,speed:0.01}},
   {name:'뜨거운 물 참기 대회',flag:'♨️',hp:800000,max:9,xp:2775,sky:'#e8d6cf',land:'#8f7468',desc:'보스 셰익스피망 · 까르삔초·배틀 코알락교·빨간 털의 낼름이 (최대 3000%)',drop:{xp:68875,xpChance:0.1,nyan:0.01}},
-  {name:'케미컬 장수탕',flag:'♨️',hp:600000,max:10,xp:2565,sky:'#e8d6cf',land:'#8f7468',desc:'거장·벽 멍뭉이·놈놈놈 (최대 2000%)',drop:{xp:64125,xpChance:0.1}},
-  {name:'때 낀 적, 검은 땀',flag:'♨️',hp:1500000,max:10,xp:2565,sky:'#e8d6cf',land:'#8f7468',desc:'보스 이노와르 · 쿠로사와 감독·블랙 두드리·살의의 멍뭉이 (최대 800%)',drop:{xp:64125,xpChance:0.1,speed:0.01}},
-  {name:'원천에 숨은 자들',flag:'♨️',hp:640000,max:12,xp:2755,sky:'#e8d6cf',land:'#8f7468',desc:'두더더지·돌고래 아가씨·놈놈놈 (최대 2000%)',drop:{xp:68875,xpChance:0.1}},
-  {name:'유카와 극락 지옥',flag:'♨️',hp:999999,max:8,xp:3040,sky:'#e8d6cf',land:'#8f7468',desc:'보스 천사 오징어 · 아거·배틀 코알락교·가브리엘 (최대 3000%)',drop:{xp:76000,xpChance:0.1}}
+  {name:'케미컬 장수탕',flag:'♨️',hp:600000,max:10,xp:2565,sky:'#e8d6cf',land:'#8f7468',desc:'할배 늘보보·벽 멍뭉이·놈놈놈 (최대 2000%)',drop:{xp:64125,xpChance:0.1}},
+  {name:'때 낀 적, 검은 땀',flag:'♨️',hp:1500000,max:10,xp:2565,sky:'#e8d6cf',land:'#8f7468',desc:'보스 와일드 보어 · 쿠로사와 감독·블랙 두드리·살의의 멍뭉이 (최대 800%)',drop:{xp:64125,xpChance:0.1,speed:0.01}},
+  {name:'원천에 숨은 자들',flag:'♨️',hp:640000,max:12,xp:2755,sky:'#e8d6cf',land:'#8f7468',desc:'두더더지·돌고래양·놈놈놈 (최대 2000%)',drop:{xp:68875,xpChance:0.1}},
+  {name:'유카와 극락 지옥',flag:'♨️',hp:999999,max:8,xp:3040,sky:'#e8d6cf',land:'#8f7468',desc:'보스 오징어튀김 · 아거·배틀 코알락교·천사 가브리엘 (최대 3000%)',drop:{xp:76000,xpChance:0.1}}
 ];
 const LEGEND8_START=STAGES.length;
 LEGEND_STAGES8.forEach((t,j)=>STAGES.push({...t,gap:4,wave:0,chapter:4,legend:{k:249+j},maxEnemies:t.max}));
@@ -843,10 +843,10 @@ data.units.sleipnir={trait:'angel',hp:363000,atk:2247,interval:0.5,speed:2.68,ra
 data.units.hiyokoel={trait:'angel',hp:160000,atk:13000,interval:3.7,speed:4.29,range:12.6,reward:424,knockbacks:3,attackDuration:2.033,windup:1.067,area:true,freezeChance:0.25,freezeDuration:2};
 data.units.blackleboin={trait:'black',hp:460000,atk:16000,interval:6.233,speed:1.61,range:13.9,reward:660,knockbacks:1,attackDuration:0.533,windup:0.267,area:true};
 data.units.supermetalhippo={trait:'metal',hp:8000,atk:3000,interval:1.567,speed:9.65,range:5.8,reward:549,knockbacks:16,attackDuration:0.6,windup:0.267,area:true,blowChance:1,blowDistance:14};
-// 미래편 3장 final boss 폭주의 냥코무트: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55), 3연속 공격은 한 방으로 합산.
+// 미래편 3장 final boss 폭주한 고양이무트: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55), 3연속 공격은 한 방으로 합산.
 data.units.ragingcat={"traits":["floating","alien"],"hp":1222222,"atk":44444,"interval":1.167,"speed":21.44,"range":10.9,"reward":2444,"knockbacks":10,"attackDuration":1.167,"windup":0.167,"area":true};
 // 우주편 1장 enemies: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55). 워프 is a real warp (v7.3.1: the ally vanishes for the original frames and comes back that far behind; was 날려버림 before);
-// 베리어 values stay at the original numbers. 신님's 3-hit 18,000x3 is one 53,997 hit.
+// 베리어 values stay at the original numbers. 신's 3-hit 18,000x3 is one 53,997 hit.
 data.units.shibalienelite={trait:'alien',hp:7000,atk:500,interval:1.233,speed:6.43,range:4.1,reward:55,knockbacks:3,attackDuration:0.533,windup:0.267,starred:true,warpChance:0.35,warpDistance:25.5,warpDuration:10/30};// 원작: 35% 750 뒤로 워프(10F)
 data.units.starpeng={trait:'alien',hp:14000,atk:750,interval:0.8,speed:7.5,range:5.1,reward:248,knockbacks:2,attackDuration:0.8,windup:0.267,starred:true,warpChance:1,warpDistance:17,warpDuration:100/30};// 원작: 100% 500 뒤로 워프(100F)
 data.units.gregory={trait:'alien',hp:15000,atk:567,interval:0.533,speed:8.04,range:5.6,reward:275,knockbacks:5,attackDuration:0.533,windup:0.267,area:true,starred:true,barrier:6000};
@@ -856,7 +856,7 @@ data.units.captainmogu={trait:'alien',hp:16000,atk:222,interval:6,speed:3.22,ran
 data.units.spaceborg={traits:['floating','alien'],hp:30000,atk:1234,interval:9.933,speed:3.22,range:28.6,reward:1222,knockbacks:3,attackDuration:4.033,windup:1.967,area:true,starred:true,barrier:12000};
 data.units.kamisama={trait:'floating',hp:1399999,atk:53997,interval:12.033,speed:1.61,range:34,reward:3300,knockbacks:5,attackDuration:6.7,windup:3,area:true};
 // Legend Story 28-36 enemies: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55). Zombies revive and burrow
-// like the original (burrow distance /55 = field %); 멍뭉두건 미냐's far attack (원작 2800~3700) hits the back of this shorter field.
+// like the original (burrow distance /55 = field %); 멍뭉이 냥미's far attack (원작 2800~3700) hits the back of this shorter field.
 data.units.cyberface={trait:'metal',hp:299,atk:99999,interval:7.7,speed:17.15,range:4.8,reward:302,knockbacks:1,attackDuration:1.467,windup:1.067,area:true,blowChance:0.3,blowDistance:14,castleMult:4,wave:{chance:0.9,reach:63.5}};
 data.units.ghostdog={trait:'floating',hp:180,atk:16,interval:1.5,speed:2.68,range:3.7,reward:16,knockbacks:3,attackDuration:0.633,windup:0.2};
 data.units.ghostsnache={trait:'floating',hp:200,atk:30,interval:1.3,speed:4.29,range:3.7,reward:33,knockbacks:3,attackDuration:0.533,windup:0.333};
@@ -883,7 +883,7 @@ data.units.gravey={trait:'zombie',hp:750000,atk:15000,interval:2,speed:2.14,rang
 data.units.misshaka={trait:'zombie',hp:720000,atk:25000,interval:2,speed:2.14,range:5.1,reward:1375,knockbacks:24,attackDuration:2,windup:0.733,area:true,reviveCount:1,reviveDelay:8,reviveHp:1,burrow:{dist:9.09,times:99}};
 data.units.bigsal={trait:'zombie',hp:300000,atk:60000,interval:5.033,speed:1.61,range:4.1,reward:1100,knockbacks:1,attackDuration:5.033,windup:3.7,area:true,castleMult:4,reviveCount:1,reviveDelay:4,reviveHp:0.5,burrow:{dist:4.55,times:99}};
 data.units.coffinzoge={trait:'zombie',hp:40000,atk:650,interval:2.233,speed:2.14,range:4.1,reward:165,knockbacks:1,attackDuration:0.533,windup:0.267,area:true,reviveCount:99,reviveDelay:2,reviveHp:1};
-// Legend Story 37-39 enemies: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55); 천사 오징어's 3-hit 36,000x3 is one hit.
+// Legend Story 37-39 enemies: original stats (HP/ATK x1, speed x0.536, range x0.034, money x0.55); 오징어튀김's 3-hit 36,000x3 is one hit.
 data.units.dogebase={hp:1500,atk:50,interval:25.033,speed:0,range:34,reward:0,knockbacks:1,attackDuration:0.4,windup:0.067,wave:{chance:1,reach:145.1},notBoss:true};
 data.units.inumusha={trait:'zombie',hp:800000,atk:40000,interval:6.633,speed:2.68,range:20.4,reward:2200,knockbacks:50,attackDuration:4.5,windup:1.4,area:true,reviveCount:1,reviveDelay:4,reviveHp:0.25};
 data.units.dolphina={hp:450000,atk:7500,interval:3.433,speed:19.3,range:5.1,reward:413,knockbacks:30,attackDuration:2.467,windup:1.467,area:true,zoneMin:11.9,zoneMax:22.1};
@@ -1475,7 +1475,7 @@ game.spawnCd=Math.max(0,game.spawnCd-dt);game.orangeCd=Math.max(0,game.orangeCd-
   if(!u.ally&&(u.emerging||u.x<data.bases.enemy.frontX)){u.emerging=true;u.x=Math.min(data.bases.enemy.frontX,u.x+spd*dt);if(u.x>=data.bases.enemy.frontX)u.emerging=false;u.el.style.left=`calc(${u.x}% - 21px)`;animateDog(u);continue}
   if(u.ally&&(u.emerging||u.x>data.bases.ally.frontX)){u.emerging=true;u.x=Math.max(data.bases.ally.frontX,u.x-spd*dt);if(u.x<=data.bases.ally.frontX)u.emerging=false;u.el.style.left=`calc(${u.x}% - 21px)`;animateUnit(u);continue}
   let t=target(u),dist=t?Math.abs(t.x-u.x):Infinity;
-  if(t&&dist<=(d.engageRange??d.range)){const tv=!u.ally&&d.zoneMin>0&&!d.engageRange?t:deadZone(u)&&dist<deadZone(u)?targetValid(u):t;/* 원작 원방 공격(타격 구간이 있는 적): 맨 앞 목표가 사거리 안이면 휘두르고, 피해는 구간 안에만 들어간다. 예전엔 사각지대 밖 목표가 사거리 안이어야 시작해서, 사거리가 구간 시작보다 짧은 6종(탓짱·멍뭉두건 미냐·히카루·돌고래 아가씨·케로롱·불만두)은 아예 못 쳤고 캡틴 모구·두더더지·게콕·허리케인 사이클론도 맨 앞이 사각지대면 구간 뒤쪽을 못 쳤다 */if(tv&&Math.abs(tv.x-u.x)<=(d.engageRange??d.range)&&u.atkCd<=0){attack(u,tv)}}
+  if(t&&dist<=(d.engageRange??d.range)){const tv=!u.ally&&d.zoneMin>0&&!d.engageRange?t:deadZone(u)&&dist<deadZone(u)?targetValid(u):t;/* 원작 원방 공격(타격 구간이 있는 적): 맨 앞 목표가 사거리 안이면 휘두르고, 피해는 구간 안에만 들어간다. 예전엔 사각지대 밖 목표가 사거리 안이어야 시작해서, 사거리가 구간 시작보다 짧은 6종(블랙 해마·멍뭉이 냥미·초롱아귀·돌고래양·케로롱·레드 해마)은 아예 못 쳤고 캡틴 두더더지·두더더지·개구링·허리케인 사이클론도 맨 앞이 사각지대면 구간 뒤쪽을 못 쳤다 */if(tv&&Math.abs(tv.x-u.x)<=(d.engageRange??d.range)&&u.atkCd<=0){attack(u,tv)}}
   else{
    let baseDist=u.ally?u.x-data.bases.enemy.frontX:data.bases.ally.frontX-u.x,base=u.ally?data.bases.enemy:data.bases.ally;
    if(!t&&baseDist<=(d.engageRange??d.range)){if(u.atkCd<=0){attack(u)}}
@@ -1542,7 +1542,7 @@ const BEAR_TORSO={x:1,y:1,w:88,h:129},BEAR_LEGS=[[105,3],[195,2],[285,1],[375,2]
 // Walking, as in the original 009_e animation: the body-and-head piece with the trunk curled down (cut 7) rides on
 // the leg strips (cuts 3,2,3,4 every 6 frames), bobbing 2px up on cuts 2 and 4. Its pivot (7,92) sits on the legs' origin.
 
-const UNIT_NAMES={dogebase:'멍뭉이 성',inumusha:'견무사 무사시',dolphina:'돌고래 아가씨',calamaria:'천사 오징어',cyberface:'메탈 대갈이군',ghostdog:'고스트 멍뭉이',ghostsnache:'고스트 낼름이',ghostbaa:'고스트 메에메에',professor:'교수',mrangel:'미스터 엔젤',twocan:'투캔',tackey:'탓짱',redriding:'멍뭉두건 미냐',boraphim:'천사 멧돼지',henry:'히카루',lilbunbun:'꼬맹이 맴매',razorback:'이노와르',zoge:'좀비멍',nyororon:'뼈낼름이',zomboe:'좀비하마',zigge:'해골돼지',zackiepeng:'재키펭 Z',zory:'좀비 고릴라',zirzeal:'얼룩 바다레오파드',zangroo:'스컬 복서',zroco:'뼈악어',gravey:'묘지기 타로',misshaka:'묘지기 하나코',bigsal:'왕도롱뇽',coffinzoge:'관짝 멍뭉이',shibalienelite:'엘리트 에이리뭉',starpeng:'스타 펭',gregory:'그레고리 장군',mamaleboin:'엄마빠옹',painter:'화백',captainmogu:'캡틴 모구',spaceborg:'스페이스맨 보그',kamisama:'신님',ragingcat:'폭주의 냥코무트',capy:"까르삔초",berserkory:"배틀 코알락교",brollow:"제비족",calamary:"찡찡어",alpacky:"알파카",eldersloth:"거장",alienbunbun:"에일리언 맴매",mrmole:"두더더지",iron:'아이언',grey:'그레이',carmine:'카민',walldoge:'벽 멍뭉이',lilnyandam:'꼬맹이 야옹마',pigeon:'구구',sunfish:'천사 개복치',metaldoge:'메탈 멍뭉이',sleipnir:'엔젤 슬레이프니르',hiyokoel:'천사 뼝아리젤',blackleboin:'블랙 빠옹',supermetalhippo:'슈퍼 메탈 하마양',ribbonchart:'리본 샤트',peasquirrel:'붉은 콩 다람쥐',ironboar:'철갑 멧돼지',peathief:'콩 도둑 너구리',scissorman:'캥가위 맨',cyberx:'사이버 X',madampoodle:'푸들 귀부인',galaxynyandam:'갤럭시 야옹마',redsnache:'빨간 털의 낼름이',strayguy:'놈 1',blackotta:'블랙 두드리',valkyrie:'반역의 발키리',obsidian:'옵시디언',metalcyborg:'메탈 사이보그',bunbunblack:'블랙 맴매',kurosawah:'쿠로사와 감독',hienergy:'하이 에너지',ostrich:'타조동호회',daddy:'대디',metalseal:'메탈 바다레오파드',wolfururun:'울프와 우루룬',gonzales:'천사 곤잘레스',magpie:'까치 도둑',ribbonorange:'리본 오렌지',jkbunbun:'셰익스피망',bore:'샤이 보어',raind:'사순록',owlbrow:'부엉이 눈썹',assassinbear:'블랙쿠마',camelle:'혹부리 낙타',kory:'코알락교',mastera:'스승',celeboodle:'된장 푸들',dagshund:'핫도그',duche:'오리룰루',sloth:'늘보보',otta:'두드리',shibalien:'에이리뭉',kroxo:'아거리언',hyppoh:'하앜마양',sael:'스타레오파드',maawth:'날랄라라라방',lemurr:'빅글래숭이',krabbe:'소라게게',phace:'대머리군',ursamajor:'쿠만츄',clione:'파괴생물 쿠오리넨',nimoy:'불칸 보어',liz56:'엘리자베스 56세',shyboy:'홍당무왕',gorydark:'블랙 고릴라저씨',shadowboxer:'쉐도우 복서',heavenlyhippoe:'천사 하마양',pink:'핑크',rhino:'투뿔소',bear:'곰선생',face:'대갈이군',cyan:'시안',blue:'블루',purple:'퍼플',peng:'재키펭',gory:'고릴라저씨',baa:'메에메에',seal:'바다레오파드',croco:'아거',leboin:'빠옹',rabbit:'엘리트래빗',squirrel:'다람G',kangaroo:'캥거류',mooth:'나나나난나방',red:'레드',orange:'오렌지',green:'그린',yellow:'옐로우',dog:'멍뭉이',onyx:'오닉스',nyandam:'악의제왕 야옹마',bunbun:'맴매 선생',darkdog:'살의의 멍뭉이',metalhippo:'메탈 하마양',stpigge:'엘리자베스 2세',gabriel:'가브리엘',ectosnache:'엑토 낼름이',snache:'낼름이',guys:'놈놈놈',hippo:'하마양',pigge:'돼지새끼',crimson:'크림슨',gold:'골드',ivory:'아이보리',chartreuse:'샤르트뢰즈',mint:'민트',azure:'애저',crystal:'크리스탈',lavender:'라벤더',salmon:'살몬',raspberry:'라즈베리',black:'블랙',white:'화이트',maroon:'마룬',brown:'브라운',tan:'탄',beige:'베이지',cream:'크림',olive:'올리브',clover:'클로버',indigo:'인디고',lilac:'라일락',hotpink:'핫 핑크',ruby:'루비',hacienda:'하시엔다',garnet:'가넷',prism:'프리즘',rainbow:'레인보우',plum:'플럼',forest:'포레스트',canary:'카나리',cherry:'체리',mauve:'모브',khaki:'카키',tangerine:'탠저린',burgundy:'버건디',mustard:'머스터드',sky:'스카이',denim:'데님',charcoal:'차콜',cornflower:'길리먼 블루',bittersweet:'그레이프프루트 펄프',claret:'아틀라스 레드',verdigris:'베르디그리',lapis:'라피스',selenite:'셀레나이트',topaz:'토파즈',maple:'메이플',brick:'브릭',korn:'콘',teal:'틸',violet:'바이올',orchid:'오키드',cobalt:'코발트',flame:'플레임',scarlet:'스칼렛',moss:'모스',coral:'코랄',aqua:'아쿠아',cooper:'쿠퍼',navy:'네이비',dandelion:'민들레',babyblue:'베이비 블루',mintcyan:'민트시안',peach:'피치',lightcream:'라이트 크림',midnight:'미드나잇',darklilac:'다크 라일락',fusioncream:'퓨전 크림',silver:'실버',lava:'라바',babypink:'베이비 핑크',magenta:'마젠타'};
+const UNIT_NAMES={dogebase:'멍뭉이 성',inumusha:'멍뭉무사 무사시',dolphina:'돌고래양',calamaria:'오징어튀김',cyberface:'메탈 대갈이군',ghostdog:'고스트 멍뭉이',ghostsnache:'고스트 낼름이',ghostbaa:'고스트 메에메에',professor:'교수님',mrangel:'미스터 엔젤',twocan:'왕부리 새',tackey:'블랙 해마',redriding:'멍뭉이 냥미',boraphim:'엔젤 보어',henry:'초롱아귀',lilbunbun:'꼬마 맴매',razorback:'와일드 보어',zoge:'좀비 멍뭉이',nyororon:'좀비 낼름이',zomboe:'좀비 하마양',zigge:'돈비',zackiepeng:'재키펭 Z',zory:'고릴라쥬',zirzeal:'좀・비레오파드',zangroo:'스컬 복서',zroco:'좀비 아거',gravey:'좀비석',misshaka:'묘비석',bigsal:'아좀씨',coffinzoge:'좀비관',shibalienelite:'엘리트 에이리뭉',starpeng:'스타 펭',gregory:'고릴 장군',mamaleboin:'하하빠옹',painter:'거장',captainmogu:'캡틴 두더더지',spaceborg:'스페이스 개복치',kamisama:'신',ragingcat:'폭주한 고양이무트',capy:"까르삔초",berserkory:"배틀 코알락교",brollow:"제비족",calamary:"찡찡어",alpacky:"알파카",eldersloth:"할배 늘보보",alienbunbun:"패러사이트 맴매",mrmole:"두더더지",iron:'아이언',grey:'그레이',carmine:'카민',walldoge:'벽 멍뭉이',lilnyandam:'꼬맹이 야옹마',pigeon:'구구',sunfish:'천사 개복치',metaldoge:'메탈 멍뭉이',sleipnir:'엔젤 슬레이프니르',hiyokoel:'천사 뼝아리젤',blackleboin:'블랙 빠옹',supermetalhippo:'슈퍼 메탈 하마양',ribbonchart:'리본 샤트',peasquirrel:'붉은 콩 다람쥐',ironboar:'철갑 멧돼지',peathief:'콩 도둑 너구리',scissorman:'캥가위 맨',cyberx:'사이버 X',madampoodle:'푸들 귀부인',galaxynyandam:'갤럭시 야옹마',redsnache:'빨간 털의 낼름이',strayguy:'놈 1',blackotta:'블랙 두드리',valkyrie:'반역의 발키리',obsidian:'옵시디언',metalcyborg:'메탈 사이보그',bunbunblack:'블랙 맴매',kurosawah:'쿠로사와 감독',hienergy:'하이 에너지',ostrich:'타조동호회',daddy:'대디',metalseal:'메탈 바다레오파드',wolfururun:'울프와 우루룬',gonzales:'천사 곤잘레스',magpie:'까치 도둑',ribbonorange:'리본 오렌지',jkbunbun:'셰익스피망',bore:'샤이 보어',raind:'사순록',owlbrow:'부엉이 눈썹',assassinbear:'블랙쿠마',camelle:'혹부리 낙타',kory:'코알락교',mastera:'스승',celeboodle:'된장 푸들',dagshund:'핫도그',duche:'오리룰루',sloth:'늘보보',otta:'두드리',shibalien:'에이리뭉',kroxo:'아거리언',hyppoh:'하앜마양',sael:'스타레오파드',maawth:'날랄라라라방',lemurr:'빅글래숭이',krabbe:'소라게게',phace:'대머리군',ursamajor:'쿠만츄',clione:'파괴생물 쿠오리넨',nimoy:'불칸 보어',liz56:'엘리자베스 56세',shyboy:'홍당무왕',gorydark:'블랙 고릴라저씨',shadowboxer:'쉐도우 복서',heavenlyhippoe:'천사 하마양',pink:'핑크',rhino:'투뿔소',bear:'곰선생',face:'대갈이군',cyan:'시안',blue:'블루',purple:'퍼플',peng:'재키펭',gory:'고릴라저씨',baa:'메에메에',seal:'바다레오파드',croco:'아거',leboin:'빠옹',rabbit:'엘리트래빗',squirrel:'다람G',kangaroo:'캥거류',mooth:'나나나난나방',red:'레드',orange:'오렌지',green:'그린',yellow:'옐로우',dog:'멍뭉이',onyx:'오닉스',nyandam:'악의제왕 야옹마',bunbun:'맴매 선생',darkdog:'살의의 멍뭉이',metalhippo:'메탈 하마양',stpigge:'엘리자베스 2세',gabriel:'천사 가브리엘',ectosnache:'엑토 낼름이',snache:'낼름이',guys:'놈놈놈',hippo:'하마양',pigge:'돼지새끼',crimson:'크림슨',gold:'골드',ivory:'아이보리',chartreuse:'샤르트뢰즈',mint:'민트',azure:'애저',crystal:'크리스탈',lavender:'라벤더',salmon:'살몬',raspberry:'라즈베리',black:'블랙',white:'화이트',maroon:'마룬',brown:'브라운',tan:'탄',beige:'베이지',cream:'크림',olive:'올리브',clover:'클로버',indigo:'인디고',lilac:'라일락',hotpink:'핫 핑크',ruby:'루비',hacienda:'하시엔다',garnet:'가넷',prism:'프리즘',rainbow:'레인보우',plum:'플럼',forest:'포레스트',canary:'카나리',cherry:'체리',mauve:'모브',khaki:'카키',tangerine:'탠저린',burgundy:'버건디',mustard:'머스터드',sky:'스카이',denim:'데님',charcoal:'차콜',cornflower:'길리먼 블루',bittersweet:'그레이프프루트 펄프',claret:'아틀라스 레드',verdigris:'베르디그리',lapis:'라피스',selenite:'셀레나이트',topaz:'토파즈',maple:'메이플',brick:'브릭',korn:'콘',teal:'틸',violet:'바이올',orchid:'오키드',cobalt:'코발트',flame:'플레임',scarlet:'스칼렛',moss:'모스',coral:'코랄',aqua:'아쿠아',cooper:'쿠퍼',navy:'네이비',dandelion:'민들레',babyblue:'베이비 블루',mintcyan:'민트시안',peach:'피치',lightcream:'라이트 크림',midnight:'미드나잇',darklilac:'다크 라일락',fusioncream:'퓨전 크림',silver:'실버',lava:'라바',babypink:'베이비 핑크',magenta:'마젠타'};
 // Every rule sourced from each stage's wiki Battleground section: {type, at:{t:seconds}|{hp:percent}, delay:[min,max] (omit for a one-shot), count (omit = infinite), boss:true (adds the shockwave+banner, only where the wiki says "spawns as the boss")}.
 const STAGE_SPAWNS={
 0:[{type:'dog',at:{t:0},count:1},{type:'dog',at:{t:20},delay:[6,10]}],
@@ -2471,7 +2471,7 @@ function renderStageMenu(){if(!stageMenuViewOnly){renderTraining();renderBaseUpg
  $('#chapter2Tab').classList.toggle('active',stageChapterView===2);
  $('#chapter3Tab').classList.toggle('active',stageChapterView===3);
  $('#futureTab').classList.toggle('active',stageChapterView===5);$('#future2Tab')?.classList.toggle('active',stageChapterView===6);$('#future3Tab')?.classList.toggle('active',stageChapterView===7);$('#cosmosTab')?.classList.toggle('active',stageChapterView===8);$('#cosmos2Tab')?.classList.toggle('active',stageChapterView===9);
- $('#chapterNote').textContent=stageChapterView===5?`일본 ~ 달 · 에이리언(외계 생물) 적 등장 · 적마다 강화 배율이 따로 붙어요 · 에이리언 배율 ${alienMagnification(5)*100}% (억제기 ${alienSuppressed(5)}/${ALIEN_SUPPRESSORS.length}: 심해의 소용돌이·달을 클리어하면 각각 −100%)`+(cleared.includes(MAIN_STAGE_COUNT-1)?'':' · 세계편 3장 달을 클리어하면 열립니다'):stageChapterView===6?`일본 ~ 달 재도전 · 원작 미래편 2장 배치 · 1장 에이리언은 250%, 2장 신규 에이리언 5종은 100%에 에이리언 배율이 따로 붙어요 · 에이리언 배율 ${alienMagnification(6)*100}% (1장부터 누적 · 2장 억제기 ${alienSuppressed(6)}/${ALIEN_SUPPRESSORS2.length}: 심해의 소용돌이·달)`+(cleared.includes(FUTURE_END-1)?'':' · 미래편 1장 달을 클리어하면 열립니다'):stageChapterView===7?`일본 ~ 달 3번째 · 원작 미래편 3장 배치 · 적 배율이 2장보다 높고, 에이리언 배율 ${alienMagnification(7)*100}%가 따로 붙어요 (1장부터 누적 · 3장 억제기 ${alienSuppressed(7)}/${ALIEN_SUPPRESSORS3.length}: 심해의 소용돌이·달) · 달 보스 폭주의 냥코무트`+(cleared.includes(FUTURE2_END-1)?'':' · 미래편 2장 달을 클리어하면 열립니다'):stageChapterView===8?`지구 ~ 빅뱅 · 원작 우주편 1장 · 별 에이리언(★) 등장: 베리어는 한 방에 베리어 수치보다 큰 피해를 줘야 깨지고, 워프는 아군을 멀리 날려 보냅니다 · 별 에이리언 배율 ${alienMagnification(8)*100}% (우주편 억제기 ${alienSuppressed(8)}/${ALIEN_SUPPRESSORS4.length}: 과자 행성·빅뱅) · 일반 에이리언은 미래편 억제기 누적 ${alienMagnification(5)*100}% · 최종 보스 신님`+(cleared.includes(FUTURE3_END-1)?'':' · 미래편 3장 달을 클리어하면 열립니다'):stageChapterView===9?`지구 ~ 빅뱅 · 원작 우주편 2장 · 별 에이리언(★)이 더 강해졌어요: 울트라 메에메에의 베리어는 266,000, 게콕은 아군을 250 뒤로 날려 보냅니다 · 별 에이리언 배율 ${alienMagnification(9)*100}% (우주편 2장 억제기 ${alienSuppressed(9)}/${ALIEN_SUPPRESSORS5.length}: 과자 행성·빅뱅) · 최종 보스 신님(진심) · 43·45·47번째 스테이지를 클리어하면 신님 가면이 완성돼 신님(진심)이 약해집니다`+(cleared.includes(COSMOS_END-1)?'':' · 우주편 1장 빅뱅을 클리어하면 열립니다'):stageChapterView===2?'한국 ~ 달 · 모든 적 체력 공격력이 올라갑니다':stageChapterView===3?'한국 ~ 달 · 모든 적 체력 공격력이 올라갑니다 · 2장 달을 클리어하면 열립니다':'';
+ $('#chapterNote').textContent=stageChapterView===5?`일본 ~ 달 · 에이리언(외계 생물) 적 등장 · 적마다 강화 배율이 따로 붙어요 · 에이리언 배율 ${alienMagnification(5)*100}% (억제기 ${alienSuppressed(5)}/${ALIEN_SUPPRESSORS.length}: 심해의 소용돌이·달을 클리어하면 각각 −100%)`+(cleared.includes(MAIN_STAGE_COUNT-1)?'':' · 세계편 3장 달을 클리어하면 열립니다'):stageChapterView===6?`일본 ~ 달 재도전 · 원작 미래편 2장 배치 · 1장 에이리언은 250%, 2장 신규 에이리언 5종은 100%에 에이리언 배율이 따로 붙어요 · 에이리언 배율 ${alienMagnification(6)*100}% (1장부터 누적 · 2장 억제기 ${alienSuppressed(6)}/${ALIEN_SUPPRESSORS2.length}: 심해의 소용돌이·달)`+(cleared.includes(FUTURE_END-1)?'':' · 미래편 1장 달을 클리어하면 열립니다'):stageChapterView===7?`일본 ~ 달 3번째 · 원작 미래편 3장 배치 · 적 배율이 2장보다 높고, 에이리언 배율 ${alienMagnification(7)*100}%가 따로 붙어요 (1장부터 누적 · 3장 억제기 ${alienSuppressed(7)}/${ALIEN_SUPPRESSORS3.length}: 심해의 소용돌이·달) · 달 보스 폭주한 고양이무트`+(cleared.includes(FUTURE2_END-1)?'':' · 미래편 2장 달을 클리어하면 열립니다'):stageChapterView===8?`지구 ~ 빅뱅 · 원작 우주편 1장 · 별 에이리언(★) 등장: 베리어는 한 방에 베리어 수치보다 큰 피해를 줘야 깨지고, 워프는 아군을 멀리 날려 보냅니다 · 별 에이리언 배율 ${alienMagnification(8)*100}% (우주편 억제기 ${alienSuppressed(8)}/${ALIEN_SUPPRESSORS4.length}: 과자 행성·빅뱅) · 일반 에이리언은 미래편 억제기 누적 ${alienMagnification(5)*100}% · 최종 보스 신`+(cleared.includes(FUTURE3_END-1)?'':' · 미래편 3장 달을 클리어하면 열립니다'):stageChapterView===9?`지구 ~ 빅뱅 · 원작 우주편 2장 · 별 에이리언(★)이 더 강해졌어요: 울트라 메에메에의 베리어는 266,000, 개구링은 아군을 250 뒤로 날려 보냅니다 · 별 에이리언 배율 ${alienMagnification(9)*100}% (우주편 2장 억제기 ${alienSuppressed(9)}/${ALIEN_SUPPRESSORS5.length}: 과자 행성·빅뱅) · 최종 보스 신 (진심) · 43·45·47번째 스테이지를 클리어하면 신님 가면이 완성돼 신 (진심)이 약해집니다`+(cleared.includes(COSMOS_END-1)?'':' · 우주편 1장 빅뱅을 클리어하면 열립니다'):stageChapterView===2?'한국 ~ 달 · 모든 적 체력 공격력이 올라갑니다':stageChapterView===3?'한국 ~ 달 · 모든 적 체력 공격력이 올라갑니다 · 2장 달을 클리어하면 열립니다':'';
  $('#progressText').textContent=`${viewStages.filter(o=>cleared.includes(o.i)).length} / ${viewStages.length} 스테이지 클리어 · ${stageChapterView===5?'미래편 1장':stageChapterView===6?'미래편 2장':stageChapterView===7?'미래편 3장':stageChapterView===8?'우주편 1장':stageChapterView===9?'우주편 2장':'세계편 '+stageChapterView+'장'}`;
 }
 const SPEED_PACK={count:9,xp:1000};// pre-15.4: bought in packs of 9 (50 cat food in the original) - paid in XP here
@@ -2926,7 +2926,7 @@ function cosmosTreasureFinals(){return [COSMOS_END-1]}
 function futureTreasureCount(){return futureTreasureFinals().filter(i=>cleared.includes(i)).length}
 function cosmosTreasureCount(){return cosmosTreasureFinals().filter(i=>cleared.includes(i)).length}
 function cosmosMaskComplete(){return cleared.includes(COSMOS_END-1)||[42,44,46].every(k=>cleared.includes(COSMOS_START+k))}
-function cosmos2MaskComplete(){return cleared.includes(COSMOS2_END-1)||[42,44,46].every(k=>cleared.includes(COSMOS2_START+k))}// 우주편 2장 신님(진심)의 가면: 1장과 같은 위치(43·45·47번째 스테이지)에서 완성
+function cosmos2MaskComplete(){return cleared.includes(COSMOS2_END-1)||[42,44,46].every(k=>cleared.includes(COSMOS2_START+k))}// 우주편 2장 신 (진심)의 가면: 1장과 같은 위치(43·45·47번째 스테이지)에서 완성
 function fruitTreasurePower(other,targets=traitsOf(other)){return Math.max(0,...traitsOf(other).filter(t=>targets.includes(t)).map(t=>['red','black','floating','angel'].includes(t)?Math.min(1,futureTreasureCount()/3):['metal','zombie','alien'].includes(t)?Math.min(1,cosmosTreasureCount()/3):0))}
 function fruitStatusMultiplier(from,v){return 1+.2*(from?.ally?fruitTreasurePower(data.units[v.type],from.stats?.statusVs||traitsOf(data.units[v.type])):0)}
 function fruitPushMultiplier(from,v){return 1+.3*(from?.ally?fruitTreasurePower(data.units[v.type]):0)}
@@ -2995,8 +2995,8 @@ const ENEMY_ORDER=['dogebase','inumusha','dolphina','calamaria','cyberface','gho
 ENEMY_ORDER.push('ectosnache');
 const ENEMY_TEXT={
  dogebase:'멍뭉이들의 성. 움직이지 않지만 25초마다 전장 끝까지 닿는 거대한 파동을 쏜다. (레전드 스토리)',
- inumusha:'좀비가 된 무사 견무사 무사시. 넉백이 아주 잦지만 한 방이 무겁고 사거리가 길며, 쓰러지면 체력 25%로 한 번 되살아난다. 좀비. (레전드 스토리 보스)',
- dolphina:'물속에서 다가와 먼 곳에 범위 공격을 하는 돌고래 아가씨. 아주 빠르고 넉백이 잦다. (레전드 스토리)',
+ inumusha:'좀비가 된 무사 멍뭉무사 무사시. 넉백이 아주 잦지만 한 방이 무겁고 사거리가 길며, 쓰러지면 체력 25%로 한 번 되살아난다. 좀비. (레전드 스토리 보스)',
+ dolphina:'물속에서 다가와 먼 곳에 범위 공격을 하는 돌고래양. 아주 빠르고 넉백이 잦다. (레전드 스토리)',
  calamaria:'천사가 된 오징어. 3연속 공격 한 번이 10만이 넘는다. 천사. (레전드 스토리 보스)',
  cyberface:'메탈 몸이 된 대갈이군. 웬만한 공격은 1밖에 안 들어가고, 30% 날려버림·90% 강한 파동·성에 4배 피해를 지녔다. 메탈 적. (레전드 스토리)',
  ghostdog:'유령이 된 멍뭉이. 떠있는 적. (레전드 스토리)',
@@ -3021,7 +3021,7 @@ const ENEMY_TEXT={
  zangroo:'해골 글러브를 낀 좀비 캥거류. 3회 연속 공격, 땅굴, 체력 100% 부활. 좀비. (레전드 스토리)',
  zroco:'뼈만 남은 악어. 30% 확률로 공격력을 다운시키고, 땅굴·부활. 좀비. (레전드 스토리)',
  gravey:'무덤에서 손을 뻗는 묘지기. 맞으면 반드시 날아간다. 좀비. (레전드 스토리 보스)',
- misshaka:'묘지기 하나코. 넉백이 아주 잦지만 땅굴을 끝없이 판다. 좀비. (레전드 스토리 보스)',
+ misshaka:'묘비석. 넉백이 아주 잦지만 땅굴을 끝없이 판다. 좀비. (레전드 스토리 보스)',
  bigsal:'거대한 좀비 도롱뇽. 한 방이 엄청나고 성에 4배 피해, 땅굴을 끝없이 판다. 좀비. (레전드 스토리 보스)',
  coffinzoge:'관 속의 멍뭉이. 쓰러져도 2초 뒤 계속 되살아난다. 좀비 킬러로 마무리해야 한다. 좀비. (레전드 스토리)',
  shibalienelite:'우주 계급 별 하나를 단 엘리트 에이리뭉. 35% 확률로 아군을 멀리 뒤로 워프시킨다(잠깐 사라졌다가 뒤에서 나타남). 별 에이리언. (우주편)',

@@ -19,7 +19,7 @@
   for(const r of waiting){r.triggered=true;r.clock=0}// 다음 프레임에 바로 소환(등장 지연·간격 무시)
   if(!waiting.length&&!game.cyHint){game.cyHint=true;$('#battleNotice').textContent='사이클론 보스를 쓰러뜨려야 성이 무너져요!';game.noticeTime=3}
  }});
- // 부활하는 좀비 보스도 한 번 쓰러뜨리면 쓰러뜨린 것으로 센다. 무한 부활하는 좀비 사이클론은 좀비 킬러가 없으면 성이 영영 1에서 멈췄다.
+ // 부활하는 좀비 보스도 한 번 쓰러뜨리면 쓰러뜨린 것으로 센다. 무한 부활하는 언데드 사이클론은 좀비 킬러가 없으면 성이 영영 1에서 멈췄다.
  const guardHitbackBefore=startHitback;
  startHitback=function(u,...rest){if(u&&!u.ally&&u.hp<=0&&game&&u.type===cycloneBoss())game.cyBossDown=true;return guardHitbackBefore.call(this,u,...rest)};
 }

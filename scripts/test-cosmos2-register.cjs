@@ -18,8 +18,8 @@ t.setCleared([]);assert.equal(t.alienMagnification(9,true),16);
 t.setCleared([S+23]);assert.equal(t.alienMagnification(9,true),15);
 t.setCleared([S+23,E-1]);assert.equal(t.alienMagnification(9,true),11);
 t.setCleared([]);
-// 신님 가면(2장): 43·45·47번째를 깨기 전에는 신님(진심)이 11배, 깨면 보통
-// 신님 가면(2장): 43·45·47번째를 깨기 전에는 신님(진심)이 11배, 깨면 보통
+// 신님 가면(2장): 43·45·47번째를 깨기 전에는 신 (진심)이 11배, 깨면 보통
+// 신님 가면(2장): 43·45·47번째를 깨기 전에는 신 (진심)이 11배, 깨면 보통
 t.setStage(E-1);t.setCleared([]);assert(!t.mask());assert.equal(t.unitStats('kamisamaserious').atk,67997*11);assert.equal(t.unitStats('kamisamaserious').hp,1499999*11);
 t.setCleared([S+42,S+44,S+46]);assert(t.mask());assert.equal(t.unitStats('kamisamaserious').atk,67997);
 t.setCleared([S+42,S+44]);assert(!t.mask());t.setCleared([E-1]);assert(t.mask());
@@ -27,7 +27,7 @@ t.setStage(0);t.setCleared([]);assert.equal(t.unitStats('kamisamaserious').atk,6
 t.setCleared([]);
 // 출현표·보상
 assert(t.STAGE_SPAWNS[S].some(r=>r.type==='ultrabaabaa'&&r.boss),'지구 보스');
-assert(t.stageEnemies(E-1).includes('kamisamaserious'),'빅뱅 신님(진심)');
+assert(t.stageEnemies(E-1).includes('kamisamaserious'),'빅뱅 신 (진심)');
 assert.equal(t.stageXP(S),1000*t.FUTURE_XP_SCALE);
 for(let i=S;i<E;i++)for(const r of t.STAGE_SPAWNS[i])assert(t.data.units[r.type],'적 id '+r.type+' @'+(i-S+1));
 // 실제 전투: 강한 덱으로 몇 곳을 돌려 끝까지 도는지(승패는 인증 아님)

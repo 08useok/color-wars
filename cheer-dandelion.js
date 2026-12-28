@@ -20,7 +20,7 @@ function metalPriorityTarget(u){
 ZYCLONE_EVENT.reward='cheerdandelion';ZYCLONE_EVENT.chance=.3;
 const cheerStage=STAGES[ZYCLONE_EVENT.index];
 cheerStage.special={item:'cheerdandelion',itemName:'응원단 민들레',count:1,chance:.3,xp:3800};
-cheerStage.desc='롤링 데드 · 좀비 사이클론 · 슈퍼 레어 응원단 민들레 30% 획득 · 보스를 쓰러뜨려야 클리어';
+cheerStage.desc='롤링 데드 · 언데드 사이클론 · 슈퍼 레어 응원단 민들레 30% 획득 · 보스를 쓰러뜨려야 클리어';
 ACQUIRE_TEXT.cheerdandelion='롤링 데드 / 윤회의 소용돌이 클리어 시 30% 획득';
 {const before=specialItemText;specialItemText=function(item,n){return item==='cheerdandelion'?'슈퍼 레어 응원단 민들레 획득!':before(item,n);};}
 // Early clears had XP only; recover the new reward once without resetting progress.

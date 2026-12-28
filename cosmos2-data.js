@@ -801,7 +801,7 @@ const COSMOS2_DATA=[
   "max": 12,
   "xp": 3400,
   "width": 5800,
-  "desc": "보스 그레고리 장군 · 최대 150%",
+  "desc": "보스 고릴 장군 · 최대 150%",
   "source": "battlecats-db s03007-09",
   "rules": [
    {
@@ -847,7 +847,7 @@ const COSMOS2_DATA=[
   "max": 10,
   "xp": 3700,
   "width": 3600,
-  "desc": "보스 마나부 군 · 최대 1,200%",
+  "desc": "보스 배움군 · 최대 1,200%",
   "source": "battlecats-db s03007-10",
   "rules": [
    {
@@ -1134,7 +1134,7 @@ const COSMOS2_DATA=[
   "max": 12,
   "xp": 4600,
   "width": 4000,
-  "desc": "보스 엄마빠옹 · 최대 3,000%",
+  "desc": "보스 하하빠옹 · 최대 3,000%",
   "source": "battlecats-db s03007-13",
   "rules": [
    {
@@ -1595,7 +1595,7 @@ const COSMOS2_DATA=[
   "max": 10,
   "xp": 6100,
   "width": 5500,
-  "desc": "보스 거장 · 최대 3,000%",
+  "desc": "보스 할배 늘보보 · 최대 3,000%",
   "source": "battlecats-db s03007-18",
   "rules": [
    {
@@ -2681,7 +2681,7 @@ const COSMOS2_DATA=[
   "max": 12,
   "xp": 9700,
   "width": 4000,
-  "desc": "보스 스페이스맨 보그 · 최대 1,400%",
+  "desc": "보스 스페이스 개복치 · 최대 1,400%",
   "source": "battlecats-db s03007-30",
   "rules": [
    {
@@ -3247,7 +3247,7 @@ const COSMOS2_DATA=[
   "max": 10,
   "xp": 11800,
   "width": 4800,
-  "desc": "보스 엄마빠옹 · 최대 300%",
+  "desc": "보스 하하빠옹 · 최대 300%",
   "source": "battlecats-db s03007-37",
   "rules": [
    {
@@ -3317,7 +3317,7 @@ const COSMOS2_DATA=[
   "max": 10,
   "xp": 12100,
   "width": 4200,
-  "desc": "보스 게콕 · 최대 2,000%",
+  "desc": "보스 개구링 · 최대 2,000%",
   "source": "battlecats-db s03007-38",
   "rules": [
    {
@@ -3403,7 +3403,7 @@ const COSMOS2_DATA=[
   "max": 20,
   "xp": 12400,
   "width": 5200,
-  "desc": "보스 스페이스맨 보그 · 최대 800%",
+  "desc": "보스 스페이스 개복치 · 최대 800%",
   "source": "battlecats-db s03007-39",
   "rules": [
    {
@@ -3934,7 +3934,7 @@ const COSMOS2_DATA=[
   "max": 20,
   "xp": 13900,
   "width": 4000,
-  "desc": "보스 거장 · 최대 3,000%",
+  "desc": "보스 할배 늘보보 · 최대 3,000%",
   "source": "battlecats-db s03007-45",
   "rules": [
    {
@@ -4195,7 +4195,7 @@ const COSMOS2_DATA=[
   "max": 9,
   "xp": 14200,
   "width": 5000,
-  "desc": "보스 스페이스맨 보그 · 최대 800%",
+  "desc": "보스 스페이스 개복치 · 최대 800%",
   "source": "battlecats-db s03007-47",
   "rules": [
    {
@@ -4297,7 +4297,7 @@ const COSMOS2_DATA=[
   "max": 30,
   "xp": 14500,
   "width": 6000,
-  "desc": "보스 신님(진심) · 최대 300%",
+  "desc": "보스 신 (진심) · 최대 300%",
   "source": "battlecats-db s03007-48",
   "rules": [
    {

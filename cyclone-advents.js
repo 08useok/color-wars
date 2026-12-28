@@ -24,7 +24,7 @@ const CYCLONE_BOSSES={
  redcyclone:{name:'레드 사이클론',hp:999999,atk:92000,range:90,speed:6,knockbacks:1,traits:['red','floating']},
  blackcyclone:{name:'블랙 사이클론',hp:1200000,atk:4000,range:120,speed:10,knockbacks:10,traits:['black','floating'],blowChance:.2,blowDistance:14},
  whitecyclone:{name:'화이트 사이클론',hp:999999,atk:89000,range:70,speed:7,knockbacks:5,traits:['floating']},
- angelcyclone:{name:'천사 사이클론',hp:1399999,atk:76000,range:70,speed:6,knockbacks:1,traits:['angel']}
+ angelcyclone:{name:'엔젤 사이클론',hp:1399999,atk:76000,range:70,speed:6,knockbacks:1,traits:['angel']}
 };
 const registerCycloneBoss=(id,s)=>{
  data.units[id]={...s,range:Math.round(s.range*.034*10)/10,speed:s.speed*.67,reward:3000,area:true,interval:5/30,attackDuration:5/30,windup:1/30};

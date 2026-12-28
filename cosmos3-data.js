@@ -2971,7 +2971,7 @@ const COSMOS3_DATA=[
   "max": 10,
   "xp": 11800,
   "width": 4800,
-  "desc": "보스 엄마빠옹 · 최대 1,100%",
+  "desc": "보스 하하빠옹 · 최대 1,100%",
   "source": "battlecats-db s03008-37",
   "rules": [
    {
@@ -3043,7 +3043,7 @@ const COSMOS3_DATA=[
   "max": 10,
   "xp": 12100,
   "width": 4200,
-  "desc": "보스 캡틴 모구 · 최대 3,000%",
+  "desc": "보스 캡틴 두더더지 · 최대 3,000%",
   "source": "battlecats-db s03008-38",
   "rules": [
    {

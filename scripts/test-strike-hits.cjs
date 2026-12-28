@@ -1,4 +1,4 @@
-// 엔진 보강 시험: ① 타격별 능력(hits[].abilities) — 신님(진심)의 3연타 중 1·2타에만 날려버림·둔화, 3타는 순수 피해
+// 엔진 보강 시험: ① 타격별 능력(hits[].abilities) — 신 (진심)의 3연타 중 1·2타에만 날려버림·둔화, 3타는 순수 피해
 // ② 전방위 원거리(backRange) — 뒤에 있는 아군도 맞는다 ③ 능력이 없는 hits(기존 캐릭터)는 그대로
 const fs=require('fs'),assert=require('assert/strict'),path=require('path');
 const root=path.resolve(__dirname,'..');
@@ -35,5 +35,5 @@ const back3=hits.filter(x=>x.to==='orange');assert.equal(back3.length,3,'뒤 아
 // 능력이 타격 뒤에 남지 않는다
 assert.equal(boss.stats.blowChance,undefined);assert.equal(boss.stats.slowChance,undefined);assert.equal(boss.stats.atk,67997);
 assert(!boss.currentHit,'currentHit 정리');
-console.log('PASS: 신님(진심) 3연타 999·999·65,999(3·5·10초), 1·2타만 날려버림, 능력치 복원, 뒤쪽 아군까지 전방위 타격');
+console.log('PASS: 신 (진심) 3연타 999·999·65,999(3·5·10초), 1·2타만 날려버림, 능력치 복원, 뒤쪽 아군까지 전방위 타격');
 process.exit(0);

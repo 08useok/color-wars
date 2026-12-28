@@ -9,7 +9,7 @@ const root=path.resolve(__dirname,'..'),server=http.createServer((req,res)=>{con
  ok(/^(6\.9|7)\.\d+/.test(GAME_VERSION),'version');ok(SERIES_MEMBERS['복싱즈'].some(u=>u.id==='crisp'),'series pool');
  const images=[];for(const src of [NEW_ATLASES.crisp.sheet,NEW_ATLASES.crisp.evolved.sheet,NEW_ATLASES.lava.true.sheet,...PROFILE_ART.crisp,PROFILE_ART_TRUE.lava]){const im=new Image();im.src=src;await im.decode();images.push(src);}
  const c=unitStats('crisp'),l=unitStats('lava');ok(c.hp===180000&&c.atk===12000,'stats');ok(l.trueForm,'lava ready');ok(!trueFormAssetReady('crisp'),'crisp third locked');
- const review=allyReview('lava',true);ok(review.includes('투캔 카운터')&&review.includes('6.9.0'),'lava review');ok(allyReview('crisp',true).includes('codex-verdict'),'crisp role');
+ const review=allyReview('lava',true);ok(review.includes('왕부리 새 카운터')&&review.includes('6.9.0'),'lava review');ok(allyReview('crisp',true).includes('codex-verdict'),'crisp role');
  ok(codexTraitBadges(l).some(x=>x.includes('검은 적 피해 무효')),'black dodge badge');
  return {version:GAME_VERSION,images,crisp:c,lava:l,series:SERIES_MEMBERS['복싱즈']};});
  assert.deepEqual(errors,[]);fs.writeFileSync(path.join(root,'docs/simulations/release-6.9.0-browser-2026-10-22.json'),JSON.stringify({result,errors},null,2));console.log('PASS: v6.9.0, Crisp series pool, six images, stats, third-form gate, Lava review and scoped badge');

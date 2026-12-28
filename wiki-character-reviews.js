@@ -85,7 +85,7 @@ function wikiReviewRivals(type,s){
  ocean:'아이언의 근접 좀비 교전과 달리 오션은 후방에서 에이리언·좀비에게 범위 화력을 제공하는 쪽에 무게가 실린다.'
  };
  const pieces=[];if(peers[type])pieces.push(peers[type]);
- if(type==='lava'&&s.trueForm)pieces.push('<b>투캔 카운터</b>로 기용할 수 있다. 다만 확률적인 공격 무효와 파동 무효는 다른 능력이며, 뒤쪽 아군까지 파동으로부터 보호하지는 않는다.');
+ if(type==='lava'&&s.trueForm)pieces.push('<b>왕부리 새 카운터</b>로 기용할 수 있다. 다만 확률적인 공격 무효와 파동 무효는 다른 능력이며, 뒤쪽 아군까지 파동으로부터 보호하지는 않는다.');
  if(type==='crisp'&&s.trueForm&&s.waveImmune)pieces.push('배틀 코알락교처럼 빨간 적과 파동이 겹치는 교전에서 특화 공방과 파동 무효를 함께 활용할 수 있다. 적의 직접 공격까지 무효가 되는 것은 아니다.');
  if(type==='salmon'&&s.trueForm)pieces.push('보스는 끌어오지 못하지만 보스에게 주는 피해는 30% 늘어난다. 기본 캐릭터의 초기 3진이자 <b>최초로 파동 스토퍼를 가진 캐릭터</b>라는 특징도 있다.');
  if(type==='raspberry'&&s.trueForm)pieces.push('<strong class="wiki-review-emphasis">사각지대가 없어 바로 앞의 적도 타격한다.</strong> 관통 순번에 따른 피해 증가와 표적까지의 거리에 따른 피해 구간은 별개의 조건이다.');

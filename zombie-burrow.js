@@ -6,7 +6,7 @@ const ZOMBIE_BURROW={
  zdog:{d:300,n:1},znache:{d:300,n:1},zguys:{d:350,n:1},zcroco:{d:250,n:1},zpeng:{d:300,n:1},
  zgory:{d:300,n:1},zseal:{d:300,n:1},zpigge:{d:250,n:1},zkangaroo:{d:350,n:1},zbear:{d:300,n:1},
  zbore:{d:1125,n:1},zdagshund:{d:900,n:1},zduche:{d:875,n:1},zthrillerz:{d:500,n:2}
- // 땅굴을 못 파는 좀비: 좀비 까르삔초(Zapy)·제비족(Zollow)·혹부리 낙타(Zamelle)·타조동호회
+ // 땅굴을 못 파는 좀비: 토로린초(Zapy)·제비족(Zollow)·혹부리 낙타(Zamelle)·타조동호회
 };
 const BURROW_SCALE=55;// 원작 4,600 길이 필드 ≈ 이 게임 76~88%: 원작 55 단위 ≈ 필드 1%
 for(const [id,b] of Object.entries(ZOMBIE_BURROW))if(data.units[id])data.units[id].burrow={dist:b.d/BURROW_SCALE,times:b.n};

@@ -1,4 +1,4 @@
-// 우주편 2장 신규 적 4종(울트라 메에메에·마나부 군·게콕·신님 진심)의 능력치·이름·도감 문구·모션 항목을 cosmos2-enemies.js로 만든다.
+// 우주편 2장 신규 적 4종(울트라 메에메에·배움군·개구링·신 진심)의 능력치·이름·도감 문구·모션 항목을 cosmos2-enemies.js로 만든다.
 // 게임에는 연결하지 않는다(html이 불러오지 않음). 모션은 원작 애니메이션 데이터를 스킬 bc-enemy-anim(bake.py)로 구운 결과
 // (reference-sheets/cosmos-2/enemy-atlas/<id>.atlas.json + assets/anim_<id>.webp)를 쓴다.
 // 수치 변환(우주편 1장 적과 같은 규칙): 사거리·타격 구간 = 원작 ×0.034, 속도 = 원작 ×0.5367, 간격 = TBA/30, windup = 선딜F/30, attackDuration = (선딜+후딜)F/30.
@@ -9,13 +9,13 @@ const E=[
  {id:'ultrabaabaa',db:390,name:'울트라 메에메에',fore:14,back:11,tba:43,speed:10,range:110,
   stats:{trait:'alien',starred:true,hp:500,atk:1000,reward:75,knockbacks:3,barrier:266000},
   text:'별 에이리언. 266,000짜리 단단한 바리어를 두르고 있지만 체력은 500뿐이라 바리어만 깨면 쓰러진다. 바리어 브레이커나 한 방이 센 아군이 필요하다. (우주편 2장)'},
- {id:'kidtappa',db:419,name:'마나부 군',fore:44,back:406,tba:450,speed:50,range:100,
+ {id:'kidtappa',db:419,name:'배움군',fore:44,back:406,tba:450,speed:50,range:100,
   stats:{trait:'alien',starred:true,hp:40000,atk:50,reward:1000,knockbacks:1,area:true,barrier:15000},
   text:'별 에이리언. 엄청나게 빨리 달려와 15초에 한 번 범위 공격을 한다. 바리어가 15,000이고 체력이 40,000이다. (우주편 2장)'},
- {id:'ribbo',db:420,name:'게콕',fore:20,back:21,tba:379,speed:6,range:450,
+ {id:'ribbo',db:420,name:'개구링',fore:20,back:21,tba:379,speed:6,range:450,
   stats:{trait:'alien',starred:true,hp:700,atk:100,reward:150,knockbacks:4,area:true,barrier:65000,zone:[400,550],blowChance:1,blowDistance:250},
   text:'별 에이리언. 먼 거리(400~550)에서 범위 공격하며, 맞은 아군은 100% 확률로 250 뒤로 워프(날려버림)한다. 바리어가 65,000이다. (우주편 2장)'},
- {id:'kamisamaserious',db:421,name:'신님(진심)',fore:90,back:101,tba:401,speed:3,range:300,step:6,ss:0.45,// 프레임이 아주 커서 6프레임 간격·렌더 0.45배로 구웠다(기본은 2프레임·0.6배). 화면 크기는 scale로 맞춘다.
+ {id:'kamisamaserious',db:421,name:'신 (진심)',fore:90,back:101,tba:401,speed:3,range:300,step:6,ss:0.45,// 프레임이 아주 커서 6프레임 간격·렌더 0.45배로 구웠다(기본은 2프레임·0.6배). 화면 크기는 scale로 맞춘다.
   stats:{hp:1499999,atk:999+999+65999,reward:6000,knockbacks:5,area:true,zone:[0,1000],back:1000},// 전방위 원거리(-1000~1000): 앞 0~1000, 뒤 1000까지(backRange)
   // 3연타 999·999·65,999 (90F·150F·300F). 1·2타만 날려버림 100%·둔화 50F가 붙는다(strike-hits.js가 타격별로 적용).
   hitsF:[[90,999,{blowChance:1,blowDistance:14,slowChance:1,slowDuration:50/30}],[150,999,{blowChance:1,blowDistance:14,slowChance:1,slowDuration:50/30}],[300,65999,null]],
@@ -23,7 +23,7 @@ const E=[
 ];
 const out=[`// 우주편 2장 신규 적 4종 등록 (v7.0.0).`,
 `// scripts/build-cosmos2-enemies.cjs 로 만든다. 능력치 변환은 우주편 1장 적과 같은 규칙(사거리 ×0.034, 속도 ×0.5367).`,
-`// 엔진 보강 완료(strike-hits.js): 신님(진심) 1·2타 날려버림·둔화와 3타 한 방(타격별 능력), 전방위 원거리(backRange). 게콕 워프는 날려버림으로 대신한다. 신님 가면(2장)은 아직 없다.`,''];
+`// 엔진 보강 완료(strike-hits.js): 신 (진심) 1·2타 날려버림·둔화와 3타 한 방(타격별 능력), 전방위 원거리(backRange). 개구링 워프는 날려버림으로 대신한다. 신님 가면(2장)은 아직 없다.`,''];
 const have=[];
 for(const e of E){
  const af=path.join(root,'reference-sheets/cosmos-2/enemy-atlas',e.id+'.atlas.json');

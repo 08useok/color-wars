@@ -1,9 +1,9 @@
 // 6.9 draft: fill the 37 missing story outbreaks, retaining all existing maps/saves.
 const OUTBREAK_NEW_ENEMIES={
- cadaverbear:{name:'캐더버 베어',art:'bear',hp:120000,atk:5000,interval:19/30,speed:5.36,range:12.24,reward:1000,knockbacks:4,area:true,windup:6/30,attackDuration:9/30,burrow:{dist:1125/55,times:1},reviveDelay:12,reviveHp:1},
+ cadaverbear:{name:'프랑켄슈타인 베어',art:'bear',hp:120000,atk:5000,interval:19/30,speed:5.36,range:12.24,reward:1000,knockbacks:4,area:true,windup:6/30,attackDuration:9/30,burrow:{dist:1125/55,times:1},reviveDelay:12,reviveHp:1},
  zuche:{name:'치킨랄라',art:'duche',hp:17500,atk:17000,interval:26/30,speed:16.08,range:4.08,reward:200,knockbacks:1,area:true,windup:4/30,attackDuration:26/30,hits:[{at:4/30,share:.5},{at:13/30,share:.5}],burrow:{dist:875/55,times:1},reviveDelay:20,reviveHp:1},
- lilzyclone:{name:'꼬마 언데드 사이클론',art:'whitecyclone',hp:333333,atk:333,interval:5/30,speed:7.5,range:3.4,reward:300,knockbacks:1,area:true,windup:1/30,attackDuration:5/30,burrow:{dist:1250/55,times:1},reviveDelay:4,reviveHp:1},
- zapy:{name:'좀비 까르삔초',art:'capy',hp:390000,atk:38000,interval:33/30,speed:8.04,range:10.2,reward:550,knockbacks:2,windup:14/30,attackDuration:31/30,reviveDelay:200/30,reviveHp:.5,warpChance:.15,warpDistance:1000/55,warpDuration:2,waveImmune:true,surgeImmune:true}
+ lilzyclone:{name:'미니 언데드 사이클론',art:'whitecyclone',hp:333333,atk:333,interval:5/30,speed:7.5,range:3.4,reward:300,knockbacks:1,area:true,windup:1/30,attackDuration:5/30,burrow:{dist:1250/55,times:1},reviveDelay:4,reviveHp:1},
+ zapy:{name:'토로린초',art:'capy',hp:390000,atk:38000,interval:33/30,speed:8.04,range:10.2,reward:550,knockbacks:2,windup:14/30,attackDuration:31/30,reviveDelay:200/30,reviveHp:.5,warpChance:.15,warpDistance:1000/55,warpDuration:2,waveImmune:true,surgeImmune:true}
 };
 for(const [id,spec] of Object.entries(OUTBREAK_NEW_ENEMIES)){
  const {name,art,...stats}=spec;data.units[id]={trait:'zombie',reviveCount:1,...stats};UNIT_NAMES[id]=name;
@@ -13,8 +13,8 @@ for(const [id,spec] of Object.entries(OUTBREAK_NEW_ENEMIES)){
 }
 ENEMY_TEXT.cadaverbear='길게 땅굴을 파고들어 빠르게 범위 공격하는 좀비 곰. 쓰러진 뒤 12초 후 체력 100%로 한 번 부활한다.';
 ENEMY_TEXT.zuche='두 번 연속 공격하는 좀비 닭. 한 번 땅굴을 파며, 쓰러진 뒤 20초 후 체력 100%로 한 번 부활한다.';
-ENEMY_TEXT.lilzyclone='땅굴을 파고 전선 뒤로 파고드는 꼬마 좀비 사이클론. 빠른 범위 공격을 하며 4초 후 체력 100%로 한 번 부활한다.';
-ENEMY_TEXT.zapy='단일 공격으로 15% 확률로 아군을 2초간 워프시키는 좀비 까르삔초. 파동·열파 피해를 받지 않으며 한 번 부활한다.';
+ENEMY_TEXT.lilzyclone='땅굴을 파고 전선 뒤로 파고드는 미니 언데드 사이클론. 빠른 범위 공격을 하며 4초 후 체력 100%로 한 번 부활한다.';
+ENEMY_TEXT.zapy='단일 공격으로 15% 확률로 아군을 2초간 워프시키는 토로린초. 파동·열파 피해를 받지 않으며 한 번 부활한다.';
 const OUTBREAK_COMPLETION=new Map();
 for(const entry of ZOMBIE_COMPLETION_DATA){
  const all=STAGES.map((s,i)=>i).filter(i=>chapterOf(i)===entry.chapter&&isStoryStage(i)),i=all[entry.order-1];
@@ -37,7 +37,7 @@ allyDeployFull=function(){const limit=STAGES[selectedStage]?.allyLimit;const hid
 // The legacy area attack path ignores hit shares. Apply them only to the new Zuche.
 const outbreakResolveBefore=resolveAttack;
 resolveAttack=function(u,t,share=1){if(u.type!=='zuche'||!u.stats?.area||share===1)return outbreakResolveBefore.apply(this,arguments);const atk=u.stats.atk;try{u.stats.atk=atk*share;return outbreakResolveBefore.call(this,u,t,1)}finally{u.stats.atk=atk}};
-// 워프(warpChance·warpDistance·warpDuration): 맞은 아군이 사라졌다가 뒤에서 나타난다. 원작처럼 넉백이 먼저라서, 그 타격으로 밀려난 아군은 워프되지 않는다. 처음엔 좀비 까르삔초 전용이었고, v7.3.1부터 워프 능력을 가진 모든 적이 쓴다(엘리트 에이리뭉·스타 펭·화백·캡틴 모구·게콕).
+// 워프(warpChance·warpDistance·warpDuration): 맞은 아군이 사라졌다가 뒤에서 나타난다. 원작처럼 넉백이 먼저라서, 그 타격으로 밀려난 아군은 워프되지 않는다. 처음엔 토로린초 전용이었고, v7.3.1부터 워프 능력을 가진 모든 적이 쓴다(엘리트 에이리뭉·스타 펭·거장·캡틴 두더더지·개구링).
 const outbreakDamageBefore=damage;
 damage=function(v,amount,from){
  if(v?.warpLeft>0)return;

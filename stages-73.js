@@ -14,7 +14,7 @@ STAGES[HURRICANE73_EVENT.index].desc='긴급 폭풍 경보 · 허리케인 사�
 try{const saved=JSON.parse(localStorage.getItem('red-battle-cyclone-v1')||'[]');if(Array.isArray(saved)&&saved.includes('hurricane')&&!cycloneClears.includes('hurricane'))cycloneClears.push('hurricane');}catch{}
 const BORE73_RELAY={index:STAGES.length,name:'보어 5종 릴레이',types:['bore','razorback','boraphim','nimoy','zbore'],magnifications:[200,100,100,150,200]};
 STAGES.push({name:BORE73_RELAY.name,flag:'🐗',chapter:'special',hp:1200000,maxEnemies:2,gap:4,wave:0,sky:'#d2c7b9',land:'#b5a488',relay73:true,
- desc:'샤이 보어 → 이노와르 → 천사 멧돼지 → 불칸 보어 → 좀비 보어. 앞 보어를 완전히 처치하면 2초 뒤 다음 보어가 등장한다. 다섯 마리를 모두 쓰러뜨려야 성이 무너진다.'});
+ desc:'샤이 보어 → 와일드 보어 → 엔젤 보어 → 불칸 보어 → 레게 보어. 앞 보어를 완전히 처치하면 2초 뒤 다음 보어가 등장한다. 다섯 마리를 모두 쓰러뜨려야 성이 무너진다.'});
 STAGE_SPAWNS[BORE73_RELAY.index]=BORE73_RELAY.types.map((type,i)=>({type,mag:BORE73_RELAY.magnifications[i],count:1,boss:true,at:{t:10},relay73:i}));
 let bore73Cleared=false;try{bore73Cleared=localStorage.getItem('red-battle-bore-relay-v1')==='1';}catch{}
 // Core progress loading only keeps story stages. Restore these two confirmed event
