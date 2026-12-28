@@ -2,7 +2,7 @@ const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harn
 const old=JSON.parse(fs.readFileSync('reference-sheets/zombie-completion/before.json','utf8'));
 // Historical 6.9 completion logic is tested in isolation; the current 336-map
 // replacement has its own source/identity/save/cap tests.
-const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js'].includes(f)),extraSetup:`globalThis.__outbreakTest={zombieRulesOf,zombieStagesOf,zombieAvailable,startOutbreak,zombieSlotRestore,zombieSave,slot:ZOMBIE_SLOT,completion:OUTBREAK_COMPLETION,allies:ALLIES,resolveAttack,deployFull:()=>allyDeployFull(),setStage:i=>selectedStage=i,setDeck:d=>deck=d,bases:data.bases,atlas:NEW_ATLASES,setWave:v=>game.inWave=v,setSurge:v=>game.inSurge=v,chapters:ZOMBIE_CHAPTERS,chapterOf,stageExtra:ZOMBIE_STAGE_EXTRA,maxEnemies};globalThis.__spawned={};const __updOutbreak=update;update=function(dt){const r=__updOutbreak.apply(this,arguments);if(game?.units)for(const u of game.units)if(!u.ally&&!u.__seen){u.__seen=1;globalThis.__spawned[u.type]=(globalThis.__spawned[u.type]||0)+1}return r};`});
+const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js','zombie-cosmos2-data.js','zombie-cosmos2.js'].includes(f)),extraSetup:`globalThis.__outbreakTest={zombieRulesOf,zombieStagesOf,zombieAvailable,startOutbreak,zombieSlotRestore,zombieSave,slot:ZOMBIE_SLOT,completion:OUTBREAK_COMPLETION,allies:ALLIES,resolveAttack,deployFull:()=>allyDeployFull(),setStage:i=>selectedStage=i,setDeck:d=>deck=d,bases:data.bases,atlas:NEW_ATLASES,setWave:v=>game.inWave=v,setSurge:v=>game.inSurge=v,chapters:ZOMBIE_CHAPTERS,chapterOf,stageExtra:ZOMBIE_STAGE_EXTRA,maxEnemies};globalThis.__spawned={};const __updOutbreak=update;update=function(dt){const r=__updOutbreak.apply(this,arguments);if(game?.units)for(const u of game.units)if(!u.ally&&!u.__seen){u.__seen=1;globalThis.__spawned[u.type]=(globalThis.__spawned[u.type]||0)+1}return r};`});
 const t=globalThis.__outbreakTest;delete globalThis.__outbreakTest;
 for(const c of [1,2,3,5,6,7,8])assert.equal(t.zombieStagesOf(c).length,48);
 assert.equal(t.completion.size,37);
@@ -23,7 +23,7 @@ for(const b of old.allRules){
 }
 // Compare against today's engine without this add-on. A 6.9 snapshot also
 // contains unrelated enemy timings which have legitimately changed since then.
-const currentBefore=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js','zombie-outbreak-data.js','zombie-completion.js'].includes(f))});
+const currentBefore=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js','zombie-cosmos2-data.js','zombie-cosmos2.js','zombie-outbreak-data.js','zombie-completion.js'].includes(f))});
 for(const [id,s]of Object.entries(currentBefore.units))assert.deepEqual(e.units[id],s,'completion changed existing unit '+id);
 assert.equal(e.names.zguys,'좀비 하마양');assert(e.units.zguys.area);
 for(const [i,d]of t.completion){assert(!old.allRules[i].rules);assert(d.rules.length);assert(d.rules.some(r=>e.units[r.type].trait==='zombie'||e.units[r.type].traits?.includes('zombie')));for(const r of d.rules)assert(e.units[r.type],r.type);}

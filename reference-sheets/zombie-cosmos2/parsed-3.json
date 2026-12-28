@@ -1,0 +1,3832 @@
+[
+ {
+  "order": 1,
+  "en": "Earth",
+  "hp": 168000,
+  "max": 20,
+  "limit": 20,
+  "width": 6000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 700,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zomboe",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1000,
+    "hp": 100,
+    "first": 600,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1000,
+    "hp": 100,
+    "first": 2000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 2,
+  "en": "Mars",
+  "hp": 196000,
+  "max": 20,
+  "limit": 10,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "ancientdog",
+    "mag": 100,
+    "hp": 100,
+    "first": 200,
+    "count": 5,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 600,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "zomboe",
+    "mag": 300,
+    "hp": 100,
+    "first": 600,
+    "count": 4,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1400,
+    "count": 2,
+    "delay": [
+     1600,
+     1800
+    ]
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 100,
+    "first": 2000,
+    "count": 2,
+    "delay": [
+     1200,
+     1400
+    ]
+   }
+  ]
+ },
+ {
+  "order": 3,
+  "en": "Jupiter",
+  "hp": 196000,
+  "max": 20,
+  "limit": 15,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 200,
+    "count": 1
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 600,
+    "count": 15,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "megabaabaa",
+    "mag": 200,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 5,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2400,
+    "hp": 99,
+    "first": 600,
+    "count": 2,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "megabaabaa",
+    "mag": 200,
+    "hp": 99,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 99,
+    "first": 1600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 4,
+  "en": "Saturn",
+  "hp": 224000,
+  "max": 20,
+  "limit": 10,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     300,
+     400
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "pigge",
+    "mag": 4000,
+    "hp": 100,
+    "first": 800,
+    "count": 1
+   },
+   {
+    "type": "zapy",
+    "mag": 100,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 5,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 99,
+    "first": 200,
+    "count": 1
+   },
+   {
+    "type": "lemurr",
+    "mag": 2400,
+    "hp": 99,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 600,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "pigge",
+    "mag": 4000,
+    "hp": 99,
+    "first": 1000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 5,
+  "en": "Venus",
+  "hp": 280000,
+  "max": 20,
+  "limit": 5,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "ribbo",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "ribbo",
+    "mag": 1200,
+    "hp": 99,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 800,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 2400,
+    "delay": [
+     800,
+     1000
+    ]
+   }
+  ]
+ },
+ {
+  "order": 6,
+  "en": "Mercury",
+  "hp": 252000,
+  "max": 20,
+  "limit": 10,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 100,
+    "hp": 100,
+    "first": 600,
+    "count": 3,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "scissorman",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     1600,
+     1800
+    ]
+   },
+   {
+    "type": "chibinel",
+    "mag": 100,
+    "hp": 100,
+    "first": 1600,
+    "count": 1
+   },
+   {
+    "type": "zangroo",
+    "mag": 300,
+    "hp": 100,
+    "first": 2000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 7,
+  "en": "Sun",
+  "hp": 280000,
+  "max": 20,
+  "limit": 15,
+  "width": 4800,
+  "rows": [
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 100,
+    "first": 100,
+    "count": 3,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "rabbit",
+    "mag": 4000,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "angaburu",
+    "mag": 100,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 99,
+    "first": 0,
+    "count": 12,
+    "delay": [
+     400,
+     500
+    ]
+   },
+   {
+    "type": "shyboy",
+    "mag": 2000,
+    "hp": 99,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1300,
+     1500
+    ]
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 99,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "zangroo",
+    "mag": 300,
+    "hp": 99,
+    "first": 600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 8,
+  "en": "Uranus",
+  "hp": 280000,
+  "max": 20,
+  "limit": 20,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 400,
+    "count": 3,
+    "delay": [
+     500,
+     600
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 500,
+    "count": 5,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "shibalien",
+    "mag": 4000,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "nimoy",
+    "mag": 800,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 2,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 99,
+    "first": 400,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zbore",
+    "mag": 300,
+    "hp": 99,
+    "first": 500,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 9,
+  "en": "Neptune",
+  "hp": 336000,
+  "max": 3,
+  "limit": 10,
+  "width": 5200,
+  "rows": [
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     1200,
+     1200
+    ]
+   },
+   {
+    "type": "krabbe",
+    "mag": 2100,
+    "hp": 100,
+    "first": 500,
+    "count": 5,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     1600,
+     1800
+    ]
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1000,
+    "hp": 100,
+    "first": 2400,
+    "count": 1
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 100,
+    "first": 800,
+    "count": 1,
+    "boss": true
+   }
+  ]
+ },
+ {
+  "order": 10,
+  "en": "Triton",
+  "hp": 252000,
+  "max": 20,
+  "limit": 10,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "kidtappa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     2000,
+     2000
+    ]
+   },
+   {
+    "type": "zomboe",
+    "mag": 300,
+    "hp": 100,
+    "first": 500,
+    "count": 5,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 900,
+    "count": 5,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "angaburu",
+    "mag": 100,
+    "hp": 100,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     1600,
+     1800
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 1400,
+    "count": 3,
+    "delay": [
+     200,
+     400
+    ]
+   },
+   {
+    "type": "piggicus",
+    "mag": 100,
+    "hp": 100,
+    "first": 1600,
+    "count": 1
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 2400,
+    "count": 3,
+    "delay": [
+     200,
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "order": 11,
+  "en": "Pluto",
+  "hp": 308000,
+  "max": 20,
+  "limit": 5,
+  "width": 5500,
+  "rows": [
+   {
+    "type": "shibalien",
+    "mag": 4000,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     2000,
+     2000
+    ]
+   },
+   {
+    "type": "lemurr",
+    "mag": 2400,
+    "hp": 100,
+    "first": 1200,
+    "count": 1
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 2000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 12,
+  "en": "Red Rectangle",
+  "hp": 336000,
+  "max": 20,
+  "limit": 10,
+  "width": 6000,
+  "rows": [
+   {
+    "type": "redsnache",
+    "mag": 500,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     700,
+     800
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 500,
+    "count": 8,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "giantbunny",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "count": 3,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "zapy",
+    "mag": 100,
+    "hp": 100,
+    "first": 1400,
+    "count": 1
+   },
+   {
+    "type": "capy",
+    "mag": 150,
+    "hp": 100,
+    "first": 2400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 13,
+  "en": "Eskimo Nebula",
+  "hp": 294000,
+  "max": 20,
+  "limit": 15,
+  "width": 5500,
+  "rows": [
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 100,
+    "first": 800,
+    "count": 1
+   },
+   {
+    "type": "mamaleboin",
+    "mag": 2400,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 60,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 8,
+    "delay": [
+     500,
+     600
+    ]
+   },
+   {
+    "type": "cadaverbear",
+    "mag": 300,
+    "hp": 99,
+    "first": 200,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 99,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 99,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     1600,
+     1800
+    ]
+   }
+  ]
+ },
+ {
+  "order": 14,
+  "en": "Catseye Nebula",
+  "hp": 262500,
+  "max": 20,
+  "limit": 15,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 500,
+    "count": 8,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 100,
+    "first": 600,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "gonzales",
+    "mag": 300,
+    "hp": 100,
+    "first": 1300,
+    "count": 2,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 3,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "gonzales",
+    "mag": 300,
+    "hp": 75,
+    "first": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 15,
+  "en": "Egg Nebula",
+  "hp": 304500,
+  "max": 20,
+  "limit": 10,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "ancientdog",
+    "mag": 100,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 100,
+    "hp": 100,
+    "first": 500,
+    "count": 3,
+    "delay": [
+     2400,
+     2600
+    ]
+   },
+   {
+    "type": "ursamajor",
+    "mag": 1600,
+    "hp": 100,
+    "first": 900,
+    "count": 2,
+    "delay": [
+     2200,
+     2400
+    ]
+   },
+   {
+    "type": "zuche",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "count": 3,
+    "delay": [
+     1600,
+     1800
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 3,
+    "delay": [
+     1600,
+     1800
+    ]
+   }
+  ]
+ },
+ {
+  "order": 16,
+  "en": "Calabash Nebula",
+  "hp": 273000,
+  "max": 20,
+  "limit": 10,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 100,
+    "count": 8,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 500,
+    "count": 5,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 100,
+    "first": 1600,
+    "count": 2,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 2000,
+    "count": 10,
+    "delay": [
+     200,
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "order": 17,
+  "en": "Altair",
+  "hp": 315000,
+  "max": 15,
+  "limit": 10,
+  "width": 4700,
+  "rows": [
+   {
+    "type": "strayguy",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     100,
+     200
+    ]
+   },
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     1000,
+     1100
+    ]
+   },
+   {
+    "type": "strayguy",
+    "mag": 300,
+    "hp": 100,
+    "first": 900,
+    "delay": [
+     900,
+     1000
+    ]
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 900,
+    "count": 1
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "delay": [
+     900,
+     1000
+    ]
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 100,
+    "first": 2000,
+    "count": 1
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 100,
+    "first": 200,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 18,
+  "en": "Sirius",
+  "hp": 367500,
+  "max": 10,
+  "limit": 10,
+  "width": 5500,
+  "rows": [
+   {
+    "type": "croco",
+    "mag": 4000,
+    "hp": 100,
+    "first": 300,
+    "count": 25,
+    "delay": [
+     100,
+     300
+    ]
+   },
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 100,
+    "first": 300,
+    "count": 17,
+    "delay": [
+     200,
+     400
+    ]
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "count": 8,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "cyberx",
+    "mag": 1200,
+    "hp": 100,
+    "first": 900,
+    "count": 1
+   },
+   {
+    "type": "croco",
+    "mag": 4000,
+    "hp": 100,
+    "first": 3000,
+    "count": 10,
+    "delay": [
+     200,
+     300
+    ]
+   },
+   {
+    "type": "gardeneels",
+    "mag": 1000,
+    "hp": 100,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "gravey",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "count": 1,
+    "boss": true
+   }
+  ]
+ },
+ {
+  "order": 19,
+  "en": "Canopus",
+  "hp": 262500,
+  "max": 10,
+  "limit": 15,
+  "width": 4400,
+  "rows": [
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 300,
+    "count": 8,
+    "delay": [
+     700,
+     900
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 900,
+    "count": 3,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "angaburu",
+    "mag": 100,
+    "hp": 100,
+    "first": 1200,
+    "count": 1
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 20,
+  "en": "Vega",
+  "hp": 315000,
+  "max": 15,
+  "limit": 10,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 700,
+    "count": 1
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shadowboxer",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     1800,
+     2000
+    ]
+   },
+   {
+    "type": "kidtappa",
+    "mag": 1200,
+    "hp": 99,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "scissorman",
+    "mag": 1200,
+    "hp": 99,
+    "first": 800,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zangroo",
+    "mag": 200,
+    "hp": 99,
+    "first": 1400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 21,
+  "en": "Aldebaran",
+  "hp": 378000,
+  "max": 10,
+  "limit": 15,
+  "width": 5500,
+  "rows": [
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     700,
+     900
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "count": 2,
+    "delay": [
+     1500,
+     1700
+    ]
+   },
+   {
+    "type": "gardeneels",
+    "mag": 1000,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "spaceborg",
+    "mag": 2500,
+    "hp": 100,
+    "first": 800,
+    "count": 1
+   },
+   {
+    "type": "shyboy",
+    "mag": 2000,
+    "hp": 100,
+    "first": 1600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 22,
+  "en": "Betelgeuse",
+  "hp": 336000,
+  "max": 10,
+  "limit": 10,
+  "width": 3800,
+  "rows": [
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "type": "scissorman",
+    "mag": 1200,
+    "hp": 100,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 1
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 99,
+    "first": 0,
+    "count": 4,
+    "delay": [
+     400,
+     400
+    ]
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 3,
+    "delay": [
+     800,
+     800
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 300,
+    "count": 4,
+    "delay": [
+     1000,
+     1200
+    ]
+   }
+  ]
+ },
+ {
+  "order": 23,
+  "en": "Deneb",
+  "hp": 420000,
+  "max": 20,
+  "limit": 10,
+  "width": 4300,
+  "rows": [
+   {
+    "type": "shibalien",
+    "mag": 4000,
+    "hp": 100,
+    "first": 150,
+    "delay": [
+     300,
+     400
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 800,
+    "count": 4,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "looper",
+    "mag": 1000,
+    "hp": 100,
+    "first": 100,
+    "count": 1,
+    "boss": true
+   }
+  ]
+ },
+ {
+  "order": 24,
+  "en": "Cosmic Lounge",
+  "hp": 367500,
+  "max": 10,
+  "limit": 20,
+  "width": 4200,
+  "rows": [
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 100,
+    "count": 5,
+    "delay": [
+     700,
+     800
+    ]
+   },
+   {
+    "type": "ancientdog",
+    "mag": 100,
+    "hp": 100,
+    "first": 300,
+    "count": 5,
+    "delay": [
+     700,
+     800
+    ]
+   },
+   {
+    "type": "zomboe",
+    "mag": 300,
+    "hp": 100,
+    "first": 600,
+    "count": 2,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 100,
+    "first": 1100,
+    "count": 2,
+    "delay": [
+     1400,
+     1600
+    ]
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1200,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "ancientdog",
+    "mag": 100,
+    "hp": 100,
+    "first": 1300,
+    "count": 5,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1400,
+    "count": 4,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "megabaabaa",
+    "mag": 200,
+    "hp": 100,
+    "first": 1700,
+    "count": 6,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 100,
+    "first": 1700,
+    "count": 2,
+    "delay": [
+     1000,
+     1200
+    ]
+   }
+  ]
+ },
+ {
+  "order": 25,
+  "en": "Sighter's Star",
+  "hp": 344400,
+  "max": 15,
+  "limit": 15,
+  "width": 4300,
+  "rows": [
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 500,
+    "count": 5,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 100,
+    "first": 1000,
+    "count": 3,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1100,
+    "count": 1
+   },
+   {
+    "type": "zcamelle",
+    "mag": 300,
+    "hp": 100,
+    "first": 1600,
+    "count": 1
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 2800,
+    "count": 4,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 3600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 26,
+  "en": "Kaiou",
+  "hp": 378000,
+  "max": 4,
+  "limit": 10,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "ancientdog",
+    "mag": 100,
+    "hp": 100,
+    "first": 200,
+    "count": 6,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zbrollow",
+    "mag": 100,
+    "hp": 100,
+    "first": 800,
+    "count": 5,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zuche",
+    "mag": 200,
+    "hp": 100,
+    "first": 1200,
+    "count": 4,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "mamaleboin",
+    "mag": 2400,
+    "hp": 100,
+    "first": 100,
+    "count": 1,
+    "boss": true
+   }
+  ]
+ },
+ {
+  "order": 27,
+  "en": "Magellanic",
+  "hp": 336000,
+  "max": 10,
+  "limit": 15,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 100,
+    "first": 20,
+    "delay": [
+     700,
+     800
+    ]
+   },
+   {
+    "type": "giantbunny",
+    "mag": 200,
+    "hp": 100,
+    "first": 100,
+    "count": 6,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "rhino",
+    "mag": 4000,
+    "hp": 100,
+    "first": 100,
+    "count": 4,
+    "delay": [
+     1200,
+     1400
+    ]
+   },
+   {
+    "type": "gardeneels",
+    "mag": 1000,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "zcamelle",
+    "mag": 300,
+    "hp": 100,
+    "first": 1000,
+    "count": 1
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 100,
+    "first": 1600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 28,
+  "en": "Buutara",
+  "hp": 369600,
+  "max": 12,
+  "limit": 20,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     600,
+     900
+    ]
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1000,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1500,
+    "count": 1
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 2100,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 2800,
+    "count": 1
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 3400,
+    "count": 1
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1200,
+    "hp": 100,
+    "first": 3300,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 3600,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 29,
+  "en": "Moskandag",
+  "hp": 403200,
+  "max": 10,
+  "limit": 10,
+  "width": 4500,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 100,
+    "first": 2,
+    "count": 4,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 100,
+    "count": 10,
+    "delay": [
+     100,
+     200
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 100,
+    "hp": 100,
+    "first": 500,
+    "count": 8,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 1000,
+    "count": 3,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1200,
+    "count": 1
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1800,
+    "count": 2,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 3600,
+    "delay": [
+     200,
+     400
+    ]
+   }
+  ]
+ },
+ {
+  "order": 30,
+  "en": "Corona",
+  "hp": 462000,
+  "max": 12,
+  "limit": 10,
+  "width": 4000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "kroxo",
+    "mag": 2400,
+    "hp": 100,
+    "first": 150,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 3,
+    "delay": [
+     200,
+     400
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     1300,
+     1400
+    ]
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     1300,
+     1400
+    ]
+   },
+   {
+    "type": "piggicus",
+    "mag": 100,
+    "hp": 99,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1300,
+     1400
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 99,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     1900,
+     2000
+    ]
+   }
+  ]
+ },
+ {
+  "order": 31,
+  "en": "Soba IV",
+  "hp": 403200,
+  "max": 15,
+  "limit": 10,
+  "width": 5200,
+  "rows": [
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 400,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "gardeneels",
+    "mag": 1000,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zbrollow",
+    "mag": 100,
+    "hp": 100,
+    "first": 900,
+    "count": 4,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "chibinel",
+    "mag": 100,
+    "hp": 100,
+    "first": 1000,
+    "count": 1
+   },
+   {
+    "type": "ultrabaabaa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1200,
+    "count": 3,
+    "delay": [
+     500,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "order": 32,
+  "en": "Plumpit",
+  "hp": 504000,
+  "max": 9,
+  "limit": 15,
+  "width": 4800,
+  "rows": [
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     300,
+     500
+    ]
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "count": 6,
+    "delay": [
+     200,
+     400
+    ]
+   },
+   {
+    "type": "coffinzoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 4,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "zigge",
+    "mag": 250,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 100,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "zcamelle",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 6,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "coffinzoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 4,
+    "delay": [
+     900,
+     1100
+    ]
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 99,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zbore",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 33,
+  "en": "Darararah",
+  "hp": 470400,
+  "max": 10,
+  "limit": 10,
+  "width": 3200,
+  "rows": [
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 60,
+    "count": 9,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "mooth",
+    "mag": 4000,
+    "hp": 100,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "madampoodle",
+    "mag": 1500,
+    "hp": 100,
+    "first": 800,
+    "count": 3,
+    "delay": [
+     1700,
+     1700
+    ]
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 100,
+    "first": 900,
+    "count": 3,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "looper",
+    "mag": 1000,
+    "hp": 100,
+    "first": 940,
+    "count": 1
+   },
+   {
+    "type": "zcamelle",
+    "mag": 300,
+    "hp": 100,
+    "first": 1000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 34,
+  "en": "Thanxbye",
+  "hp": 420000,
+  "max": 10,
+  "limit": 15,
+  "width": 4000,
+  "rows": [
+   {
+    "type": "zomboe",
+    "mag": 400,
+    "hp": 100,
+    "first": 60,
+    "count": 1
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "delay": [
+     500,
+     700
+    ]
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 5,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "zomboe",
+    "mag": 400,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     500,
+     500
+    ]
+   },
+   {
+    "type": "ribbo",
+    "mag": 1200,
+    "hp": 99,
+    "first": 400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 35,
+  "en": "Mertoz",
+  "hp": 504000,
+  "max": 15,
+  "limit": 10,
+  "width": 5800,
+  "rows": [
+   {
+    "type": "clione",
+    "mag": 1600,
+    "hp": 100,
+    "first": 20,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "maawth",
+    "mag": 2400,
+    "hp": 100,
+    "first": 100,
+    "count": 1
+   },
+   {
+    "type": "ancientdog",
+    "mag": 150,
+    "hp": 100,
+    "first": 360,
+    "delay": [
+     1000,
+     1200
+    ]
+   },
+   {
+    "type": "zangroo",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 2,
+    "delay": [
+     2000,
+     2000
+    ]
+   },
+   {
+    "type": "megabaabaa",
+    "mag": 200,
+    "hp": 100,
+    "first": 1500,
+    "count": 3,
+    "delay": [
+     1100,
+     1100
+    ]
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 100,
+    "first": 2300,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 36,
+  "en": "Urura",
+  "hp": 546000,
+  "max": 10,
+  "limit": 15,
+  "width": 4400,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "count": 3,
+    "delay": [
+     720,
+     800
+    ]
+   },
+   {
+    "type": "madampoodle",
+    "mag": 1500,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1400,
+     1400
+    ]
+   },
+   {
+    "type": "giantbunny",
+    "mag": 200,
+    "hp": 100,
+    "first": 700,
+    "count": 4,
+    "delay": [
+     700,
+     700
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 1100,
+    "delay": [
+     600,
+     900
+    ]
+   },
+   {
+    "type": "angaburu",
+    "mag": 150,
+    "hp": 100,
+    "first": 1300,
+    "count": 1
+   },
+   {
+    "type": "nimoy",
+    "mag": 800,
+    "hp": 100,
+    "first": 1400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 37,
+  "en": "Aguham",
+  "hp": 539000,
+  "max": 10,
+  "limit": 10,
+  "width": 4800,
+  "rows": [
+   {
+    "type": "metaldoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "count": 1
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 240,
+    "count": 1
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 100,
+    "first": 700,
+    "count": 1
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   },
+   {
+    "type": "metaldoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 8,
+    "delay": [
+     300,
+     600
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "delay": [
+     700,
+     700
+    ]
+   }
+  ]
+ },
+ {
+  "order": 38,
+  "en": "Somolon",
+  "hp": 492800,
+  "max": 10,
+  "limit": 5,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     800,
+     800
+    ]
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 99,
+    "first": 0,
+    "count": 5,
+    "delay": [
+     500,
+     700
+    ]
+   },
+   {
+    "type": "piggicus",
+    "mag": 100,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "zangroo",
+    "mag": 300,
+    "hp": 99,
+    "first": 60,
+    "count": 2,
+    "delay": [
+     1200,
+     1200
+    ]
+   }
+  ]
+ },
+ {
+  "order": 39,
+  "en": "Ababwa",
+  "hp": 554400,
+  "max": 20,
+  "limit": 10,
+  "width": 5500,
+  "rows": [
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "madampoodle",
+    "mag": 1500,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1300,
+     1300
+    ]
+   },
+   {
+    "type": "looper",
+    "mag": 1000,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "zapy",
+    "mag": 150,
+    "hp": 100,
+    "first": 760,
+    "count": 2,
+    "delay": [
+     800,
+     800
+    ]
+   },
+   {
+    "type": "kidtappa",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1100,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 40,
+  "en": "Titan",
+  "hp": 462000,
+  "max": 20,
+  "limit": 15,
+  "width": 5000,
+  "rows": [
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 200,
+    "count": 4,
+    "delay": [
+     500,
+     500
+    ]
+   },
+   {
+    "type": "hyppoh",
+    "mag": 2400,
+    "hp": 100,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "sael",
+    "mag": 2400,
+    "hp": 100,
+    "first": 400,
+    "count": 1
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 100,
+    "first": 700,
+    "count": 1
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 100,
+    "first": 760,
+    "count": 1
+   },
+   {
+    "type": "zbore",
+    "mag": 300,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     500,
+     700
+    ]
+   },
+   {
+    "type": "sael",
+    "mag": 2400,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 99,
+    "first": 100,
+    "count": 1
+   },
+   {
+    "type": "chibinel",
+    "mag": 200,
+    "hp": 99,
+    "first": 200,
+    "count": 1
+   },
+   {
+    "type": "zirzeal",
+    "mag": 300,
+    "hp": 99,
+    "first": 500,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 41,
+  "en": "Skelling",
+  "hp": 508200,
+  "max": 10,
+  "limit": 10,
+  "width": 5600,
+  "rows": [
+   {
+    "type": "maawth",
+    "mag": 2400,
+    "hp": 100,
+    "first": 100,
+    "count": 1
+   },
+   {
+    "type": "shibalien",
+    "mag": 4000,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     500,
+     600
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 100,
+    "first": 1100,
+    "count": 1
+   },
+   {
+    "type": "commanderostromeda",
+    "mag": 150,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shibalien",
+    "mag": 4000,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     400,
+     700
+    ]
+   },
+   {
+    "type": "captainmogu",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     200,
+     200
+    ]
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     700,
+     700
+    ]
+   },
+   {
+    "type": "zackiepeng",
+    "mag": 300,
+    "hp": 99,
+    "first": 800,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 42,
+  "en": "Gorigori",
+  "hp": 616000,
+  "max": 10,
+  "limit": 10,
+  "width": 6000,
+  "rows": [
+   {
+    "type": "gory",
+    "mag": 4000,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     1600,
+     2000
+    ]
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 100,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 700,
+    "count": 1
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 100,
+    "first": 1300,
+    "count": 3,
+    "delay": [
+     1300,
+     1500
+    ]
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 1500,
+    "count": 3,
+    "delay": [
+     600,
+     900
+    ]
+   },
+   {
+    "type": "gonzales",
+    "mag": 300,
+    "hp": 100,
+    "first": 1800,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   },
+   {
+    "type": "hellgorilla",
+    "mag": 300,
+    "hp": 100,
+    "first": 2000,
+    "count": 1
+   },
+   {
+    "type": "gregory",
+    "mag": 2500,
+    "hp": 100,
+    "first": 2300,
+    "count": 2,
+    "delay": [
+     500,
+     500
+    ]
+   },
+   {
+    "type": "hellgorilla",
+    "mag": 300,
+    "hp": 100,
+    "first": 3000,
+    "count": 2,
+    "delay": [
+     800,
+     800
+    ]
+   },
+   {
+    "type": "hellgorilla",
+    "mag": 300,
+    "hp": 75,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     200,
+     300
+    ]
+   }
+  ]
+ },
+ {
+  "order": 43,
+  "en": "Broton",
+  "hp": 492800,
+  "max": 40,
+  "limit": 10,
+  "width": 5800,
+  "rows": [
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 0,
+    "count": 10,
+    "delay": [
+     600,
+     900
+    ]
+   },
+   {
+    "type": "nyororon",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     200,
+     600
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     300,
+     700
+    ]
+   },
+   {
+    "type": "zroco",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "count": 10,
+    "delay": [
+     200,
+     500
+    ]
+   },
+   {
+    "type": "redsnache",
+    "mag": 500,
+    "hp": 100,
+    "first": 0,
+    "count": 10,
+    "delay": [
+     300,
+     600
+    ]
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 500,
+    "count": 10,
+    "delay": [
+     200,
+     600
+    ]
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 500,
+    "count": 10,
+    "delay": [
+     200,
+     600
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 150,
+    "hp": 100,
+    "first": 900,
+    "count": 13,
+    "delay": [
+     400,
+     500
+    ]
+   },
+   {
+    "type": "lilzyclone",
+    "mag": 100,
+    "hp": 100,
+    "first": 1800,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   }
+  ]
+ },
+ {
+  "order": 44,
+  "en": "Crimson Star",
+  "hp": 554400,
+  "max": 10,
+  "limit": 15,
+  "width": 6200,
+  "rows": [
+   {
+    "type": "zigge",
+    "mag": 300,
+    "hp": 100,
+    "first": 0,
+    "delay": [
+     1400,
+     1500
+    ]
+   },
+   {
+    "type": "stpigge",
+    "mag": 2000,
+    "hp": 100,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1800,
+     1800
+    ]
+   },
+   {
+    "type": "bore",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 1
+   },
+   {
+    "type": "liz56",
+    "mag": 2400,
+    "hp": 100,
+    "first": 1800,
+    "count": 1
+   },
+   {
+    "type": "zbore",
+    "mag": 300,
+    "hp": 100,
+    "first": 2400,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 45,
+  "en": "N77 Nebula",
+  "hp": 539000,
+  "max": 30,
+  "limit": 15,
+  "width": 5800,
+  "rows": [
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 100,
+    "first": 30,
+    "count": 1
+   },
+   {
+    "type": "guys",
+    "mag": 4000,
+    "hp": 100,
+    "first": 40,
+    "delay": [
+     400,
+     500
+    ]
+   },
+   {
+    "type": "zthrillerz",
+    "mag": 200,
+    "hp": 100,
+    "first": 100,
+    "delay": [
+     300,
+     600
+    ]
+   },
+   {
+    "type": "metaldoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 200,
+    "count": 3,
+    "delay": [
+     1100,
+     1300
+    ]
+   },
+   {
+    "type": "metalhippo",
+    "mag": 300,
+    "hp": 100,
+    "first": 700,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 150,
+    "hp": 100,
+    "first": 760,
+    "count": 1
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 900,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   },
+   {
+    "type": "zuche",
+    "mag": 200,
+    "hp": 100,
+    "first": 1000,
+    "count": 3,
+    "delay": [
+     900,
+     900
+    ]
+   },
+   {
+    "type": "ribbo",
+    "mag": 1200,
+    "hp": 100,
+    "first": 1100,
+    "count": 3,
+    "delay": [
+     200,
+     400
+    ]
+   },
+   {
+    "type": "metaldoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 1200,
+    "count": 8,
+    "delay": [
+     300,
+     600
+    ]
+   },
+   {
+    "type": "inglis",
+    "mag": 150,
+    "hp": 100,
+    "first": 1500,
+    "count": 10,
+    "delay": [
+     300,
+     600
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 1800,
+    "count": 6,
+    "delay": [
+     600,
+     600
+    ]
+   }
+  ]
+ },
+ {
+  "order": 46,
+  "en": "Andromeda",
+  "hp": 616000,
+  "max": 10,
+  "limit": 10,
+  "width": 5800,
+  "rows": [
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 100,
+    "first": 150,
+    "count": 3,
+    "delay": [
+     400,
+     600
+    ]
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 100,
+    "first": 300,
+    "count": 1
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 400,
+    "count": 2,
+    "delay": [
+     500,
+     500
+    ]
+   },
+   {
+    "type": "giantbunny",
+    "mag": 200,
+    "hp": 100,
+    "first": 700,
+    "count": 1
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 100,
+    "first": 800,
+    "count": 2,
+    "delay": [
+     400,
+     400
+    ]
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 100,
+    "first": 1100,
+    "count": 1
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     700,
+     1000
+    ]
+   },
+   {
+    "type": "gabriel",
+    "mag": 500,
+    "hp": 99,
+    "first": 0,
+    "delay": [
+     900,
+     1200
+    ]
+   },
+   {
+    "type": "gardeneels",
+    "mag": 1000,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "spaceborg",
+    "mag": 2500,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "zoge",
+    "mag": 300,
+    "hp": 99,
+    "first": 20,
+    "count": 8,
+    "delay": [
+     600,
+     600
+    ]
+   },
+   {
+    "type": "darkdog",
+    "mag": 1200,
+    "hp": 99,
+    "first": 40,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "giantbunny",
+    "mag": 200,
+    "hp": 99,
+    "first": 200,
+    "count": 2,
+    "delay": [
+     1500,
+     1500
+    ]
+   },
+   {
+    "type": "cadaverbear",
+    "mag": 350,
+    "hp": 99,
+    "first": 500,
+    "count": 1
+   },
+   {
+    "type": "ragingory",
+    "mag": 100,
+    "hp": 99,
+    "first": 1000,
+    "count": 1
+   }
+  ]
+ },
+ {
+  "order": 47,
+  "en": "Black Hole",
+  "hp": 630000,
+  "max": 9,
+  "limit": 10,
+  "width": 5400,
+  "rows": [
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 300,
+    "count": 4,
+    "delay": [
+     300,
+     500
+    ]
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 600,
+    "count": 1
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 100,
+    "first": 900,
+    "count": 1
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1500,
+    "count": 1
+   },
+   {
+    "type": "shibalienelite",
+    "mag": 2500,
+    "hp": 100,
+    "first": 3000,
+    "delay": [
+     800,
+     1200
+    ]
+   },
+   {
+    "type": "piggicus",
+    "mag": 100,
+    "hp": 99,
+    "first": 0,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "ministercyclone",
+    "mag": 1200,
+    "hp": 99,
+    "first": 0,
+    "count": 2,
+    "delay": [
+     1400,
+     1500
+    ]
+   },
+   {
+    "type": "looper",
+    "mag": 1000,
+    "hp": 99,
+    "first": 0,
+    "count": 1
+   },
+   {
+    "type": "ariant",
+    "mag": 200,
+    "hp": 99,
+    "first": 60,
+    "count": 3,
+    "delay": [
+     800,
+     1000
+    ]
+   },
+   {
+    "type": "zapy",
+    "mag": 150,
+    "hp": 99,
+    "first": 800,
+    "count": 1
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 99,
+    "first": 1000,
+    "count": 2,
+    "delay": [
+     1200,
+     1400
+    ]
+   }
+  ]
+ },
+ {
+  "order": 48,
+  "en": "The Big Bang",
+  "hp": 840000,
+  "max": 12,
+  "limit": 15,
+  "width": 6200,
+  "rows": [
+   {
+    "type": "finalgod",
+    "mag": 200,
+    "hp": 100,
+    "first": 200,
+    "count": 1,
+    "boss": true
+   },
+   {
+    "type": "zbrollow",
+    "mag": 150,
+    "hp": 100,
+    "first": 560,
+    "count": 2,
+    "delay": [
+     1000,
+     1000
+    ]
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 860,
+    "count": 1
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 1300,
+    "count": 2,
+    "delay": [
+     400,
+     500
+    ]
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 1900,
+    "count": 1
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 2200,
+    "count": 2,
+    "delay": [
+     2200,
+     2200
+    ]
+   },
+   {
+    "type": "zdagshund",
+    "mag": 150,
+    "hp": 100,
+    "first": 2900,
+    "count": 1
+   },
+   {
+    "type": "starpeng",
+    "mag": 2500,
+    "hp": 100,
+    "first": 3400,
+    "count": 3,
+    "delay": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "type": "zory",
+    "mag": 300,
+    "hp": 100,
+    "first": 3800,
+    "count": 3,
+    "delay": [
+     600,
+     800
+    ]
+   },
+   {
+    "type": "zbrollow",
+    "mag": 150,
+    "hp": 100,
+    "first": 4400,
+    "count": 2,
+    "delay": [
+     1600,
+     1600
+    ]
+   },
+   {
+    "type": "madampoodle",
+    "mag": 1500,
+    "hp": 100,
+    "first": 4700,
+    "count": 1
+   },
+   {
+    "type": "wilddoge",
+    "mag": 200,
+    "hp": 100,
+    "first": 7100,
+    "delay": [
+     1400,
+     1600
+    ]
+   }
+  ]
+ }
+]

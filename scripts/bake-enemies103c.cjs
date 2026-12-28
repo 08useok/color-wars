@@ -1,0 +1,2 @@
+// 우주편 2장 좀비 침공 신규 적 4종 원작 모션 굽기(DB 616·617·642·654, 모션 번호는 -2).
+const fs=require('fs'),path=require('path'),source=fs.readFileSync(path.join(__dirname,'bake-enemies86.cjs'),'utf8').replaceAll('reference-sheets/true-legend86','reference-sheets/zombie-cosmos2').replace('const specs={fenrirurs:496,waninator:497,gobble:498};','const specs={ariant:614,chibinel:615,piggicus:640,angaburu:652};').replace('const geom={','const geom={ariant:{w:2400,h:2200,ox:1100,oy:1500},').replaceAll('/影|かげ/','/影|かげ|shadow/');new Function('require','__dirname',source)(require,__dirname);
