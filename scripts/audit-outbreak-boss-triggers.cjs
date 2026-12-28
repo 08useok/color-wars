@@ -17,7 +17,7 @@ for(const [i,s]of h.entries){const src=source.stages.find(x=>x.chapter===s.chapt
   }else{
    const {g,r}=setup(i,k);g.elapsed=Math.max(0,rule.at.t-1/30);h.step(0);row.beforeTimeBlocked=rule.at.t===0||!r.triggered;g.elapsed=rule.at.t;h.step(0);row.atTimeSpawned=r.spawned===1;row.actualUnitSpawned=g.units.some(u=>!u.ally&&u.type===rule.type);
   }
-  if((rule.firstDelay||0)>0||(rule.at.t||0)>0){const {g,r}=setup(i,k);h.base.hp=0;row.lethalPreservesSchedule=!r.triggered&&r.spawned===0;row.lethalCastleProtected=h.base.hp===1;
+  if((rule.firstDelay||0)>0||(rule.at.t||0)>0){const {g,r}=setup(i,k);h.base.hp=0;row.lethalPreservesSchedule=!r.triggered&&r.spawned===0;{/* 10.3: 가장 빨리 나올 보스가 5초 넘게 남았으면 성이 그대로 부서진다 */const wait=Math.min(...g.spawnRules.filter(x=>x.boss&&x.spawned<1).map(x=>x.at.hp!==undefined?x.firstDelay||0:Math.max(0,(x.at.t||0)-g.elapsed)));row.lethalCastleProtected=h.base.hp===(wait>5?0:1);h.base.hp=1;}
    if(rule.at.hp!==undefined){h.step(0);let ticks=0;while(r.spawned===0&&ticks<=original.first+2){h.step(1/30);ticks++;}row.lethalDelayMatches=ticks===original.first&&g.units.some(u=>!u.ally&&u.type===rule.type);}
    else{g.elapsed=rule.at.t-1/30;h.step(0);row.lethalBeforeTimeBlocked=r.spawned===0;g.elapsed=rule.at.t;h.step(0);row.lethalAtTimeSpawned=r.spawned===1&&g.units.some(u=>!u.ally&&u.type===rule.type);}
   }

@@ -3,6 +3,8 @@
 // 모든 스테이지 규칙을 건드리지 않도록 적 성 체력(data.bases.enemy.hp)에 쓰기 보호만 건다. 보스 등장 조건(성 체력 비율·시간)은 그대로다.
 {
  const base=data.bases.enemy;let hp=base.hp;
+ const OUTBREAK_BOSS_WAIT=5;
+ const bossWait=r=>r.triggered?r.clock||0:r.at?.hp!==undefined?r.firstDelay||0:Math.max(0,(r.at?.t||0)-game.elapsed)+(r.firstDelay||0);// 보스가 나올 때까지 남은 초
  const cycloneBoss=()=>typeof CYCLONE_EVENTS!=='undefined'?CYCLONE_EVENTS.find(e=>e.index===selectedStage)?.boss:undefined;
  Object.defineProperty(base,'hp',{configurable:true,enumerable:true,get(){return hp},set(v){
   hp=v;
@@ -10,6 +12,8 @@
   let waiting=(game.spawnRules||[]).filter(r=>r.boss&&(r.spawned||0)<1);// 아직 소환되지 않은 보스 규칙
   // 좀비 습격: 이미 나온 보스를 모두 쓰러뜨렸다면, 한참 뒤에 나올 다음 보스를 기다리지 않는다(세계편 3장 달).
   if(STAGES[selectedStage]?.outbreakSource&&(game.spawnRules||[]).some(r=>r.boss&&r.spawned>0)&&!game.units.some(u=>!u.ally&&u.boss&&u.hp>0))waiting=[];
+  // 좀비 습격: 보스가 나올 때까지 OUTBREAK_BOSS_WAIT초 넘게 남았으면 기다리지 않고 성이 부서진다. 체력 1에서 멈춘 동안 땅굴 좀비에게 성을 뚫려 지던 문제(우주편 2장 넵튠 등).
+  if(STAGES[selectedStage]?.outbreakSource&&waiting.length&&Math.min(...waiting.map(bossWait))>OUTBREAK_BOSS_WAIT)waiting=[];
   const cyclone=!!cycloneBoss()&&!game.cyBossDown;
   if(!waiting.length&&!cyclone)return;
   hp=1;

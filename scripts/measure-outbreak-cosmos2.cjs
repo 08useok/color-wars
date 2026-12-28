@@ -14,7 +14,7 @@ if(!isMainThread){
   const hp=e.stageList[q.slot].hp,r=e.simulate(q.slot,1,j.deck.split(','),j.seed,600,j.policy);
   parentPort.postMessage({w:r.win?1:0,t:r.timeout?1:0,s:Math.round(r.seconds),h:+(Math.max(0,r.enemyHp)/hp).toFixed(3)})}catch(x){parentPort.postMessage({e:String(x.stack).slice(0,300)})}});
 }else(async()=>{
- const [cs='8,9',ds=Object.keys(DECKS).join(','),seeds='2',lv='30',ms]=process.argv.slice(2),F=path.join(__dirname,'../work/outbreak-cosmos2/results.json');fs.mkdirSync(path.dirname(F),{recursive:true});
+ const [cs='8,9',ds=Object.keys(DECKS).join(','),seeds='2',lv='30',ms]=process.argv.slice(2),F=path.join(__dirname,'../work/outbreak-cosmos2/'+(process.env.TAG||'results')+'.json');fs.mkdirSync(path.dirname(F),{recursive:true});
  const C=fs.existsSync(F)?JSON.parse(fs.readFileSync(F)):{},jobs=[],maps=ms?ms.split(',').map(Number):Array.from({length:48},(_,i)=>i+1);
  const deckOf=d=>DECKS[d]||d.replaceAll('+',',');
  for(const m of maps)for(const c of cs.split(',').map(Number))for(const d of ds.split(','))for(let seed=1;seed<=+seeds;seed++)for(const policy of ['smart2','auto']){const j={c,m,d,deck:deckOf(d),seed,policy,lv:+lv};j.k=[c,m,j.deck,seed,policy,lv].join('|');jobs.push(j)}
