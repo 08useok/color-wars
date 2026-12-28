@@ -3163,7 +3163,8 @@ function codexTraitBadges(d){const b=[attackTypeOf(d)+' 공격'];for(const t of 
 let codexTab='ally',codexType='red',codexEvolved=false,codexUnit=null,codexRAF=0,codexLast=0,codexAutoPaused=false;
 var codexWiki=false,codexGrade='all';// 위키 모드: 얻지 못한 아군·만나지 않은 적·스테이지까지 전부 보여주는 참고서. 로비 도감은 내 진행 기준
 // 원작에서 같은 적인데 두 벌 있는 것은 도감에 한 번만 보여준다(숨기는 쪽: 보여주는 쪽). 전투 데이터는 그대로다.
-const CODEX_SAME={zdog:'zoge',znache:'nyororon',zguys:'zomboe',zcroco:'zroco',lilzyclone:'miniundeadcyclone'};
+const CODEX_SAME={zdog:'zoge',znache:'nyororon',zguys:'zomboe',zcroco:'zroco',lilzyclone:'miniundeadcyclone',
+ zpigge:'zigge',zpeng:'zackiepeng',zgory:'zory',zseal:'zirzeal',zkangaroo:'zangroo',zbear:'cadaverbear',zduche:'zuche'};
 function codexEnemies(){return ENEMY_ORDER.filter(t=>!CODEX_SAME[t])}
 function enemySeen(t){return stagesOfEnemy(t).some(isStageCleared)}
 function codexEntries(){
