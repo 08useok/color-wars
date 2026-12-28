@@ -3165,7 +3165,9 @@ var codexWiki=false,codexGrade='all';// 위키 모드: 얻지 못한 아군·만
 // 원작에서 같은 적인데 두 벌 있는 것은 도감에 한 번만 보여준다(숨기는 쪽: 보여주는 쪽). 전투 데이터는 그대로다.
 const CODEX_SAME={zdog:'zoge',znache:'nyororon',zguys:'zomboe',zcroco:'zroco',lilzyclone:'miniundeadcyclone',
  zpigge:'zigge',zpeng:'zackiepeng',zgory:'zory',zseal:'zirzeal',zkangaroo:'zangroo',zbear:'cadaverbear',zduche:'zuche'};
-function codexEnemies(){return ENEMY_ORDER.filter(t=>!CODEX_SAME[t])}
+// 아직 나오는 스테이지가 없는 적. 데스도그는 우주편 3장 좀비 침공을 만들면 빼서 다시 보이게 한다.
+const CODEX_UNUSED=['ectosnache','zdagshund'];
+function codexEnemies(){return ENEMY_ORDER.filter(t=>!CODEX_SAME[t]&&!CODEX_UNUSED.includes(t))}
 function enemySeen(t){return stagesOfEnemy(t).some(isStageCleared)}
 function codexEntries(){
  if(codexTab==='stage')return codexStageEntries();
