@@ -3162,11 +3162,14 @@ function codexTraitBadges(d){const b=[attackTypeOf(d)+' 공격'];for(const t of 
  if(d.statusVs){const named=Object.keys(TRAIT_TARGET).filter(t=>t!=='traitless'),tg=named.every(t=>d.statusVs.includes(t))?(!TRAIT_TARGET.traitless||d.statusVs.includes('traitless')?'모든 속성':'무속성 제외 모든 속성'):d.statusVs.length>=5&&!d.statusVs.includes('metal')?'메탈을 뺀 모든 적':d.statusVs.map(t=>TRAIT_TARGET[t]).join('·'),m=[d.slowChance&&`움직임을 느리게 한다(${freqWord(d.slowChance)})`,d.freezeChance&&`움직임을 멈춘다(${freqWord(d.freezeChance)})`,d.atkDownPct&&`공격력 다운(${freqWord(d.atkDownChance??1)})`,d.intervalUpChance&&`공격 주기 증가(${freqWord(d.intervalUpChance)})`].filter(Boolean).join('·');if(m)b.push(`${tg}에게 ${m}`)}return b}
 let codexTab='ally',codexType='red',codexEvolved=false,codexUnit=null,codexRAF=0,codexLast=0,codexAutoPaused=false;
 var codexWiki=false,codexGrade='all';// 위키 모드: 얻지 못한 아군·만나지 않은 적·스테이지까지 전부 보여주는 참고서. 로비 도감은 내 진행 기준
+// 원작에서 같은 적인데 두 벌 있는 것은 도감에 한 번만 보여준다(숨기는 쪽: 보여주는 쪽). 전투 데이터는 그대로다.
+const CODEX_SAME={zdog:'zoge',znache:'nyororon',zguys:'zomboe',zcroco:'zroco',lilzyclone:'miniundeadcyclone'};
+function codexEnemies(){return ENEMY_ORDER.filter(t=>!CODEX_SAME[t])}
 function enemySeen(t){return stagesOfEnemy(t).some(isStageCleared)}
 function codexEntries(){
  if(codexTab==='stage')return codexStageEntries();
  if(codexTab==='ally')return ALLIES.filter(t=>codexWiki?(codexGrade==='all'||gradeOf(t)===codexGrade):(allyUnlocked(t)&&gradeMatch(t)));
- return codexWiki?ENEMY_ORDER:ENEMY_ORDER.filter(enemySeen)}
+ return codexWiki?codexEnemies():codexEnemies().filter(enemySeen)}
 const _renderTraining=renderTraining;
 renderTraining=function(){_renderTraining();renderGradeTabs();const g=$('#trainingGrid');if(!g.children.length){const p=document.createElement('p');p.className='grade-empty';p.textContent='이 등급에서 얻은 캐릭터가 아직 없어요.';g.append(p)}};
 function buildCodexPreviewUnit(type,ally,evolved){
@@ -3235,7 +3238,7 @@ function openCodex(tab){
  if(tab==='stage'){if(!codexStageCat)codexStageCat='ch1';codexType=codexStageEntries()[0]}else codexType=tab==='ally'?'red':(codexEntries()[0]||'dog');
  for(const [id,t] of [['#codexAllyTab','ally'],['#codexEnemyTab','enemy'],['#codexStageTab','stage']])$(id).classList.toggle('active',tab===t);
  $('#codexStageTab').classList.toggle('hidden',!codexWiki);$('#codexMenu h1').textContent=codexWiki?'위키':'도감';
- $('#codexAllyTab').textContent=codexWiki?'아군':`아군 도감 ${ALLIES.filter(allyUnlocked).length}/${ALLIES.length}`;$('#codexEnemyTab').textContent=codexWiki?'적':`적 도감 ${ENEMY_ORDER.filter(enemySeen).length}/${ENEMY_ORDER.length}`;
+ $('#codexAllyTab').textContent=codexWiki?'아군':`아군 도감 ${ALLIES.filter(allyUnlocked).length}/${ALLIES.length}`;$('#codexEnemyTab').textContent=codexWiki?'적':`적 도감 ${codexEnemies().filter(enemySeen).length}/${codexEnemies().length}`;
  $('#codexGradeTabs').classList.toggle('hidden',tab!=='ally');$('#codexStageGroups').classList.toggle('hidden',tab!=='stage');
  if(tab==='stage')renderCodexStageGroups();
  if(game&&game.running&&!game.ended&&!game.paused){codexAutoPaused=true;game.paused=true;render()}

@@ -178,7 +178,7 @@ renderStageMenu();
 }
 let zombieCodexIndex=null;
 function zombieOutbreakStagesOf(t){
- if(!zombieCodexIndex){zombieCodexIndex={};for(const c of Object.keys(ZOMBIE_CHAPTERS))for(const i of zombieStagesOf(+c))for(const x of new Set((zombieRulesOf(i)||[]).map(r=>r.type)))(zombieCodexIndex[x]??=[]).push(i)}
+ if(!zombieCodexIndex){zombieCodexIndex={};for(const c of Object.keys(ZOMBIE_CHAPTERS))for(const i of zombieStagesOf(+c))for(const x of new Set((zombieRulesOf(i)||[]).map(r=>CODEX_SAME[r.type]||r.type)))(zombieCodexIndex[x]??=[]).push(i)}
  return zombieCodexIndex[t]||[];
 }
 const _zbEnemySeen=enemySeen;
