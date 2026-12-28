@@ -20,7 +20,7 @@ let rules=0;for(const [id,no]of [['countchi',158],['blueimpact',215],['narakumon
  // 줄마다 '번호 … 배율 배율 수 시작 첫등장 재등장' 순서로 읽는다. 시간 알림용 간판 아가씨(0023)는 빼고 비교한다.
  const T=t.slice(t.indexOf('出現する敵 No.')),rows=T.split(/ (?=\d{4} \D)/).slice(1).map(x=>x.match(/^(\d{4}) (.*?) ([\d,]+)％ ([\d,]+)％ (無制限|\d+体) 戦闘開始 ([\d.]+)秒 (?:－|([\d.]+)(?:～([\d.]+))?秒)/)).filter(m=>m&&m[1]!=='0023');
  assert.equal(rows.length,ev.rules.length,id);for(const [i,m]of rows.entries()){rules++;const q=ev.rules[i],w=id+' '+i;assert.equal(q.type,KEY[m[1]],w);assert.equal(!!q.boss,/BOSS/.test(m[2]),w);assert.equal(q.mag,num(m[3]),w);assert.equal(m[3],m[4],w);assert.equal(q.count,m[5]==='無制限'?undefined:parseInt(m[5]),w);near(q.at.t,+m[6],w+' 첫 등장');near(q.delay[0],+(m[7]||0),w);near(q.delay[1],+(m[8]||m[7]||0),w);}
- assert(!ev.reward&&!s.special,'보상 캐릭터가 아직 없으면 XP만');
+ assert(ev.reward&&s.special&&s.desc.includes('30%'),'보상 30%');
 }
 const ev=id=>h.adv.find(x=>x.id===id),open=()=>h.adv.filter(x=>h.open(x)).map(x=>x.id).join();
 h.cleared.length=0;h.clears.length=0;assert.equal(open(),'');h.cleared.push(h.f3);assert.equal(open(),'countchi');h.cleared.push(h.c2);assert.equal(open(),'countchi,blueimpact');h.clears.push('hannya');assert.equal(open(),'countchi,blueimpact,narakumon');h.clears.push('daboo','queenbee');assert.equal(open(),'countchi,blueimpact,narakumon,saintpopo,queenflight');
