@@ -1,0 +1,47 @@
+for(const [k,s]of RAIDS105_STAGES.entries()){
+ const r=RAIDS105[s.raid];s.index=STAGES.length;s.name=r.name+' · '+r.word+' Lv.'+(s.n===20?'MAX':s.n);
+ STAGES.push({name:s.name,flag:r.flag,chapter:'special',hp:s.hp,maxEnemies:s.max,gap:4,wave:0,xp:s.xp,special:{xp:s.xp},raid105:k,sky:r.sky,land:r.land,originalSchedule:true,originalWidth:s.width,source:'https://battlecats-db.com/stage/024/'+r.map+'/'+String(s.n).padStart(3,'0')+'.html',desc:'초생명체 강습 · '+[...new Set(s.rules.map(x=>UNIT_NAMES[x.type]||x.type))].join(' · ')+' · XP '+s.xp.toLocaleString()});
+ STAGE_SPAWNS[s.index]=s.rules;
+}
+// 첫 클리어 보상. 원작 순서 그대로이고, 게임에 없는 것만 바꿨다: XP는 이 게임 규모에 맞춰 1/10, 냥코 티켓 → 야옹컴, 레어 티켓 → 확정권, 무지개 씨앗 → 에픽 개다래, 다크 캣츠아이 → 울슈레 캣츠아이. 성 재료 단계는 보상이 없다.
+const RAID105_REWARDS={1:{aid:['A',3]},3:{xp:50000},5:{nyancom:1},6:{aid:['B',3]},8:{xp:100000},10:{nyancom:2},11:{aid:['C',3]},13:{xp:150000},15:{ticket:1},18:{epic:1},19:{ticket:1},20:{eyes:5}};
+function raid105RewardText(n){const r=RAID105_REWARDS[n];return !r?'':r.aid?'에이드 '+r.aid[0]+' '+r.aid[1]+'개':r.xp?'XP '+r.xp.toLocaleString():r.nyancom?'야옹컴 '+r.nyancom+'개':r.ticket?'확정권 '+r.ticket+'장':r.epic?'에픽 개다래 '+r.epic+'개':'울슈레 캣츠아이 '+r.eyes+'개';}
+function giveRaid105Reward(n){const r=RAID105_REWARDS[n];if(!r)return;if(r.aid)addAid(...r.aid);if(r.xp){training.xp+=r.xp;saveTraining();}if(r.nyancom){nyancom+=r.nyancom;saveNyancom();}if(r.ticket&&typeof gachaGive==='function')gachaGive(r.ticket,0);if(r.epic)addCatfruit('epic',null,r.epic);if(r.eyes)addCatseyes('uber',r.eyes);if(typeof gachaAppendDetail==='function')gachaAppendDetail('첫 클리어 보상: '+raid105RewardText(n));}
+const RAID105_KEY='red-battle-raids105-v1',RAID105_LIMIT=3,RAID105_WAIT=30*60*1000;
+let raid105={clears:[],tries:{}};
+try{const v=JSON.parse(localStorage.getItem(RAID105_KEY)||'{}');if(Array.isArray(v?.clears))raid105.clears=[...new Set(v.clears.filter(k=>Number.isInteger(k)&&k>=0&&k<RAIDS105_STAGES.length))];
+ for(const r of RAIDS105){const t=v?.tries?.[r.id];if(t&&Number.isInteger(t.used)&&t.used>0&&t.used<=RAID105_LIMIT&&Number.isFinite(t.at))raid105.tries[r.id]={used:t.used,at:t.at};}}catch{}
+function saveRaid105(){try{localStorage.setItem(RAID105_KEY,JSON.stringify(raid105));}catch{}}
+// 강습마다 3번까지 이길 수 있고 30분마다 1번씩 돌아온다. 지면 줄지 않는다(원작 규칙). 기기 시계를 뒤로 돌려도 30분보다 오래 막히지 않는다.
+function raid105Tries(a,now=Date.now()){const id=RAIDS105[a].id,t=raid105.tries[id];if(!t)return {left:RAID105_LIMIT,wait:0};
+ if(t.at>now)t.at=now;const back=Math.floor((now-t.at)/RAID105_WAIT);if(back>0){t.used-=back;t.at+=back*RAID105_WAIT;if(t.used<=0){delete raid105.tries[id];return {left:RAID105_LIMIT,wait:0};}}
+ return {left:RAID105_LIMIT-t.used,wait:Math.ceil((t.at+RAID105_WAIT-now)/60000)};}
+function raid105Spend(a,now=Date.now()){const id=RAIDS105[a].id;raid105Tries(a,now);const t=raid105.tries[id];if(t)t.used=Math.min(RAID105_LIMIT,t.used+1);else raid105.tries[id]={used:1,at:now};saveRaid105();}
+function raid105Refill(a){if(raid105Tries(a).left>=RAID105_LIMIT||!useAid('A'))return false;const id=RAIDS105[a].id,t=raid105.tries[id];t.used--;if(t.used<=0)delete raid105.tries[id];saveRaid105();return true;}
+const RAID105_NEED=FUTURE3_END-1;
+function raid105Open(k){const s=RAIDS105_STAGES[k];return !!s&&cleared.includes(RAID105_NEED)&&(s.n===1||raid105.clears.includes(k-1));}
+{const before=reset;reset=function(){const k=STAGES[selectedStage]?.raid105;if(k!==undefined&&(!raid105Open(k)||raid105Tries(RAIDS105_STAGES[k].raid).left<=0)){openStages();return;}return before.apply(this,arguments);};}
+// 보스는 체력과 공격력 배율이 따로다.
+{const before=addUnit;addUnit=function(type,boss,mag){const k=STAGES[selectedStage]?.raid105,n=game.units.length,r=before.apply(this,arguments);
+ if(k!==undefined&&!ALLIES.includes(type)){const s=RAIDS105_STAGES[k],rule=s.rules.find(x=>x.type===type&&x.atkMag);if(rule&&game.units.length>n){const u=game.units[game.units.length-1];if(u.type===type)u.stats.atk=Math.round(data.units[type].atk*rule.atkMag/100);}}
+ return r;};}
+{const before=finish;finish=function(win){const fresh=!game.ended,k=STAGES[selectedStage]?.raid105;before.apply(this,arguments);if(!fresh||!win||k===undefined)return;
+ const d=$('#resultDetail'),s=RAIDS105_STAGES[k];d.textContent=d.textContent.replace(/^이번에는 .* 얻지 못했어요\. 다시 도전해 보세요!/,'클리어!');raid105Spend(s.raid);
+ if(!raid105.clears.includes(k)){raid105.clears.push(k);saveRaid105();giveRaid105Reward(s.n);}renderSpecialStages();};}
+{const before=isStageCleared;isStageCleared=function(i){const k=STAGES[i]?.raid105;return k!==undefined?raid105.clears.includes(k):before.apply(this,arguments);};}
+{const before=renderSpecialStages;renderSpecialStages=function(){const r=before.apply(this,arguments),grid=$('#specialGrid');if(!grid)return r;
+ for(const row of [...grid.children])if(row.classList?.contains('raid105-row'))row.remove();
+ const open=cleared.includes(RAID105_NEED);
+ for(const [a,raid]of RAIDS105.entries()){
+  const t=raid105Tries(a),done=raid105.clears.filter(k=>RAIDS105_STAGES[k].raid===a).length,row=document.createElement('div');row.className='special-row today raid105-row';
+  const label=document.createElement('div');label.className='special-label';label.innerHTML='<b class="day">상시</b><strong style="white-space:normal">'+raid.flag+' '+raid.name+'</strong><small>'+(open?done+' / 20 · 도전 '+t.left+' / 3'+(t.wait?' · '+t.wait+'분 뒤 +1':''):'미래편 3장 클리어 후')+'</small>';row.append(label);
+  for(const [k,s]of RAIDS105_STAGES.entries())if(s.raid===a){const b=document.createElement('button'),won=raid105.clears.includes(k),reward=raid105RewardText(s.n);b.className='stage-card';b.disabled=!raid105Open(k)||t.left<=0;b.title=STAGES[s.index].desc;
+   b.innerHTML='<strong>'+raid.word+' Lv.'+(s.n===20?'MAX':s.n)+'</strong><small>'+(won?'클리어 ✓':reward||'XP '+s.xp.toLocaleString())+'</small>';b.onclick=()=>{selectedStage=s.index;reset();};row.append(b);}
+  if(t.left<RAID105_LIMIT){const b=document.createElement('button');b.className='stage-card raid105-refill';b.disabled=!(aids.A>0);b.innerHTML='<strong>🥤 도전 +1</strong><small>에이드 A 1개 (보유 '+aids.A+')</small>';b.onclick=()=>{if(raid105Refill(a))renderSpecialStages();};row.append(b);}
+  grid.append(row);
+ }
+ return r;};}
+renderSpecialStages();
+{const before=renderCodexStagePreview;renderCodexStagePreview=function(){const r=before.apply(this,arguments),k=STAGES[codexType]?.raid105;
+ if(k!==undefined)for(const t of [...$('#codexStats').querySelectorAll('dt')])if(t.textContent==='특별 보상'){const text=raid105RewardText(RAIDS105_STAGES[k].n);if(text){t.textContent='첫 클리어 보상';if(t.nextElementSibling)t.nextElementSibling.textContent=text;}else{t.nextElementSibling?.remove();t.remove();}}
+ return r;};}

@@ -1,8 +1,8 @@
 // 초생명체 특효: 표시 2종, 주고받는 배율, 속성 특효와 곱, 다른 적·성에는 무영향, 기존 아군 불변.
 const a=require('assert/strict'),make=require('./full-harness.cjs');
 const setup="globalThis.__k={badges:codexTraitBadges,review:typeof codexReviewAbilities==='function'?codexReviewAbilities:null,T:ENEMY_TEXT,N:UNIT_NAMES,A:ALLIES,u:id=>unitStats(id),f:codexTraitBadges};";
-const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='colossus-103.js'),extraSetup:setup}),ob=globalThis.__k,before=Object.fromEntries(ob.A.map(i=>[i,JSON.stringify(ob.u(i))]));
-const e=make({extraSetup:setup}),k=globalThis.__k;
+const old=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-105/.test(f)&&f!=='colossus-103.js'),extraSetup:setup}),ob=globalThis.__k,before=Object.fromEntries(ob.A.map(i=>[i,JSON.stringify(ob.u(i))]));
+const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-105/.test(f)),extraSetup:setup}),k=globalThis.__k;
 for(const i of k.A){a.equal(JSON.stringify(k.u(i)),before[i],i);a(!k.u(i).colossusSlayer)}
 const tagged=Object.keys(e.units).filter(i=>e.units[i].colossus);a.deepEqual(tagged.sort(),['chibinel','giantbunny']);
 // 이름이 비슷하게 표기됐더라도 빠진 초생명체가 없는지(원작 분류 13종)
