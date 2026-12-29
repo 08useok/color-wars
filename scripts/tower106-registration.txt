@@ -1,0 +1,33 @@
+for(const [k,s]of TOWER106_STAGES.entries()){
+ s.index=STAGES.length;s.name='풍운 냥코탑 '+s.n+'층';const night=s.n>15,dusk=s.n>10;
+ STAGES.push({name:s.name,flag:'🗼',chapter:'special',hp:s.hp,maxEnemies:s.max,gap:4,wave:0,xp:s.xp,special:{xp:s.xp},tower106:k,sky:night?'#3a3f6b':dusk?'#eab08c':'#bfe0f2',land:night?'#5b5470':dusk?'#9a7460':'#a9a07c',originalSchedule:true,originalWidth:s.width,source:'https://battlecats-db.com/stage/007/000/'+String(s.n).padStart(3,'0')+'.html',desc:'풍운 냥코탑 · '+[...new Set(s.rules.map(x=>UNIT_NAMES[x.type]||x.type))].join(' · ')+' · XP '+s.xp.toLocaleString()});
+ STAGE_SPAWNS[s.index]=s.rules;
+}
+// 첫 클리어 보상. 원작 층별 보상 그대로이고, 게임에 없는 것만 바꿨다: 냥코 티켓·트레져 레이더 → 야옹컴, 레어 티켓 → 확정권.
+const TOWER106_REWARDS=[{item:['speed',1]},{item:['nyancom',1]},{item:['rich',1]},{item:['doctor',1]},{item:['nyancom',1]},{aid:['A',5]},{item:['sniper',2]},{aid:['B',5]},{item:['nyancom',2]},{ticket:1},{aid:['C',3]},{cat:['seed','green',5]},{cat:['seed','purple',5]},{cat:['seed','red',5]},{item:['nyancom',3]},{cat:['seed','blue',5]},{cat:['seed','yellow',5]},{cat:['fruit','green',3]},{cat:['fruit','purple',3]},{ticket:1}];
+function tower106RewardText(n){const r=TOWER106_REWARDS[n-1];return !r?'':r.item?(r.item[0]==='nyancom'?'야옹컴':r.item[0]==='speed'?'스피드업':BOOST_NAME[r.item[0]])+' '+r.item[1]+'개':r.aid?'에이드 '+r.aid[0]+' '+r.aid[1]+'개':r.cat?catfruitText(...r.cat):'확정권 '+r.ticket+'장';}
+function giveTower106Reward(n){const r=TOWER106_REWARDS[n-1];if(!r)return;if(r.item)giveSpecialItem(...r.item);if(r.aid)addAid(...r.aid);if(r.cat)addCatfruit(...r.cat);if(r.ticket&&typeof gachaGive==='function')gachaGive(r.ticket,0);if(typeof gachaAppendDetail==='function')gachaAppendDetail('첫 클리어 보상: '+tower106RewardText(n));}
+const TOWER106_KEY='red-battle-tower106-v1';
+let tower106={clears:[]};
+try{const v=JSON.parse(localStorage.getItem(TOWER106_KEY)||'{}');if(Array.isArray(v?.clears))tower106.clears=[...new Set(v.clears.filter(k=>Number.isInteger(k)&&k>=0&&k<TOWER106_STAGES.length))];}catch{}
+function saveTower106(){try{localStorage.setItem(TOWER106_KEY,JSON.stringify(tower106));}catch{}}
+// 층 구간 잠금: 1층 세계편 1장, 11층 세계편 3장, 16층 미래편 2장(11·16층은 원작 조건). 그 안에서는 아래층을 깨야 위층이 열린다.
+const TOWER106_GATES=[{from:16,need:FUTURE2_END-1,text:'미래편 2장 후'},{from:11,need:CHAPTER1_LEN*3-1,text:'세계편 3장 후'},{from:1,need:CHAPTER1_LEN-1,text:'세계편 1장 후'}];
+function tower106Gate(n){return TOWER106_GATES.find(g=>n>=g.from&&!cleared.includes(g.need))||null;}
+function tower106Open(k){const s=TOWER106_STAGES[k];return !!s&&!tower106Gate(s.n)&&(k===0||tower106.clears.includes(k-1));}
+{const before=reset;reset=function(){const k=STAGES[selectedStage]?.tower106;if(k!==undefined&&!tower106Open(k)){openStages();return;}return before.apply(this,arguments);};}
+{const before=finish;finish=function(win){const fresh=!game.ended,k=STAGES[selectedStage]?.tower106;before.apply(this,arguments);if(!fresh||!win||k===undefined)return;
+ const d=$('#resultDetail');d.textContent=d.textContent.replace(/^이번에는 .* 얻지 못했어요\. 다시 도전해 보세요!/,'클리어!');
+ if(!tower106.clears.includes(k)){tower106.clears.push(k);saveTower106();giveTower106Reward(TOWER106_STAGES[k].n);}renderSpecialStages();};}
+{const before=isStageCleared;isStageCleared=function(i){const k=STAGES[i]?.tower106;return k!==undefined?tower106.clears.includes(k):before.apply(this,arguments);};}
+{const before=renderSpecialStages;renderSpecialStages=function(){const r=before.apply(this,arguments),grid=$('#specialGrid');if(!grid)return r;
+ for(const row of [...grid.children])if(row.classList?.contains('tower106-row'))row.remove();
+ const row=document.createElement('div'),label=document.createElement('div'),gate=tower106Gate(1);row.className='special-row today tower106-row';label.className='special-label';
+ label.innerHTML='<b class="day">상시</b><strong style="white-space:normal">🗼 풍운 냥코탑</strong><small>'+(gate?'세계편 1장 클리어 후':tower106.clears.length+' / '+TOWER106_STAGES.length+'층')+'</small>';row.append(label);
+ for(const [k,s]of TOWER106_STAGES.entries()){const b=document.createElement('button'),won=tower106.clears.includes(k),g=tower106Gate(s.n);b.className='stage-card';b.disabled=!tower106Open(k);b.title=STAGES[s.index].desc;
+  b.innerHTML='<strong>'+s.n+'층</strong><small>'+(won?'클리어 ✓':g?g.text:tower106RewardText(s.n))+'</small>';b.onclick=()=>{selectedStage=s.index;reset();};row.append(b);}
+ grid.append(row);return r;};}
+renderSpecialStages();
+{const before=renderCodexStagePreview;renderCodexStagePreview=function(){const r=before.apply(this,arguments),k=STAGES[codexType]?.tower106;
+ if(k!==undefined)for(const t of [...$('#codexStats').querySelectorAll('dt')])if(t.textContent==='특별 보상'){t.textContent='첫 클리어 보상';if(t.nextElementSibling)t.nextElementSibling.textContent=tower106RewardText(TOWER106_STAGES[k].n);}
+ return r;};}
