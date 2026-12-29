@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-29",
+ "compared": 444,
+ "battles": 288,
+ "controlCheck": {
+  "same": 216,
+  "diff": []
+ },
+ "rows": [
+  {
+   "key": "azure:3",
+   "id": "azure",
+   "form": 3,
+   "talents": false,
+   "name": "애저 3진",
+   "grade": "basic",
+   "control": true,
+   "per": {
+    "general": 0.9718468468468469,
+    "red": 0.9673423423423423,
+    "black": 0.9673423423423423,
+    "angel": 0.4774774774774775,
+    "alien": 0.9921171171171171,
+    "floating": 0.9876126126126126,
+    "metal": 0.9740990990990991,
+    "zombie": 0.911036036036036,
+    "wave": 0.9808558558558559,
+    "traitless": 0.9763513513513513,
+    "ancient": 0.8817567567567568
+   },
+   "score": 0.917076167076167,
+   "wins": 29,
+   "rankAmongOld": 2,
+   "akuRank": 41
+  },
+  {
+   "key": "korn:3:talents",
+   "id": "korn",
+   "form": 3,
+   "talents": true,
+   "name": "콘 3진 (풀본능)",
+   "grade": "rare",
+   "control": false,
+   "per": {
+    "general": 0.5574324324324325,
+    "red": 0.7905405405405406,
+    "black": 0.8851351351351351,
+    "angel": 0.9707207207207207,
+    "alien": 0.9301801801801802,
+    "floating": 0.8941441441441441,
+    "metal": 0.43355855855855857,
+    "zombie": 0.9819819819819819,
+    "wave": 0.9211711711711712,
+    "traitless": 0.918918918918919,
+    "ancient": 0.8873873873873874
+   },
+   "score": 0.8337428337428338,
+   "wins": 29,
+   "rankAmongOld": 22,
+   "akuRank": 36
+  },
+  {
+   "key": "mustard:3",
+   "id": "mustard",
+   "form": 3,
+   "talents": false,
+   "name": "머스터드 3진",
+   "grade": "sr",
+   "control": true,
+   "per": {
+    "general": 0.8975225225225225,
+    "red": 0.9786036036036037,
+    "black": 0.6362612612612613,
+    "angel": 0.4774774774774775,
+    "alien": 0.48986486486486486,
+    "floating": 0.4988738738738739,
+    "metal": 0.43355855855855857,
+    "zombie": 0.4391891891891892,
+    "wave": 0.7443693693693694,
+    "traitless": 0.8006756756756757,
+    "ancient": 0.5957207207207207
+   },
+   "score": 0.6356470106470107,
+   "wins": 24,
+   "rankAmongOld": 107,
+   "akuRank": 276
+  }
+ ]
+}

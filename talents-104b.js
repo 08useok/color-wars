@@ -76,12 +76,12 @@ Object.assign(TALENT81_SPEC,TALENTS104B);
  let b=before.apply(this,arguments);
  if(d.surge?.chance<1)b=b.map(t=>t==='열파'?`열파(${Math.round(d.surge.chance*100)}%)`:t);
  if(d.dodge?.vs?.length===1&&d.dodge.vs[0]==='red')b=b.map(t=>t.replace('초간 모든 피해 무효','초간 빨간 적 피해 무효'));
- if(d.warpFoe)b.push(`빨간 적을 ${Math.round(d.warpFoe.chance*100)}% 확률로 워프`);
+ if(d.warpFoe)b.push(`${d.warpFoe.vs==='red'?'빨간':'검은'} 적을 ${Math.round(d.warpFoe.chance*100)}% 확률로 워프`);
  return b;
 };}
 if(typeof codexReviewAbilities==='function'){const before=codexReviewAbilities;codexReviewAbilities=function(s){
  const a=before.apply(this,arguments);
- if(s.warpFoe)a.push('빨간 적을 20% 확률로 1초 동안 사라지게 한 뒤 300 뒤로 보냅니다. 보스는 보내지 못합니다.');
+ if(s.warpFoe)a.push(`${s.warpFoe.vs==='red'?'빨간':'검은'} 적을 ${Math.round(s.warpFoe.chance*100)}% 확률로 1초 동안 사라지게 한 뒤 300 뒤로 보냅니다. 보스는 보내지 못합니다.`);
  return a;
 };}
 renderTraining();
