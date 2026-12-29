@@ -26,6 +26,7 @@ function tower106Open(k){const s=TOWER106_STAGES[k];return !!s&&!tower106Gate(s.
  label.innerHTML='<b class="day">상시</b><strong style="white-space:normal">🗼 풍운 냥코탑</strong><small>'+(gate?'세계편 1장 클리어 후':tower106.clears.length+' / '+TOWER106_STAGES.length+'층')+'</small>';row.append(label);
  for(const [k,s]of TOWER106_STAGES.entries()){const b=document.createElement('button'),won=tower106.clears.includes(k),g=tower106Gate(s.n);b.className='stage-card';b.disabled=!tower106Open(k);b.title=STAGES[s.index].desc;
   b.innerHTML='<strong>'+s.n+'층</strong><small>'+(won?'클리어 ✓':g?g.text:tower106RewardText(s.n))+'</small>';b.onclick=()=>{selectedStage=s.index;reset();};row.append(b);}
+ const soon=document.createElement('button');soon.className='stage-card tower106-soon';soon.disabled=true;soon.innerHTML='<strong>'+(TOWER106_STAGES.length+1)+'층~</strong><small>추후에 열립니다.</small>';row.append(soon);
  grid.append(row);return r;};}
 renderSpecialStages();
 {const before=renderCodexStagePreview;renderCodexStagePreview=function(){const r=before.apply(this,arguments),k=STAGES[codexType]?.tower106;
