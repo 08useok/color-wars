@@ -1,10 +1,10 @@
 // 10.4 레어 본능 1차 7명: 5개씩, 0단계·다른 캐릭터 불변, 구매·상한·저장, 수치, 실제 전투의 정지·느리게·저주·파동·열파·피해.
 const a=require('assert/strict'),make=require('./full-harness.cjs'),ids=['smoke','midnight','cooper','moss','tan','mintcyan','scarlet'];
 const X=`globalThis.__t={u:unitStats,S:TALENT81_SPEC,t:talent81,key:TALENT81_KEY,buy:(id,k)=>buyTalent81(id,k),xp:v=>training.xp=v,getXp:()=>training.xp,read:()=>localStorage.getItem(TALENT81_KEY),el:()=>document.createElement('div'),random:f=>Math.random=f,names:UNIT_NAMES,resolve:resolveAttack,surge:launchSurge,surges:updateSurges};`;
-const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='talents-104.js'),extraSetup:X}),o=globalThis.__t;old.setProfile({level:30,readvents:true,trueForms:ids});
+const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!=='talents-104.js'&&f!=='talents-104b.js'),extraSetup:X}),o=globalThis.__t;old.setProfile({level:30,readvents:true,trueForms:ids});
 const base=Object.fromEntries(Object.keys(old.units).filter(id=>{try{return o.u(id);}catch{return false;}}).map(id=>[id,JSON.stringify(o.u(id))])),spec=JSON.stringify(o.S);
 const e=make({extraSetup:X}),h=globalThis.__t;
-{const rest={...h.S};for(const id of ids){a(!o.S[id],'새 본능');a.equal(Object.keys(h.S[id]).length,5,id);delete rest[id];}a.equal(JSON.stringify(rest),spec,'기존 본능 그대로');}
+{const rest={...h.S};for(const id of ['flame','lilac','silver','maroon','navy','babypink','white'])delete rest[id];for(const id of ids){a(!o.S[id],'새 본능');a.equal(Object.keys(h.S[id]).length,5,id);delete rest[id];}a.equal(JSON.stringify(rest),spec,'기존 본능 그대로');}
 e.setProfile({level:30});h.xp(1e8);for(const id of ids)for(const k in h.S[id])a(!h.buy(id,k),'3진 전 구매 불가');
 e.setProfile({level:30,readvents:true,trueForms:ids});for(const id in base)a.equal(JSON.stringify(h.u(id)),base[id],'0단계 '+id);
 const A={},B={};for(const id of ids){A[id]=h.u(id);a(A[id].trueForm,id);for(const[k,[max]]of Object.entries(h.S[id])){h.xp(1e8);for(let i=0;i<max;i++)a(h.buy(id,k),id+k);a.equal(h.getXp(),1e8-max*1e5);a(!h.buy(id,k));a.equal(JSON.parse(h.read())[id][k],max);}B[id]=h.u(id);
