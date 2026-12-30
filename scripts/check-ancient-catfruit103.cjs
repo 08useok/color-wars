@@ -1,7 +1,7 @@
 // 10.3 고대 개다래: 장마다 한 번 확정, 재클리어 10%, 소급, 저장·손상 저장, 진화 비용, 기존 진화 불변.
 const assert=require('assert/strict'),make=require('./full-harness.cjs'),F='ancient-catfruit-103.js',KEY='red-battle-ancient-catfruit-v1',CF='red-battle-catfruit-v1';
 const X=`globalThis.__t={A:typeof ancientFruit!=='undefined'?ancientFruit:null,S:typeof ANCIENT_FRUIT_STAGES!=='undefined'?ANCIENT_FRUIT_STAGES:null,clear:k=>ancientFruitClear(k),rec:()=>recoverAncientFruit(),P:legendProgress,cost:costText,sum:catfruitSummary,can:t=>canTrueForm(t),evo:t=>evolveTrueForm(t),cat:catfruit,tr:training,C:cleared,tf:trueForms,N:NEW_ATLASES,ALL:ALLIES,G:gradeOf,own:t=>allyUnlocked(t),subs:LEGEND_SUBS,LV:LV_MAX,read:k=>localStorage.getItem(k),rnd:f=>Math.random=f,desc:k=>STAGES[legendIdx(k)].desc};`;
-const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!==F&&f!=='ancient-seed-104.js'),extraSetup:X}),o=globalThis.__t,oldStages=JSON.stringify(old.stageList.map(({desc,...s})=>s)),oldCost=o.ALL.map(t=>o.cost(t));
+const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!==F&&f!=='ancient-seed-104.js'&&f!=='legend-rewards-108.js'),extraSetup:X}),o=globalThis.__t,oldStages=JSON.stringify(old.stageList.map(({desc,...s})=>s)),oldCost=o.ALL.map(t=>o.cost(t));
 const e=make({extraSetup:X}),h=globalThis.__t;
 assert.equal(JSON.stringify(e.stageList.map(({desc,...s})=>s)),oldStages,'맵 불변(설명 제외)');h.ALL.forEach((t,i)=>assert.equal(h.cost(t),oldCost[i]+(['cornflower','bittersweet','claret'].includes(t)?' · 🏺고대 2':''),'진화 비용 표시 '+t));
 assert.equal(h.S.length,h.subs.filter(s=>s.start>=324).length);assert(h.S.every(k=>k>=324));assert(!/고대 개다래/.test(h.desc(323)));assert(/고대 개다래/.test(h.desc(h.S.at(-1))));

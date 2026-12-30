@@ -14,6 +14,7 @@ if a!=b:
         for i,(p,q) in enumerate(zip(x,y)):
             if p!=q:print(i,repr(p)[:90],repr(q)[:90]);break
     sys.exit('변환이 기존 자료와 다름')
-D='reference-sheets/zombie-cosmos3/raw/'
-for n in('654','723'):
+# 인자가 없으면 침공 적 2종, 있으면 <폴더> <번호...>
+D=(sys.argv[1] if len(sys.argv)>1 else 'reference-sheets/zombie-cosmos3')+'/raw/'
+for n in sys.argv[2:] or('654','723'):
     json.dump(conv(D+n+'_e.json'),open(D+n+'-a','w',encoding='utf8'),ensure_ascii=False);shutil.copy(D+n+'_e.png',D+n+'-c.png');print(n,'변환')
