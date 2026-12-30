@@ -1,7 +1,7 @@
 const fs=require('node:fs'),assert=require('node:assert/strict'),make=require('./full-harness.cjs');
 const source=require('../reference-sheets/zombie-outbreak-original/sources.json');
-// 우주편 2장(위키 원문)은 적을 게임 키로 적어 둔다
-for(const s of require('../reference-sheets/zombie-cosmos2/parsed-2.json'))source.stages.push({chapter:9,order:s.order,rows:s.rows.map(r=>({...r,enemy:r.type}))});for(const s of source.stages)if(s.chapter===9)for(const r of s.rows)source.enemyMap[r.enemy]=r.enemy;
+// 우주편 2·3장(위키 원문)은 적을 게임 키로 적어 둔다
+for(const c of [2,3])for(const s of require(`../reference-sheets/zombie-cosmos2/parsed-${c}.json`))source.stages.push({chapter:7+c,order:s.order,rows:s.rows.map(r=>({...r,enemy:r.type}))});for(const s of source.stages)if(s.chapter>=9)for(const r of s.rows)source.enemyMap[r.enemy]=r.enemy;
 const e=make({extraSetup:'globalThis.__bossCheck={entries:ZOMBIE_OUTBREAK_ORIGINAL,start:startOutbreak,restore:zombieSlotRestore,save:zombieSave,slot:ZOMBIE_SLOT,base:data.bases.enemy,step:updateStageSpawns};'}),h=globalThis.__bossCheck;delete globalThis.__bossCheck;
 h.save.clear=[...h.entries.keys()];
 function setup(i,k){h.restore();h.start(i);const g=e.getGame();g.running=true;g.tutorial=99;g.units=[];g.defeated=[];g.elapsed=0;const r=g.spawnRules[k];g.spawnRules=[r];return {g,r};}

@@ -54,7 +54,7 @@ Object.assign(TALENT81_SPEC,TALENTS101);
  const s=v?.ally&&v.hp>0&&game.inSurge?v.stats:null;
  if(!s||!(s.surgeResist||s.surgeCounter))return before.apply(this,arguments);
  if(s.surgeCounter)for(const sg of [...(game.surges||[])]){
-  if(sg.ally||sg.from!==from||v.x<sg.lo||v.x>sg.hi)continue;
+  if(sg.ally||sg.counter||sg.from!==from||v.x<sg.lo||v.x>sg.hi)continue;
   const hit=sg.countered??=new Set();
   if(hit.has(v))continue;
   hit.add(v);

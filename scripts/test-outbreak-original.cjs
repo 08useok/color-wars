@@ -1,9 +1,9 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),make=require('./full-harness.cjs');
 const source=require('../reference-sheets/zombie-outbreak-original/sources.json');
 const e=make({extraSetup:`globalThis.__out={entries:ZOMBIE_OUTBREAK_ORIGINAL,chapters:ZOMBIE_CHAPTERS,rules:zombieRulesOf,stages:zombieStagesOf,available:zombieAvailable,start:startOutbreak,restore:zombieSlotRestore,save:zombieSave,slot:ZOMBIE_SLOT,bases:data.bases,limit:allyDeployFull,select:i=>selectedStage=i,spawns:()=>game.spawnRules};`}),h=globalThis.__out;delete globalThis.__out;
-const baseline=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js','zombie-cosmos2-data.js','zombie-cosmos2.js'].includes(f))});
+const baseline=make({addons:make.DEFAULT_ADDONS.filter(f=>!['zombie-outbreak-original-data.js','zombie-outbreak-original.js','zombie-cosmos2-data.js','zombie-cosmos2.js','zombie-cosmos3-107-data.js','zombie-cosmos3-107.js'].includes(f))});
 assert.deepEqual(e.stageList,baseline.stageList,'ordinary stage IDs/content unchanged');assert.deepEqual(e.units,baseline.units,'unit balance unchanged');
-assert.equal(e.roster.length,baseline.roster.length);assert.equal(h.entries.size,384);for(const [i,s] of h.entries)if(s.chapter===9)h.entries.delete(i);assert.equal(h.entries.size,336);
+assert.equal(e.roster.length,baseline.roster.length);assert.equal(h.entries.size,432);for(const [i,s] of h.entries)if(s.chapter>=9)h.entries.delete(i);assert.equal(h.entries.size,336);
 const allCleared=e.stageList.map((_,i)=>i);h.save.clear=[0,48,159];h.save.bonus=[1];h.save.tickets=7;const saved=JSON.stringify(h.save);
 let rules=0;
 for(const raw of source.stages){
