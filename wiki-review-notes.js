@@ -1,5 +1,7 @@
 // Original editorial notes. Numerical claims are rendered from the current form.
 const WIKI_REVIEW_NOTES={
+ tyrianpurple:'악마와 빨간 적을 맷집으로 버티며 밀어내는 울슈레다. 범위 공격이라 다른 적에게도 쓸 만하지만, 무효 능력이 없으니 정지나 파동이 많은 곳에서는 조심해야 한다.',
+ ochre:'초생명체를 상대하는 울슈레다. 에이리언과 빨간 적을 느리게 묶고, 느리게·공격력 다운·날려버리기를 막아 앞줄에서 오래 버틴다. 2진이 되면 느리게가 끊기지 않는다.',
  sand:'악마와 빨간 적이 몰려올 때 한 번에 크게 때리는 울슈레다. 1진부터 악마 실드를 반드시 깨고 두 속성을 50% 확률로 멈춘다. 준비에 3초, 다음 공격까지 15초가 걸려 혼자서는 전선을 지키지 못하니 고방이 꼭 필요하다.',
  sherbet:'무속성 보스를 8.33초 동안 느리게 묶는 일회용 메즈다. 메탈 몸이라 보통 공격에는 잘 버티지만, 한 번 치면 사라지므로 때를 맞춰 내야 한다.',
  neonblue:'파동 스토퍼와 무속성 공격력 다운을 함께 가진 값싼 지원이다. 파동을 쏘는 적 앞에 두면 뒤쪽 딜러가 산다. 히트백이 많아 앞줄을 오래 붙잡지는 못한다.',
@@ -168,6 +170,7 @@ const WIKI_REVIEW_NOTES={
 };
 // Existing release families; 8.10 entries are still local development content.
 const WIKI_REVIEW_RELEASE_FAMILIES=[
+ ['10.4.0',['vanilla','emerald','amber']],
  ['10.3.0',['korn','cornflower','bittersweet','claret','banana','spring','rainbow','prism','jade']],
  ['10.2.0',['white','burgundy','mustard','tangerine','teal','royalblue']],
  ['10.1.0',['bronze','turquoise','butter']],
