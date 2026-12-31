@@ -1,5 +1,5 @@
 // 10.0 3진 3명: 2진 불변, 배율, 유지되는 수치, 새 대상·열파 무효·정지·실드 브레이커, 그림 20장, 저장.
-const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),ids=['denim','mauve','navy'],files=['third-forms-100-atlases.js','third-forms-100.js','third-forms-101-atlases.js','third-forms-101.js','third-forms-102.js','allies-103-atlases.js','allies-103.js','third-forms-103.js'];
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),ids=['denim','mauve','navy'],files=['third-forms-100-atlases.js','third-forms-100.js','third-forms-101-atlases.js','third-forms-101.js','third-forms-102.js','allies-104-atlases.js','allies-104.js','allies-103-atlases.js','allies-103.js','third-forms-103.js'];
 const X=`globalThis.__t={u:unitStats,b:codexTraitBadges,a:NEW_ATLASES,n:unitDisplayName,cost:costText,ready:trueFormAssetReady,el:()=>document.createElement('div'),random:v=>Math.random=()=>v,lists:()=>trueForms,lands:statusLands,resolve:resolveAttack,surge:launchSurge,upd:updateSurges};`;
 const old=make({addons:make.DEFAULT_ADDONS.filter(f=>!files.includes(f)),extraSetup:X}),o=globalThis.__t;old.setProfile({level:30});
 const was=Object.fromEntries(Object.keys(old.units).filter(id=>{try{return o.u(id);}catch{return false;}}).map(id=>[id,JSON.stringify(o.u(id))]));
