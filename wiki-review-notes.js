@@ -170,6 +170,7 @@ const WIKI_REVIEW_NOTES={
 };
 // Existing release families; 8.10 entries are still local development content.
 const WIKI_REVIEW_RELEASE_FAMILIES=[
+ ['10.4.0',['vanilla','emerald','amber']],
  ['10.3.0',['korn','cornflower','bittersweet','claret','banana','spring','rainbow','prism','jade']],
  ['10.2.0',['white','burgundy','mustard','tangerine','teal','royalblue']],
  ['10.1.0',['bronze','turquoise','butter']],
