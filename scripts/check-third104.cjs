@@ -1,5 +1,5 @@
 // 10.4 울슈레 3진 바닐라·에메랄드·앰버: 확정 수치, 대항·정지·혼신·크리·메탈 킬러·좀비 킬러·무효가 실제로 되는지, 저장·진화 재료, 그림, 기존 캐릭터 불변.
-const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),T=['vanilla','emerald','amber'],files=['third-forms-104-atlases.js','third-forms-104.js'];
+const fs=require('fs'),assert=require('assert/strict'),make=require('./full-harness.cjs'),T=['vanilla','emerald','amber'],files=['third-forms-104-atlases.js','third-forms-104.js','allies-105-atlases.js','third-forms-105.js','allies-105.js'];
 const X=`globalThis.__t={u:unitStats,a:NEW_ATLASES,n:unitDisplayName,b:codexTraitBadges,ready:trueFormAssetReady,el:()=>document.createElement('div'),random:f=>Math.random=f,resolve:resolveAttack,ts:traitsOf,has:hasTrueForm,can:canTrueForm,lists:()=>trueForms,own:()=>{allyUnlocked=()=>true;},cat:catfruit,anc:ancientFruit,seed:ancientSeed,tr:training,max:LV_MAX,cost:trueFormCost,col:fruitColorOf,allies:ALLIES,wave:launchWave,fx:updateWaveFx};`;
 const oe=make({addons:make.DEFAULT_ADDONS.filter(f=>!files.includes(f)),extraSetup:X}),o=globalThis.__t;oe.setProfile({level:30});
 const was=Object.fromEntries(Object.keys(oe.units).filter(id=>{try{return o.u(id);}catch{return false;}}).map(id=>[id,JSON.stringify(o.u(id))]));

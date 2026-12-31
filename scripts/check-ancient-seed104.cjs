@@ -3,7 +3,7 @@ const a=require('assert/strict'),make=require('./full-harness.cjs'),F='ancient-s
 const X=`globalThis.__t={A:typeof ancientSeed!=='undefined'?ancientSeed:null,F:ancientFruit,S:ANCIENT_FRUIT_STAGES,SC:typeof ANCIENT_SEED_COST!=='undefined'?ANCIENT_SEED_COST:null,FC:ANCIENT_FRUIT_COST,clear:k=>ancientSeedClear(k),rec:()=>recoverAncientSeed(),P:legendProgress,cost:costText,sum:catfruitSummary,can:t=>canTrueForm(t),evo:t=>evolveTrueForm(t),cat:catfruit,tr:training,C:cleared,tf:trueForms,N:NEW_ATLASES,ALL:ALLIES,own:t=>allyUnlocked(t),read:k=>localStorage.getItem(k),rnd:f=>Math.random=f,desc:k=>STAGES[legendIdx(k)].desc};`;
 const old=make({addons:make.DEFAULT_ADDONS.filter(f=>f!==F&&f!=='legend-rewards-108.js'),extraSetup:X}),o=globalThis.__t,maps=JSON.stringify(old.stageList.map(({desc,...s})=>s)),cost=o.ALL.map(t=>o.cost(t));
 const e=make({extraSetup:X}),h=globalThis.__t;
-a.equal(JSON.stringify(e.stageList.map(({desc,...s})=>s)),maps,'맵 불변(설명 제외)');h.ALL.forEach((t,i)=>['vanilla','emerald','amber'].includes(t)||a.equal(h.cost(t),cost[i],'기존 비용 '+t));
+a.equal(JSON.stringify(e.stageList.map(({desc,...s})=>s)),maps,'맵 불변(설명 제외)');h.ALL.forEach((t,i)=>['vanilla','emerald','amber','sapphire','rose'].includes(t)||a.equal(h.cost(t),cost[i],'기존 비용 '+t));
 a(h.S.every(k=>/고대 씨앗/.test(h.desc(k))));a(!/고대 씨앗/.test(h.desc(323)));
 const [x,y]=h.S;h.rnd(()=>.99);for(const c of [1,2,3,4])h.P[c]=(h.P[c]||[]).filter(k=>!h.S.includes(k));h.A.n=0;h.A.got.length=0;
 a.equal(h.clear(x+1),0,'마지막 맵이 아니면 없음');h.P[1].push(x);a.equal(h.clear(x),1,'첫 클리어 확정');a.equal(h.clear(x),0);

@@ -1,9 +1,9 @@
-// 10.4 고대 개다래 씨앗: 고대종 대항을 넣는 울슈레 3진(바닐라·에메랄드·앰버)의 추가 진화 재료.
+// 10.4 고대 개다래 씨앗: 고대종 대항을 넣는 울슈레 3진(바닐라·에메랄드·앰버)과 10.5 사파이어·로즈의 추가 진화 재료.
 // 얻는 곳은 고대 개다래 열매와 같은 신레전드 각 장의 마지막 맵: 첫 클리어 1개 확정(왕관 무관, 장마다 한 번), 다시 클리어하면 30%.
 // ancient-catfruit-103.js 뒤에 불러온다. 이미 나온 3진의 재료는 바꾸지 않는다.
 const ANCIENT_SEED_KEY='red-battle-ancient-seed-v1',ANCIENT_SEED_REPEAT=.3,ANCIENT_SEED_ICON='🌰';
-const ANCIENT_SEED_COST={vanilla:5,emerald:5,amber:5};
-Object.assign(ANCIENT_FRUIT_COST,{vanilla:3,emerald:3,amber:3});
+const ANCIENT_SEED_COST={vanilla:5,emerald:5,amber:5,sapphire:5,rose:5};
+Object.assign(ANCIENT_FRUIT_COST,{vanilla:3,emerald:3,amber:3,sapphire:3,rose:3});
 const ancientSeed={n:0,got:[]};
 try{
  const v=JSON.parse(localStorage.getItem(ANCIENT_SEED_KEY)||'{}');
