@@ -72,7 +72,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -81,7 +80,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -114,7 +112,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      40,
      40
@@ -126,7 +123,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      56.666666666666664,
      56.666666666666664
@@ -138,7 +134,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      80,
      80
@@ -174,7 +169,6 @@ const TRUELEGEND101_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      0.6666666666666666,

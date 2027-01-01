@@ -505,7 +505,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 6000,
-    "firstDelay": 10,
     "count": 2,
     "delay": [
      30,
@@ -518,7 +517,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -527,7 +525,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 400,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -536,7 +533,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -545,7 +541,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
@@ -1052,7 +1047,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      23.333333333333332,
@@ -1065,7 +1059,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      23.333333333333332,
@@ -1078,7 +1071,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      23.333333333333332,
@@ -1091,7 +1083,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1100,7 +1091,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
@@ -1169,7 +1159,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 1000,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      33.333333333333336,
@@ -1182,7 +1171,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 2000,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1192,7 +1180,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1201,7 +1188,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -1291,7 +1277,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 4000,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      43.333333333333336,
@@ -1304,7 +1289,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1314,7 +1298,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1323,7 +1306,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 0.06666666666666667,
     "count": 2,
     "delay": [
      29.333333333333332,
@@ -1336,7 +1318,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 400,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -1855,7 +1836,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 6.666666666666667,
     "count": 5,
     "delay": [
      20,
@@ -1868,7 +1848,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 6,
     "delay": [
      6.666666666666667,
@@ -1881,7 +1860,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 10,
     "delay": [
      1,
@@ -1894,7 +1872,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1903,7 +1880,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 10,
     "delay": [
      6.666666666666667,
@@ -1916,7 +1892,6 @@ const TRUELEGEND89B_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }

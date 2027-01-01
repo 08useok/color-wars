@@ -136,7 +136,6 @@ const TRUELEGEND83_DATA=[
      "hp": 99
     },
     "mag": 2500,
-    "firstDelay": 60,
     "count": 8,
     "delay": [
      20,
@@ -299,7 +298,6 @@ const TRUELEGEND83_DATA=[
      "hp": 99
     },
     "mag": 250,
-    "firstDelay": 4,
     "count": 1
    },
    {
@@ -320,7 +318,6 @@ const TRUELEGEND83_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 4,
     "count": 1,
     "boss": true
    }

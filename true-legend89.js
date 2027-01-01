@@ -123,7 +123,6 @@ const TRUELEGEND89_DATA=[
      "hp": 90
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -132,7 +131,6 @@ const TRUELEGEND89_DATA=[
      "hp": 92
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      3.3333333333333335,
      16.666666666666668
@@ -144,7 +142,6 @@ const TRUELEGEND89_DATA=[
      "hp": 92
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -153,7 +150,6 @@ const TRUELEGEND89_DATA=[
      "hp": 93
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      0.06666666666666667,
@@ -166,7 +162,6 @@ const TRUELEGEND89_DATA=[
      "hp": 95
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -175,7 +170,6 @@ const TRUELEGEND89_DATA=[
      "hp": 96
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      0.06666666666666667,
@@ -188,7 +182,6 @@ const TRUELEGEND89_DATA=[
      "hp": 97
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -197,7 +190,6 @@ const TRUELEGEND89_DATA=[
      "hp": 97
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      0.06666666666666667,
@@ -210,7 +202,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -348,7 +339,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 26.666666666666668,
     "count": 1,
     "boss": true
    },
@@ -358,7 +348,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 13.333333333333334,
     "delay": [
      36.666666666666664,
      43.333333333333336
@@ -370,7 +359,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 30,
     "count": 2,
     "delay": [
      13.333333333333334,
@@ -383,7 +371,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 0.06666666666666667,
     "count": 4,
     "delay": [
      16,
@@ -689,7 +676,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 4000,
-    "firstDelay": 6.666666666666667,
     "count": 10,
     "delay": [
      6.666666666666667,
@@ -910,7 +896,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 2400,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      4,
      10
@@ -1044,7 +1029,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      8,
      20
@@ -1201,7 +1185,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 13.333333333333334,
     "count": 8,
     "delay": [
      13.333333333333334,
@@ -1306,7 +1289,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 153.33333333333334,
     "delay": [
      13.333333333333334,
      26.666666666666668
@@ -1318,7 +1300,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      20,
      33.333333333333336
@@ -1330,7 +1311,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 250,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1339,7 +1319,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 13.333333333333334,
     "count": 1
    },
    {
@@ -1348,7 +1327,6 @@ const TRUELEGEND89_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 6.666666666666667,
     "count": 1,
     "boss": true
    }
@@ -1453,7 +1431,6 @@ const TRUELEGEND89_DATA=[
      "hp": 98
     },
     "mag": 2000,
-    "firstDelay": 3.3333333333333335,
     "count": 10,
     "delay": [
      3.3333333333333335,
@@ -1495,7 +1472,6 @@ const TRUELEGEND89_DATA=[
      "hp": 97
     },
     "mag": 1200,
-    "firstDelay": 10,
     "count": 1
    },
    {

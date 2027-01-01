@@ -3359,7 +3359,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 1000,
-    "firstDelay": 20,
     "delay": [
      16,
      40
@@ -3616,7 +3615,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 2,
     "delay": [
      20,
@@ -3735,7 +3733,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 4000,
-    "firstDelay": 40,
     "count": 1
    }
   ]
@@ -4869,7 +4866,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 5000,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      6.666666666666667,
      6.666666666666667
@@ -6355,7 +6351,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 40,
     "count": 1
    },
    {
@@ -6364,7 +6359,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 2000,
-    "firstDelay": 40,
     "count": 2,
     "delay": [
      60,
@@ -6377,7 +6371,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 2000,
-    "firstDelay": 40,
     "count": 2,
     "delay": [
      60,
@@ -6390,7 +6383,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 40,
     "count": 1,
     "boss": true
    }
@@ -6512,7 +6504,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 2500,
-    "firstDelay": 6.666666666666667,
     "count": 15,
     "delay": [
      13.333333333333334,
@@ -8123,7 +8114,6 @@ const TRUELEGEND_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 10,
     "delay": [
      40,
      66.66666666666667

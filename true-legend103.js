@@ -183,7 +183,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 400,
-    "firstDelay": 33.333333333333336,
     "count": 3,
     "delay": [
      36.666666666666664,
@@ -196,7 +195,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -206,7 +204,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -415,7 +412,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      20,
      26.666666666666668
@@ -427,7 +423,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      30,
@@ -440,7 +435,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 2,
     "delay": [
      53.333333333333336,
@@ -453,7 +447,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
@@ -598,7 +591,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 600,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      23.333333333333332,
      30
@@ -610,7 +602,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 600,
-    "firstDelay": 0.06666666666666667,
     "count": 8,
     "delay": [
      16.666666666666668,
@@ -623,7 +614,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 2,
     "delay": [
      33.333333333333336,
@@ -636,7 +626,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -645,7 +634,6 @@ const TRUELEGEND103_DATA=[
      "hp": 99
     },
     "mag": 200,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }

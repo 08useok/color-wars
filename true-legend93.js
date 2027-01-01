@@ -192,7 +192,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -202,7 +201,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 0.06666666666666667,
     "count": 8,
     "delay": [
      13.333333333333334,
@@ -215,7 +213,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1200,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      20,
@@ -228,7 +225,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      20,
@@ -362,7 +358,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -372,7 +367,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "delay": [
      20,
      26.666666666666668
@@ -384,7 +378,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 10,
     "delay": [
      10,
@@ -397,7 +390,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 400,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      36.666666666666664,
@@ -410,7 +402,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 5,
     "delay": [
      20,
@@ -423,7 +414,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      10,
@@ -476,7 +466,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -485,7 +474,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      26.666666666666668,
@@ -498,7 +486,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -507,7 +494,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -517,7 +503,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1000,
-    "firstDelay": 0.06666666666666667,
     "count": 6,
     "delay": [
      13.333333333333334,
@@ -617,7 +602,6 @@ const TRUELEGEND93_DATA=[
      "hp": 75
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      3.3333333333333335,
@@ -761,7 +745,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 4000,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -770,7 +753,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 0.06666666666666667,
     "count": 2,
     "delay": [
      40,
@@ -783,7 +765,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -793,7 +774,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -873,7 +853,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 2400,
-    "firstDelay": 6.666666666666667,
     "count": 6,
     "delay": [
      26.666666666666668,
@@ -886,7 +865,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 2500,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -895,7 +873,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 10,
     "delay": [
      23.333333333333332,
@@ -908,7 +885,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      53.333333333333336,
@@ -921,7 +897,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 300,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
@@ -989,7 +964,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1500,
-    "firstDelay": 0.06666666666666667,
     "count": 3,
     "delay": [
      36.666666666666664,
@@ -1002,7 +976,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1012,7 +985,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1021,7 +993,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    }
   ]
@@ -1243,7 +1214,6 @@ const TRUELEGEND93_DATA=[
      "hp": 75
     },
     "mag": 100,
-    "firstDelay": 26.666666666666668,
     "count": 3,
     "delay": [
      0.6666666666666666,
@@ -1290,7 +1260,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 1600,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1300,7 +1269,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1309,7 +1277,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 2000,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1376,7 +1343,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1385,7 +1351,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1
    },
    {
@@ -1394,7 +1359,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
@@ -1488,7 +1452,6 @@ const TRUELEGEND93_DATA=[
      "hp": 99
     },
     "mag": 500,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1498,7 +1461,6 @@ const TRUELEGEND93_DATA=[
      "hp": 98
     },
     "mag": 100,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    },
@@ -1508,7 +1470,6 @@ const TRUELEGEND93_DATA=[
      "hp": 97
     },
     "mag": 150,
-    "firstDelay": 0.06666666666666667,
     "count": 1,
     "boss": true
    }
