@@ -294,7 +294,6 @@ const LEGEND40_DATA=[
           "hp": 70
         },
         "mag": 600,
-        "firstDelay": 0.06666666666666667,
         "count": 3,
         "delay": [
           0.6666666666666666,
@@ -307,7 +306,6 @@ const LEGEND40_DATA=[
           "hp": 90
         },
         "mag": 600,
-        "firstDelay": 0.06666666666666667,
         "count": 3,
         "delay": [
           0.6666666666666666,
@@ -558,7 +556,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 4000,
-        "firstDelay": 0.06666666666666667,
         "delay": [
           3,
           12
@@ -570,7 +567,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 4000,
-        "firstDelay": 0.06666666666666667,
         "count": 20,
         "delay": [
           1,
@@ -583,7 +579,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 4000,
-        "firstDelay": 0.06666666666666667,
         "count": 40,
         "delay": [
           0.6666666666666666,
@@ -596,7 +591,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 4000,
-        "firstDelay": 0.06666666666666667,
         "count": 60,
         "delay": [
           0.3333333333333333,
@@ -609,7 +603,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 100,
-        "firstDelay": 0.06666666666666667,
         "count": 1,
         "boss": true
       }
@@ -701,7 +694,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 300,
-        "firstDelay": 0.06666666666666667,
         "count": 10,
         "delay": [
           2,
@@ -714,7 +706,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 10,
         "delay": [
           4,
@@ -727,7 +718,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 1000,
-        "firstDelay": 0.06666666666666667,
         "count": 5,
         "delay": [
           6,
@@ -740,7 +730,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 10,
         "delay": [
           0.06666666666666667,
@@ -753,7 +742,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 15,
         "delay": [
           0.06666666666666667,
@@ -766,7 +754,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 20,
         "delay": [
           0.06666666666666667,
@@ -779,7 +766,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 20,
         "delay": [
           4,
@@ -792,7 +778,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 300,
-        "firstDelay": 0.06666666666666667,
         "count": 3,
         "delay": [
           0.06666666666666667,
@@ -805,7 +790,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 3,
         "delay": [
           0.06666666666666667,
@@ -818,7 +802,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 300,
-        "firstDelay": 0.06666666666666667,
         "count": 3,
         "delay": [
           0.06666666666666667,
@@ -831,7 +814,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 1000,
-        "firstDelay": 0.06666666666666667,
         "count": 1
       },
       {
@@ -840,7 +822,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 2,
         "delay": [
           0.06666666666666667,
@@ -853,7 +834,6 @@ const LEGEND40_DATA=[
           "hp": 99
         },
         "mag": 150,
-        "firstDelay": 0.06666666666666667,
         "count": 1,
         "boss": true
       }

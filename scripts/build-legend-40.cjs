@@ -11,7 +11,7 @@ const data=names.map((name,i)=>{
   if(c[2]==='カンバン娘')return [];
   if(!ids[c[2]])throw Error('unknown enemy '+c[2]);
   const threshold=parseInt(c[5]),r={type:ids[c[2]],at:threshold===100?{t:Number(c[6])/30}:{hp:threshold},mag:parseInt(c[3])};
-  if(threshold!==100&&Number(c[6]))r.firstDelay=Number(c[6])/30;
+  // 성 체력 규칙의 첫 등장 지연(c[6])은 넣지 않는다: 원작은 조건이 되면 바로 나온다(2027-01-01 확인).
   if(c[4]!=='無制限')r.count=Number(c[4]);
   if(c[7]!=='-'){const d=c[7].split('～').map(Number);r.delay=[d[0]/30,(d[1]??d[0])/30];}
   if(c[0]==='BOSS')r.boss=true;return [r];
