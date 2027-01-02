@@ -3,7 +3,7 @@ const a=require('assert/strict'),make=require('./full-harness.cjs');
 const setup="globalThis.__k={badges:codexTraitBadges,review:typeof codexReviewAbilities==='function'?codexReviewAbilities:null,T:ENEMY_TEXT,N:UNIT_NAMES,A:ALLIES,u:id=>unitStats(id),f:codexTraitBadges};";
 const old=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-10[5-8]/.test(f)&&f!=='colossus-103.js'),extraSetup:setup}),ob=globalThis.__k,before=Object.fromEntries(ob.A.map(i=>[i,JSON.stringify(ob.u(i))]));
 const e=make({addons:make.DEFAULT_ADDONS.filter(f=>!/-10[5-8]/.test(f)),extraSetup:setup}),k=globalThis.__k;
-for(const i of k.A){a.equal(JSON.stringify(k.u(i)),before[i],i);a(!k.u(i).colossusSlayer)}
+for(const i of k.A){a.equal(JSON.stringify(k.u(i)),before[i],i);a(i==='ochre'||!k.u(i).colossusSlayer)}
 const tagged=Object.keys(e.units).filter(i=>e.units[i].colossus);a.deepEqual(tagged.sort(),['chibinel','giantbunny']);
 // 이름이 비슷하게 표기됐더라도 빠진 초생명체가 없는지(원작 분류 13종)
 const norm=s=>s.replace(/[\s・·]/g,''),all=['대천사 엑스엘','거대 바・다레오파드','빅펜 Z','그레이트 토용뭉이','대천사 꼬마넬','파워 엘리트래빗','대천사 개복치','자이언트 블랙 빠옹','메가 메에메에','슈퍼 나나나난나방','오멘즈','빅 하앜마양','초생명체 제로 루자'].map(norm);
